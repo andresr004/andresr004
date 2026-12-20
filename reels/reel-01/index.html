@@ -15,16 +15,16 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 .scene svg{position:absolute;inset:0;width:1080px;height:1920px}
 .layer{transform-origin:540px 1100px}
 .brand{position:absolute;top:270px;text-shadow:0 0 12px #000,0 0 24px #000;width:100%;text-align:center;font-weight:500;font-size:30px;letter-spacing:9px;color:#C9BFFF}
-.cap{position:absolute;left:90px;right:90px;top:1300px;text-align:center;font-weight:700;font-size:76px;text-shadow:0 4px 24px rgba(0,0,0,.85);line-height:1.12;color:var(--ink)}
+.cap{position:absolute;left:70px;right:70px;top:1430px;text-align:center;font-weight:700;font-size:76px;text-shadow:0 4px 24px rgba(0,0,0,.85);line-height:1.12;color:var(--ink)}
 .cap .k{color:var(--gold);text-shadow:0 0 24px rgba(245,215,110,.7)}
 .tag{position:absolute;top:380px;width:100%;text-align:center;font-weight:700;font-size:44px;letter-spacing:6px;color:var(--gold);text-shadow:0 0 20px rgba(245,215,110,.6)}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="40" data-width="1080" data-height="1920">
 
 <!-- ESCENA 1: puerta de luz -->
-<div id="s1" class="scene clip" data-start="0" data-duration="4.5" data-track-index="0" data-track-kind="graphics">
+<div id="s1" class="scene clip" data-start="0" data-duration="3.4" data-track-index="0" data-track-kind="graphics">
 <svg viewBox="0 0 1080 1920">
 <defs>
 <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040F"/><stop offset=".45" stop-color="#1A0F4A"/><stop offset=".75" stop-color="#4B1F86"/><stop offset="1" stop-color="#B0478F"/></linearGradient>
@@ -50,12 +50,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <g id="s1dust" fill="#F5D76E" filter="url(#glow)"><circle class="du" cx="470" cy="880" r="5"/><circle class="du" cx="620" cy="840" r="4"/><circle class="du" cx="700" cy="930" r="3.5"/><circle class="du" cx="380" cy="960" r="4"/><circle class="du" cx="580" cy="760" r="3"/><circle class="du" cx="520" cy="1000" r="3"/><circle class="du" cx="660" cy="780" r="2.5"/></g>
 </svg>
 <div class="brand">MENTE CUÁNTICA</div>
-<div id="c1a" class="cap">Por esta razón<br>no ves las <span class="k">oportunidades</span></div>
-<div id="c1b" class="cap">que tienes<br><span class="k">justo delante.</span></div>
 </div>
 
 <!-- ESCENA 2: el foco -->
-<div id="s2" class="scene clip" data-start="4.5" data-duration="5.5" data-track-index="0" data-track-kind="graphics">
+<div id="s2" class="scene clip" data-start="3.4" data-duration="12.8" data-track-index="0" data-track-kind="graphics">
 <svg viewBox="0 0 1080 1920">
 <defs>
 <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
@@ -71,6 +69,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <g transform="translate(750 1240)"><g id="p2"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
 <g transform="translate(540 1240)"><g id="p3"><circle cx="0" cy="-250" r="36"/><path d="M-42 0 L-36 -208 Q0 -230 36 -208 L42 0Z"/><path d="M-36 -250 A36 36 0 0 1 36 -250" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
 </g>
+<g id="gorilaWrap" transform="translate(1250 1240)"><g id="gorila"><g id="gorilaBody">
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0 L100 0 C95 -40 90 -80 70 -110 L60 0 L-60 0 L-70 -110 C-90 -80 -95 -40 -100 0Z" fill="#07050F"/>
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0" fill="none" stroke="#F5D76E" stroke-width="5" filter="url(#glow2)"/>
+<circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/></g>
+<g id="armL"><path d="M-120 -200 Q-150 -150 -120 -110" stroke="#F5D76E" stroke-width="5" fill="none" filter="url(#glow2)"/></g>
+<g id="armR"><path d="M120 -200 Q150 -150 120 -110" stroke="#F5D76E" stroke-width="5" fill="none" filter="url(#glow2)"/></g>
+</g></g>
 <circle id="ball" cx="330" cy="1060" r="22" fill="#F5D76E" filter="url(#glow2)"/>
 <g id="s2crowd" fill="#0B0816">
 <circle class="head" cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
@@ -82,51 +87,172 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 </svg>
 <div class="brand">MENTE CUÁNTICA</div>
 <div id="tag" class="tag">1999 · HARVARD</div>
-<div id="c2a" class="cap">En 1999,<br>en <span class="k">Harvard</span>…</div>
-<div id="c2b" class="cap">contaron los <span class="k">pases</span><br>de un balón.</div>
+<div id="iris" style="position:absolute;inset:0;background:radial-gradient(circle at 540px 1000px, transparent 0, transparent 180px, rgba(3,2,8,.96) 260px);opacity:0"></div>
 </div>
-
-<audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="10" data-track-index="3"></audio>
-<audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="10" data-track-index="4"></audio>
-<audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="10" data-track-index="2"></audio>
+<!-- ESCENA 4: oportunidades que pasan -->
+<div id="s4" class="scene clip" data-start="16.2" data-duration="14" data-track-index="0" data-track-kind="graphics">
+<svg viewBox="0 0 1080 1920"><defs>
+<linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".6" stop-color="#1B0E45"/><stop offset="1" stop-color="#4B1F86"/></linearGradient>
+<linearGradient id="dr4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7D6"/><stop offset="1" stop-color="#F5C35B"/></linearGradient>
+<filter id="glow4"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="blur4" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="30"/></filter></defs>
+<rect width="1080" height="1920" fill="url(#bg4)"/>
+<g fill="#fff" opacity=".6"><circle cx="120" cy="300" r="2"/><circle cx="880" cy="220" r="2.5"/><circle cx="600" cy="420" r="1.5"/><circle cx="300" cy="560" r="2"/></g>
+<g id="doors">
+<g class="dr" transform="translate(220 1060)"><rect x="-60" y="-200" width="120" height="200" rx="60" fill="#F5D76E" filter="url(#blur4)" opacity=".7"/><path d="M-50 0 V-140 A50 50 0 0 1 50 -140 V0Z" fill="url(#dr4)"/></g>
+<g class="dr" transform="translate(540 1000)"><rect x="-60" y="-200" width="120" height="200" rx="60" fill="#F5D76E" filter="url(#blur4)" opacity=".7"/><path d="M-50 0 V-140 A50 50 0 0 1 50 -140 V0Z" fill="url(#dr4)"/></g>
+<g class="dr" transform="translate(860 1060)"><rect x="-60" y="-200" width="120" height="200" rx="60" fill="#F5D76E" filter="url(#blur4)" opacity=".7"/><path d="M-50 0 V-140 A50 50 0 0 1 50 -140 V0Z" fill="url(#dr4)"/></g>
+</g>
+<g id="s4hill"><path d="M0 1180 C200 1120 380 1170 540 1140 C700 1110 880 1160 1080 1130 V2300 H0Z" fill="#0B0720"/>
+<path id="s4ridge" pathLength="1" stroke-dasharray="1" d="M0 1180 C200 1120 380 1170 540 1140 C700 1110 880 1160 1080 1130" fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".7" filter="url(#glow4)"/></g>
+<g transform="translate(0 1150)"><g id="w4"><g id="w4in">
+<path d="M-22 0 L-18 -110 Q0 -128 18 -110 L22 0Z M-30 -105 Q-40 -150 -2 -170 Q30 -165 28 -120Z" fill="#05030C"/><circle cx="0" cy="-190" r="24" fill="#05030C"/>
+<path d="M-24 -190 A24 24 0 0 1 24 -190" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow4)"/>
+<path id="blind" d="M-26 -194 H26" stroke="#9B8CFF" stroke-width="6" opacity="0"/></g></g></g>
+</svg>
+<div class="brand">MENTE CUÁNTICA</div>
+</div>
+<!-- ESCENA 5: CTA -->
+<div id="s5" class="scene clip" data-start="30.2" data-duration="9.8" data-track-index="0" data-track-kind="graphics">
+<svg viewBox="0 0 1080 1920"><defs>
+<radialGradient id="cta" cx="540" cy="820" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5D76E" stop-opacity=".45"/><stop offset=".5" stop-color="#4B1F86" stop-opacity=".5"/><stop offset="1" stop-color="#05040E" stop-opacity="1"/></radialGradient>
+<filter id="glow5"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1080" height="1920" fill="#05040E"/><rect id="ctaGlow" width="1080" height="1920" fill="url(#cta)"/>
+<g id="g5" transform="translate(540 1080)"><g id="g5in">
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0 L100 0 C95 -40 90 -80 70 -110 L60 0 L-60 0 L-70 -110 C-90 -80 -95 -40 -100 0Z" fill="#07050F"/>
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0" fill="none" stroke="#F5D76E" stroke-width="5" filter="url(#glow5)"/>
+<circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/></g></g>
+</svg>
+<div class="brand">MENTE CUÁNTICA</div>
+<div id="bigword" style="position:absolute;top:1150px;width:100%;text-align:center;font-weight:700;font-size:150px;letter-spacing:6px;color:#F5D76E;text-shadow:0 0 40px rgba(245,215,110,.8)">GORILA</div>
+<div id="cmt" style="position:absolute;top:1340px;width:100%;text-align:center;font-weight:500;font-size:44px;color:#fff">Coméntalo y te comparto el video completo</div>
+</div>
+<div id="caps" class="scene clip" data-start="0" data-duration="40" data-track-index="1" data-track-kind="captions" style="pointer-events:none">
+<div id="k0" class="cap">Por esta razón no</div>
+<div id="k1" class="cap">ves las <span class="k">oportunidades</span> que</div>
+<div id="k2" class="cap">tienes justo delante.</div>
+<div id="k3" class="cap">En 1999 en <span class="k">Harvard</span></div>
+<div id="k4" class="cap">pusieron a un grupo</div>
+<div id="k5" class="cap">de personas a contar</div>
+<div id="k6" class="cap">los <span class="k">pases</span> de un</div>
+<div id="k7" class="cap">balón.</div>
+<div id="k8" class="cap">En <span class="k">mitad</span> del video,</div>
+<div id="k9" class="cap">un hombre disfrazado de</div>
+<div id="k10" class="cap"><span class="k">gorila</span> cruzó la escena,</div>
+<div id="k11" class="cap">se golpeó el pecho</div>
+<div id="k12" class="cap">y se fue.</div>
+<div id="k13" class="cap">Casi la <span class="k">mitad</span> nunca</div>
+<div id="k14" class="cap">lo vio.</div>
+<div id="k15" class="cap">No estaba <span class="k">escondido,</span></div>
+<div id="k16" class="cap">su <span class="k">cerebro</span> decidió que</div>
+<div id="k17" class="cap">no era importante.</div>
+<div id="k18" class="cap">Tu <span class="k">cerebro</span> hace lo</div>
+<div id="k19" class="cap">mismo contigo todos los</div>
+<div id="k20" class="cap">días,</div>
+<div id="k21" class="cap">solo te muestra lo</div>
+<div id="k22" class="cap">que <span class="k">tú</span> le dijiste</div>
+<div id="k23" class="cap">que <span class="k">importa.</span></div>
+<div id="k24" class="cap">Si no cambias lo</div>
+<div id="k25" class="cap">que <span class="k">buscas,</span></div>
+<div id="k26" class="cap">las <span class="k">oportunidades</span> pasan frente</div>
+<div id="k27" class="cap">a ti como ese</div>
+<div id="k28" class="cap"><span class="k">gorila.</span></div>
+<div id="k29" class="cap">Si sientes que las</div>
+<div id="k30" class="cap"><span class="k">oportunidades</span> pasan frente a</div>
+<div id="k31" class="cap">ti y no las</div>
+<div id="k32" class="cap">ves y quieres entrenar</div>
+<div id="k33" class="cap">tu <span class="k">cerebro</span> para verlas,</div>
+<div id="k34" class="cap">comenta <span class="k">gorila</span> y te</div>
+<div id="k35" class="cap">comparto el video <span class="k">completo.</span></div>
+</div>
+<audio id="musica" class="clip" src="assets/musica-completa.wav" data-start="0" data-duration="40" data-track-index="3"></audio>
+<audio id="sfx" class="clip" src="assets/sfx-completo.wav" data-start="0" data-duration="40" data-track-index="4"></audio>
+<audio id="voz" class="clip" src="assets/voz-completa.wav" data-start="0" data-duration="40" data-track-index="2"></audio>
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-// ESCENA 1 — todo se mueve
-tl.fromTo("#s1light", {opacity:0, scale:.6, transformOrigin:"540px 1000px"}, {opacity:1, scale:1, duration:1.6, ease:"power2.out"}, 0.3);
-tl.fromTo("#s1door", {opacity:.1}, {opacity:1, duration:1.0, ease:"power2.out"}, 0.5);
-tl.fromTo("#doorline", {attr:{"stroke-dashoffset":1}}, {attr:{"stroke-dashoffset":0}, duration:1.2, ease:"power2.inOut"}, 0.4);
-tl.fromTo("#rays", {opacity:0, rotation:-8}, {opacity:.55, rotation:8, duration:4.2, ease:"sine.inOut"}, 0.6);
-tl.fromTo("#ridge", {attr:{"stroke-dashoffset":1}}, {attr:{"stroke-dashoffset":0}, duration:1.6, ease:"power2.out"}, 0.2);
-gsap.utils.toArray("#s1stars .st").forEach((el,i)=>{ tl.fromTo(el,{opacity:.15},{opacity:1,duration:.45,ease:"sine.inOut",yoyo:true,repeat:4},0.1+i*0.17); });
-gsap.utils.toArray("#s1dust .du").forEach((el,i)=>{ tl.fromTo(el,{y:40,x:0,opacity:0},{y:-140-i*18,x:(i%2?30:-30),opacity:1,duration:3.6,ease:"sine.inOut"},0.4+i*0.08); });
-tl.fromTo("#s1far", {scale:1}, {scale:1.05, duration:4.5, ease:"none"}, 0);
-tl.fromTo("#s1mid", {scale:1}, {scale:1.08, duration:4.5, ease:"none"}, 0);
-tl.fromTo("#s1near", {scale:1, y:0}, {scale:1.14, y:40, duration:4.5, ease:"none"}, 0);
-// la persona camina hacia la luz y se detiene
-tl.fromTo("#walker", {x:-260}, {x:0, duration:2.6, ease:"power2.out"}, 0.2);
-for(let k=0;k<6;k++){ tl.to("#walkerInner",{y:-10,duration:.2,ease:"sine.out",yoyo:true,repeat:1},0.2+k*0.42); }
-tl.to("#walkerInner",{rotation:-4,transformOrigin:"0px -190px",duration:.5,ease:"sine.inOut",yoyo:true,repeat:1},3.0);
-// subtítulos con rebote
-tl.fromTo("#c1a", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 0.1);
-tl.to("#c1a", {opacity:0, y:-20, duration:.2}, 2.5);
-tl.fromTo("#c1b", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 2.6);
-tl.to("#c1b", {opacity:0, y:-20, duration:.2}, 4.25);
-// ESCENA 2 — el reflector barre y se fija
-tl.fromTo("#s2spot", {opacity:0, rotation:24}, {opacity:1, rotation:0, duration:1.2, ease:"power3.out"}, 4.55);
-tl.to("#s2spot", {rotation:-2, duration:2.2, ease:"sine.inOut", yoyo:true, repeat:1}, 5.8);
-tl.fromTo("#s2players", {opacity:0, y:30}, {opacity:1, y:0, duration:.6, ease:"power2.out"}, 4.8);
-tl.fromTo("#tag", {opacity:0, scale:1.25}, {opacity:1, scale:1, duration:.7, ease:"back.out(2)"}, 4.9);
-// el público se mueve
-gsap.utils.toArray("#s2crowd .head").forEach((el,i)=>{ tl.to(el,{attr:{cy:"-=14"},duration:.35,ease:"sine.inOut",yoyo:true,repeat:5},4.7+i*0.21); });
-tl.fromTo("#s2crowd", {y:80}, {y:0, duration:5.5, ease:"power1.out"}, 4.5);
-// el balón vuela en arco y los jugadores saltan al recibir
-const pass=(t,x1,x2,catcher)=>{ tl.to("#ball",{attr:{cx:x2},duration:.7,ease:"none"},t); tl.to("#ball",{attr:{cy:880},duration:.35,ease:"power2.out"},t); tl.to("#ball",{attr:{cy:1050},duration:.35,ease:"power2.in"},t+.35); tl.to(catcher,{y:-26,duration:.15,ease:"power2.out",yoyo:true,repeat:1},t+.62); };
-tl.set("#ball",{attr:{cx:330,cy:1050}},4.5);
-pass(6.3,330,540,"#p3"); pass(7.1,540,750,"#p2"); pass(7.9,750,540,"#p3"); pass(8.7,540,330,"#p1");
-tl.fromTo("#c2a", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 4.6);
-tl.to("#c2a", {opacity:0, y:-20, duration:.2}, 6.25);
-tl.fromTo("#c2b", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 6.35);
+// E1 puerta
+tl.fromTo("#s1light",{opacity:0,scale:.6,transformOrigin:"540px 1000px"},{opacity:1,scale:1,duration:1.4,ease:"power2.out"},0.2);
+tl.fromTo("#s1door",{opacity:.1},{opacity:1,duration:.9},0.3);
+tl.fromTo("#doorline",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.1,ease:"power2.inOut"},0.3);
+tl.fromTo("#rays",{opacity:0,rotation:-8},{opacity:.55,rotation:8,duration:3.2,ease:"sine.inOut"},0.4);
+tl.fromTo("#ridge",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.4},0.1);
+gsap.utils.toArray("#s1stars .st").forEach((el,i)=>{tl.fromTo(el,{opacity:.15},{opacity:1,duration:.4,yoyo:true,repeat:3},0.1+i*0.15);});
+gsap.utils.toArray("#s1dust .du").forEach((el,i)=>{tl.fromTo(el,{y:40,opacity:0},{y:-120-i*15,x:(i%2?30:-30),opacity:1,duration:2.8,ease:"sine.inOut"},0.3+i*0.06);});
+tl.fromTo("#s1near",{scale:1,y:0},{scale:1.12,y:40,duration:3.4,ease:"none"},0);
+tl.fromTo("#s1mid",{scale:1},{scale:1.07,duration:3.4,ease:"none"},0);
+tl.fromTo("#walker",{x:-260},{x:0,duration:2.4,ease:"power2.out"},0.1);
+for(let k=0;k<5;k++){tl.to("#walkerInner",{y:-10,duration:.2,yoyo:true,repeat:1},0.1+k*0.42);}
+// E2 foco y pases
+tl.fromTo("#s2spot",{opacity:0,rotation:24},{opacity:1,rotation:0,duration:1.1,ease:"power3.out"},3.45);
+tl.to("#s2spot",{rotation:-2,duration:2,yoyo:true,repeat:1,ease:"sine.inOut"},4.6);
+tl.fromTo("#s2players",{opacity:0,y:30},{opacity:1,y:0,duration:.6},3.6);
+tl.fromTo("#tag",{opacity:0,scale:1.25},{opacity:1,scale:1,duration:.7,ease:"back.out(2)"},3.7);
+tl.to("#tag",{opacity:0,duration:.4},8.9);
+gsap.utils.toArray("#s2crowd .head").forEach((el,i)=>{tl.to(el,{attr:{cy:"-=14"},duration:.35,yoyo:true,repeat:9,ease:"sine.inOut"},3.6+i*0.21);});
+tl.fromTo("#s2crowd",{y:80},{y:0,duration:5,ease:"power1.out"},3.4);
+tl.set("#ball",{attr:{cx:330,cy:1050}},3.4);
+const pass=(t,x2,c)=>{tl.to("#ball",{attr:{cx:x2},duration:.7,ease:"none"},t);tl.to("#ball",{attr:{cy:880},duration:.35,ease:"power2.out"},t);tl.to("#ball",{attr:{cy:1050},duration:.35,ease:"power2.in"},t+.35);tl.to(c,{y:-26,duration:.15,yoyo:true,repeat:1},t+.62);};
+[[5.6,540,"#p3"],[6.4,750,"#p2"],[7.2,540,"#p3"],[8.0,330,"#p1"],[8.8,540,"#p3"],[9.6,750,"#p2"],[10.4,540,"#p3"],[11.2,330,"#p1"],[12.0,540,"#p3"],[12.8,750,"#p2"],[13.6,540,"#p3"],[14.4,330,"#p1"]].forEach(([t,x,c])=>pass(t,x,c));
+// E3 gorila: entra caminando, se golpea el pecho, sale
+tl.fromTo("#gorilaWrap",{x:0},{x:-710,duration:2.3,ease:"power1.out"},9.3);
+for(let k=0;k<6;k++){tl.to("#gorilaBody",{y:-12,rotation:(k%2?3:-3),transformOrigin:"0px 0px",duration:.19,yoyo:true,repeat:1},9.3+k*0.38);}
+for(let k=0;k<4;k++){tl.to(["#armL","#armR"],{x:(i)=>i?-22:22,duration:.08,yoyo:true,repeat:1},12.7+k*0.18);}
+tl.to("#gorila",{scale:1.06,transformOrigin:"0px -150px",duration:.36,yoyo:true,repeat:1},12.7);
+tl.to("#gorilaWrap",{x:-1500,duration:1.6,ease:"power1.in"},13.6);
+for(let k=0;k<4;k++){tl.to("#gorilaBody",{y:-12,duration:.19,yoyo:true,repeat:1},13.6+k*0.38);}
+tl.to("#s2spot",{opacity:.35,duration:.6},14.4);
+tl.to("#iris",{opacity:1,duration:1.4,ease:"power2.inOut"},16.2-1.6);
+// E4 caminante pasa frente a las puertas sin verlas
+tl.fromTo("#s4ridge",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.4},16.2);
+tl.fromTo("#w4",{x:-80},{x:1160,duration:13.5,ease:"none"},16.4);
+for(let k=0;k<32;k++){tl.to("#w4in",{y:-10,duration:.2,yoyo:true,repeat:1},16.4+k*0.42);}
+tl.to("#blind",{opacity:1,duration:.4},19.9);
+gsap.utils.toArray("#doors .dr").forEach((el,i)=>{const t=17+i*3.2;tl.fromTo(el,{opacity:0,scale:.6,transformOrigin:"0px 0px"},{opacity:1,scale:1,duration:.8,ease:"back.out(1.6)"},t);tl.to(el,{opacity:.08,duration:1.2},t+2.6);});
+// E5 CTA
+tl.fromTo("#ctaGlow",{opacity:0},{opacity:1,duration:1.2},30.2);
+tl.fromTo("#g5",{y:400},{y:0,duration:1.4,ease:"power3.out"},30.3);
+for(let k=0;k<8;k++){tl.to("#g5in",{rotation:(k%2?4:-4),transformOrigin:"0px 0px",duration:.5,yoyo:true,repeat:1,ease:"sine.inOut"},31.7+k*1.0);}
+tl.fromTo("#bigword",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.6,ease:"back.out(2.2)"},36.2);
+tl.to("#bigword",{scale:1.06,duration:.5,yoyo:true,repeat:5,ease:"sine.inOut"},36.9);
+tl.fromTo("#cmt",{opacity:0,y:30},{opacity:1,y:0,duration:.5},36.9);
+// subtítulos
+tl.fromTo("#k0",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},0.0);tl.to("#k0",{opacity:0,duration:.1},0.74);
+tl.fromTo("#k1",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},0.82);tl.to("#k1",{opacity:0,duration:.1},1.96);
+tl.fromTo("#k2",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},2.04);tl.to("#k2",{opacity:0,duration:.1},3.48);
+tl.fromTo("#k3",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},3.56);tl.to("#k3",{opacity:0,duration:.1},5.76);
+tl.fromTo("#k4",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},5.84);tl.to("#k4",{opacity:0,duration:.1},6.66);
+tl.fromTo("#k5",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},6.74);tl.to("#k5",{opacity:0,duration:.1},7.66);
+tl.fromTo("#k6",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},7.74);tl.to("#k6",{opacity:0,duration:.1},8.42);
+tl.fromTo("#k7",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},8.5);tl.to("#k7",{opacity:0,duration:.1},9.14);
+tl.fromTo("#k8",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},9.22);tl.to("#k8",{opacity:0,duration:.1},10.24);
+tl.fromTo("#k9",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},10.32);tl.to("#k9",{opacity:0,duration:.1},11.28);
+tl.fromTo("#k10",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},11.36);tl.to("#k10",{opacity:0,duration:.1},12.58);
+tl.fromTo("#k11",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},12.66);tl.to("#k11",{opacity:0,duration:.1},13.56);
+tl.fromTo("#k12",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},13.64);tl.to("#k12",{opacity:0,duration:.1},14.44);
+tl.fromTo("#k13",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},14.52);tl.to("#k13",{opacity:0,duration:.1},15.32);
+tl.fromTo("#k14",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},15.4);tl.to("#k14",{opacity:0,duration:.1},16.14);
+tl.fromTo("#k15",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},16.22);tl.to("#k15",{opacity:0,duration:.1},17.48);
+tl.fromTo("#k16",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},17.56);tl.to("#k16",{opacity:0,duration:.1},18.62);
+tl.fromTo("#k17",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},18.7);tl.to("#k17",{opacity:0,duration:.1},19.84);
+tl.fromTo("#k18",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},19.92);tl.to("#k18",{opacity:0,duration:.1},20.74);
+tl.fromTo("#k19",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},20.82);tl.to("#k19",{opacity:0,duration:.1},22.04);
+tl.fromTo("#k20",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},22.12);tl.to("#k20",{opacity:0,duration:.1},22.78);
+tl.fromTo("#k21",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},22.86);tl.to("#k21",{opacity:0,duration:.1},23.68);
+tl.fromTo("#k22",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},23.76);tl.to("#k22",{opacity:0,duration:.1},24.50);
+tl.fromTo("#k23",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},24.58);tl.to("#k23",{opacity:0,duration:.1},25.60);
+tl.fromTo("#k24",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},25.68);tl.to("#k24",{opacity:0,duration:.1},26.36);
+tl.fromTo("#k25",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},26.44);tl.to("#k25",{opacity:0,duration:.1},27.08);
+tl.fromTo("#k26",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},27.16);tl.to("#k26",{opacity:0,duration:.1},28.54);
+tl.fromTo("#k27",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},28.62);tl.to("#k27",{opacity:0,duration:.1},29.36);
+tl.fromTo("#k28",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},29.44);tl.to("#k28",{opacity:0,duration:.1},30.32);
+tl.fromTo("#k29",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},30.4);tl.to("#k29",{opacity:0,duration:.1},31.12);
+tl.fromTo("#k30",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},31.2);tl.to("#k30",{opacity:0,duration:.1},32.68);
+tl.fromTo("#k31",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},32.76);tl.to("#k31",{opacity:0,duration:.1},33.26);
+tl.fromTo("#k32",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},33.34);tl.to("#k32",{opacity:0,duration:.1},34.76);
+tl.fromTo("#k33",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},34.84);tl.to("#k33",{opacity:0,duration:.1},36.14);
+tl.fromTo("#k34",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},36.22);tl.to("#k34",{opacity:0,duration:.1},37.38);
+tl.fromTo("#k35",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},37.46);tl.to("#k35",{opacity:0,duration:.1},39.92);
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
