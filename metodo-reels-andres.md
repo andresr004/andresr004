@@ -8,5 +8,10 @@
 5. **Moraleja:** la lección de la historia que se acaba de contar.
 6. **Llamado a la acción:** une **historia + moraleja + deseo** de la persona.
    - Fórmula: "Si tú también [te pasa lo de la historia] y quieres [deseo], comenta [PALABRA] y te comparto [el video largo o el recurso]."
+7. **Coherencia total:** cada Reel tiene UN solo mensaje central, escrito arriba del guion.
+   - El gancho promete ese mensaje, la historia lo demuestra, la moraleja lo dice claro y el CTA lo cierra.
+   - Cada frase nace de la anterior: nada de saltos ni de ideas nuevas que no se usen después.
+   - Se repite la misma palabra clave de principio a fin (ej.: "oportunidades"), no sinónimos que confundan.
+   - Que conecte: lenguaje sencillo, como si se lo contaras a un amigo, y que la persona se vea en la historia.
 
 Nota para la fase 5: "comenta PALABRA y te lo envío" requiere responder esos comentarios o mensajes de forma automática. Se puede hacer con la bandeja de entrada de Zernio.
