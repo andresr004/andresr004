@@ -39,6 +39,7 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
 - **Cada movimiento visual lleva su sonido**, sutil y por debajo de la voz: *whoosh* en transiciones y zooms, *pop* o *click* cuando aparece un texto u objeto, *riser* (tono que sube) antes de una revelación, impacto suave cuando se enciende la luz o cae un dato clave.
 - **Música:** electrónica ambiental y cinematográfica, misteriosa, siempre un paso por debajo de la voz. Cambia de ánimo por sección: más ligera al explicar, tensa en el conflicto, épica en el clímax.
 - **De dónde sale el sonido:** música electrónica y efectos REALES de Mixkit (mixkit.co, gratis, uso comercial sin atribución). Andrés rechazó los efectos sintéticos hechos por código: suenan artificiales. Nunca Magnific. Cómo se mezcla: `reels/reel-01/` (música a ~0,28 de volumen, efectos entre 0,15 y 0,45, voz al frente).
+- **Volumen de la música (corrección de Andrés, 2026-12-20): debe ir BAJA.** En el video largo 01 quedó demasiado fuerte a -22 LUFS. Regla: música a unos **-34 LUFS**, al menos **12 dB por debajo de la voz**, y con ducking (que baje aún más mientras habla el narrador: `sidechaincompress` de ffmpeg con la voz como control). Solo sube un poco en pausas o momentos dramáticos sin voz. Antes de renderizar, mide con `ffmpeg -af ebur128` la voz y la música por separado.
 - **Mezcla:** la voz manda. La música y los efectos bajan cuando entra la voz y solo suben en los momentos dramáticos.
 
 ## Formatos
