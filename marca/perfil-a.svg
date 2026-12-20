@@ -24,4 +24,5 @@
 <path d="M702 520 A165 165 0 0 1 660 580" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
 </g>
 <g fill="#FFF1B8" filter="url(#glow)"><circle cx="350" cy="250" r="5"/><circle cx="720" cy="230" r="4"/><circle cx="640" cy="160" r="3"/><circle cx="420" cy="140" r="3"/><circle cx="800" cy="330" r="3"/><circle cx="270" cy="380" r="3.5"/></g>
+<g fill="#FFF1B8" filter="url(#glow)"><ellipse cx="482" cy="470" rx="17" ry="20"/><ellipse cx="598" cy="470" rx="17" ry="20"/></g>
 </svg>
