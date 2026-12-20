@@ -37,6 +37,8 @@ Los mismos temas que atraen a su audiencia (mente, manifestación, energía, cre
 ## Reglas de la fase 1 (definidas por Andrés)
 - Referentes de la fase 1: **Kurzgesagt** (estructura y estilo), **Laín García Calvo** y **Javi Rodríguez Experto** (temas y audiencia). Las 10 ideas salen de los virales de Laín y de Javi.
 - Cada vez se generan **10 ideas** y siempre se escoge **la más fuerte** para el guion.
+- **Nunca repetir:** antes de elegir, se revisa `ideas-usadas.md`. Si la idea más fuerte ya se usó, o se parece mucho a una usada (mismo tema, mismo ángulo o mismo gancho), se toma la segunda mejor, y así sucesivamente. Al escribir un guion, su idea se anota en ese registro.
+- Para que el canal no se sienta igual con el tiempo, se varían también los ganchos, los ejemplos y los estudios citados, no solo los temas.
 - Nada de datos inventados: cada dato con fuente real. Lo espiritual se trata con respeto, diciendo qué está probado y qué no.
 - Prohibidas las promesas milagrosas ("manifestó y al otro día se volvió millonario").
 
