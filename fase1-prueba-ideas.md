@@ -19,6 +19,26 @@ Sus testimonios y anuncios de la mentoría se quedan en 3–8K. **Lo que da vist
 - **Emoción:** el dolor por el dinero y la esperanza de abundancia.
 - **Cierre:** venta de la mentoría con urgencia y escasez.
 
+## Qué funciona en Javi Rodríguez Experto (@soyjavirodriguez, ~128K suscriptores, últimos 4 meses)
+| Video | Vistas |
+|---|---|
+| Esta técnica de David Hawkins cambiará tu vida | 339K |
+| He leído *Dejar Ir* +100 veces, esto es lo que aprendí | 172K |
+| Cuando Dios está a punto de darte riqueza, este vídeo llegará a ti | 137K |
+| Dios te enviará este vídeo cuando más lo necesites | 136K |
+| El libro más peligroso jamás escrito sobre la conciencia humana | 80K |
+
+**Patrones:** supera en vistas a Laín (picos de 100–340K).
+- **Resúmenes de autores y libros:** David Hawkins, *Dejar Ir*.
+- **Fórmulas de título:** "He leído X +100 veces…", "El libro más peligroso…", "Dios te enviará este vídeo…", "Cuando entiendes X, entiendes la realidad".
+- **Tema central:** manifestación, subconsciente, autoimagen y "cuántica".
+
+**Ideas nuevas que salen de Javi** (se suman al banco):
+11. **"Leí los estudios sobre 'dejar ir', esto dice la ciencia"**: la aceptación, la terapia de aceptación y compromiso (ACT) y por qué luchar contra un pensamiento lo refuerza (el efecto del oso blanco, de Wegner).
+12. **"El 'mapa de la conciencia' de David Hawkins, revisado por la ciencia"**: qué dice realmente, qué no se sostiene (la kinesiología aplicada) y qué sí estudia la neurociencia de las emociones.
+13. **"Tu autoimagen sí cambia lo que logras (y hay experimentos que lo prueban)"**: autoeficacia (Bandura) y la profecía autocumplida.
+14. **"No, la física cuántica no dice que crees tu realidad. Pero esto sí es real"**: desmonta el mito con respeto y explica qué sí hace el observador en la física.
+
 ## Nuestro ángulo
 Los mismos temas que atraen a su audiencia (mente, manifestación, energía, creencias), pero **explicados con ciencia real, al estilo Kurzgesagt**. Así ofrecemos la curiosidad de lo místico con la credibilidad de la ciencia, y la política de YouTube nos castiga menos.
 
