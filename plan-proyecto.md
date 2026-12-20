@@ -47,7 +47,7 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 - 2026-12-20 · Reel 1 «El gorila invisible»: Instagram https://www.instagram.com/reel/DhLdGRth2zn/ · YouTube https://www.youtube.com/watch?v=LqQqnaPyU7g · TikTok https://www.tiktok.com/@mente.cuantica1/video/7721441387824073985 · Facebook https://www.facebook.com/watch/?v=1488209639448520
 - 2026-12-20 · Video largo 01 «Tu cerebro SÍ puede manifestar» (4:09): https://www.youtube.com/watch?v=97NCitFjpis
 
-## Tarea diaria programada (creada 2026-12-20)
-- "Mente Cuántica · producción diaria" (trig_01KKBdg4zgSDff2wreLeEz6A): todos los días a las 7:41 a. m. (Colombia) abre una sesión nueva que hace las fases 1 a 6.
+## Tarea diaria programada (2026-12-20)
+- "Mente Cuántica · producción diaria" (trig_01LVuPKJWXJ95gsegGoGFgCh): todos los días a las 7:41 a. m. (Colombia) despierta el chat principal (session_017FF1WyuPXmbZRQTgkEY5Y5), que ya tiene las claves, y hace las fases 1 a 6.
 - Programación: Reels (Instagram, TikTok y YouTube Shorts) a las 10:00, 14:00 y 17:00; video largo de YouTube a las 16:00.
-- Necesita en las variables del entorno "Default": GEMINI_API_KEY, ZERNIO_KEY_IG_YT, ZERNIO_KEY_TT_FB, TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID.
+- Riesgo: si ese chat se resume y pierde las claves, la tarea avisa y se detiene. Solución definitiva pendiente: guardar las claves en el entorno.
