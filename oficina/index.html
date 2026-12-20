@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oficina Mente Cuántica</title>
+<meta name="claude:search" content="Oficina visual del equipo de agentes de IA de un canal de contenido. Una escena ilustrada de oficina nocturna con seis escritorios, cada agente en silueta frente a su pantalla, y tarjetas con su rol, fase, estado, última actividad y un botón para abrir su chat. Fondo violeta noche con acentos dorados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0718;--band:#140d33;--card:#1b1240;--ink:#f3f0ff;--mute:#b9b0e6;--gold:#F5D76E;--vio:#9B8CFF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:radial-gradient(ellipse at 50% 120%,rgba(245,215,110,.28),transparent 55%),linear-gradient(#05040e,#1b0e45 70%,#3a1670);padding:44px 0 32px;position:relative;overflow:hidden}
+.brand{font:500 13px "Space Grotesk",sans-serif;letter-spacing:.32em;color:#c9c0ff;text-transform:uppercase}
+header h1{font-size:clamp(32px,6vw,52px);margin-top:10px}
+header h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 24px rgba(245,215,110,.45)}
+header p{color:var(--mute);max-width:660px;margin:12px 0 0}
+.scene{margin-top:26px;border-radius:22px;overflow:hidden;border:1px solid rgba(155,140,255,.3);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(245,215,110,.08);background:#05040e}
+.scene svg{display:block;width:100%;height:auto}
+.scene a .plate{transition:stroke .2s}
+.scene a:hover .plate,.scene a:focus-visible .plate{stroke:#fff}
+.scene a:focus{outline:none}
+.scene a:hover .halo{opacity:1}
+.snap{margin:10px 2px 0;font-size:13px;color:var(--mute)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.flow span{background:rgba(255,255,255,.06);border:1px solid rgba(155,140,255,.35);border-radius:999px;padding:6px 14px;font-size:14px}
+.flow b{color:var(--gold)}
+main{padding:36px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:linear-gradient(180deg,var(--card),#120c2c);border:1px solid rgba(155,140,255,.25);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.card.jefe{border-color:rgba(245,215,110,.6);box-shadow:0 0 40px rgba(245,215,110,.12)}
+.top{display:flex;gap:14px;align-items:center}
+.top svg{flex:none}
+.top h3{font-size:22px}
+.fase{color:var(--vio);font-size:14px}
+.card p{margin:0;color:var(--mute)}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;background:rgba(155,140,255,.14);border:1px solid rgba(155,140,255,.45);color:#ddd8ff}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.pill.wait{color:#c9c0ff}.pill.work{color:var(--gold);border-color:rgba(245,215,110,.6);background:rgba(245,215,110,.12)}.pill.done{color:#8ee6b0;border-color:rgba(142,230,176,.5);background:rgba(142,230,176,.1)}
+.act{font-size:14px;background:rgba(255,255,255,.04);border-radius:10px;padding:8px 12px;color:var(--ink)}
+.act b{color:var(--gold);font-weight:600}
+.act small{display:block;margin-top:2px}
+.sub,.files{font-size:14px;color:var(--ink)}
+.sub b,.files b{color:var(--gold);font-weight:600}
+.btn{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--gold);color:#140d33;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+section{margin-top:44px}
+section h2{font-size:28px;margin-bottom:14px}
+.todo{display:grid;gap:8px;padding:0;margin:0 0 10px;list-style:none}
+.todo li{background:var(--band);border-radius:12px;padding:12px 16px;display:flex;gap:12px;align-items:baseline}
+.todo li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--who,var(--vio));transform:translateY(-1px)}
+.todo li.tu{--who:var(--gold)}
+.todo li.ok{color:var(--mute)}
+.todo li.ok::before{content:"✔";width:auto;height:auto;background:none;color:#8ee6b0;font-size:14px}
+.todo li i{font-style:normal;color:var(--gold);font-size:14px}
+small{color:var(--mute)}
+@keyframes flick{0%,100%{opacity:.95}45%{opacity:.8}50%{opacity:1}52%{opacity:.7}55%{opacity:.95}}
+@keyframes floaty{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
+@keyframes breathe{0%,100%{opacity:.75}50%{opacity:1}}
+@keyframes type{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(1)}}
+.scr{animation:flick 6s infinite}
+.pt{animation:floaty linear infinite}
+.beam{animation:breathe 7s ease-in-out infinite}
+.ln{transform-box:fill-box;transform-origin:left center;animation:type 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.scr,.pt,.beam,.ln{animation:none}.pt{opacity:.6}}
+.ptitle{font-size:24px;margin:30px 0 12px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:22px 18px;counter-reset:s}
+.step{position:relative;background:linear-gradient(180deg,#1b1240,#120c2c);border:1px solid rgba(155,140,255,.35);border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;gap:4px;min-height:132px}
+.step:first-child{border-color:rgba(245,215,110,.7)}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);color:#F5D76E;font-weight:700;font-size:18px}
+.step .num{position:absolute;top:-10px;left:-8px;width:26px;height:26px;border-radius:50%;background:#F5D76E;color:#140d33;font:700 14px/26px "Space Grotesk",sans-serif;text-align:center}
+.step .ic{font-size:24px}.step b{font-family:"Space Grotesk",sans-serif;font-size:16px}.step small{color:#b9b0e6;font-size:13px;line-height:1.35}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">Mente Cuántica</div>
+<h1>Oficina de <em>Mente Cuántica</em></h1>
+<p>Tu equipo de agentes trabajando de noche. Toca un escritorio o el botón "Hablar" para abrir el chat de cada uno, revisar su trabajo y enseñarle. Lo que le enseñes queda guardado en el repositorio.</p>
+<div class="scene" id="scene" role="group" aria-label="Escena de la oficina con los seis agentes"></div>
+<p class="snap" id="snap"></p>
+<h2 class="ptitle">Paso a paso de cada día</h2><div class="steps"><div class="step"><span class="num">1</span><span class="ic" aria-hidden="true">🧭</span><b>Jefe</b><small>Arranca el día y reparte el trabajo</small></div><div class="step"><span class="num">2</span><span class="ic" aria-hidden="true">🔎</span><b>Investigador</b><small>Virales del último año → 10 ideas → elige la más fuerte sin repetir</small></div><div class="step"><span class="num">3</span><span class="ic" aria-hidden="true">📝</span><b>Guionista YouTube</b><small>Guion largo con fuentes reales</small></div><div class="step"><span class="num">4</span><span class="ic" aria-hidden="true">🎬</span><b>Guionista Reels</b><small>3 Reels con tu método</small></div><div class="step"><span class="num">5</span><span class="ic" aria-hidden="true">🎨</span><b>Productor-Editor</b><small>Videos en estilo Foco Dorado: animación, voz y sonido</small></div><div class="step"><span class="num">6</span><span class="ic" aria-hidden="true">🖼️</span><b>Miniaturista</b><small>Miniaturas A y B</small></div><div class="step"><span class="num">7</span><span class="ic" aria-hidden="true">📣</span><b>Publicador</b><small>Instagram, YouTube, TikTok y Facebook</small></div><div class="step"><span class="num">8</span><span class="ic" aria-hidden="true">📲</span><b>Telegram</b><small>Te avisa: links, estadísticas y errores</small></div></div>
+</div></header>
+<main><div class="wrap">
+<div class="grid" id="agents"></div>
+<section><h2>Pendientes</h2><ul class="todo" id="todo"></ul><small>Dorado: te toca a ti · Violeta: lo hace el equipo · ✔ Hecho</small></section>
+</div></main>
+<script>
+{
+const S="https://claude.ai/code/";
+const SNAP="20 de diciembre de 2026, 4:06 p. m. (hora de Colombia)";
+const ST={wait:"Esperando instrucciones",work:"Trabajando",done:"Terminó"};
+const A=[
+{n:"Jefe",f:"Coordina todo",id:"session_017FF1WznJvTWmvma1zWMkmq",d:"Decide el plan del día, revisa que cada agente cumpla las reglas y te rinde cuentas.",s:"los 6 agentes del equipo",x:"plan-proyecto.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
+{n:"Investigador",f:"Fase 1",id:"session_017FF1X11ZePDRffw3RbfCra",d:"Busca los virales del último año de Laín, Javi y Kurzgesagt, saca 10 ideas y elige la más fuerte sin repetir.",s:"uno por referente",x:"fase1-prueba-ideas.md · ideas-usadas.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
+{n:"Guionista YouTube",f:"Fase 2",id:"session_017FF1WzFbxfhNFViUP8a81b",d:"Escribe el guion largo con la estructura viral y fuentes reales.",s:"verificador de fuentes",x:"estructura-guion-viral.md · guion-01-manifestar.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
+{n:"Guionista Reels",f:"Fase 2",id:"session_017FF1X2dbMCSrKd539QfRAn",d:"Saca 3 Reels de cada guion con tu método: gancho en tú, historia, moraleja y CTA.",s:"uno por Reel",x:"metodo-reels-andres.md · guion-01-reels.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
+{n:"Productor-Editor",f:"Fases 3 y 4",id:"session_017FF1X1v8yk76dczN3UBprx",d:"Hace los videos en HyperFrames con el estilo Foco Dorado: animación, voz, música y efectos de Mixkit.",s:"escenas, sonido y revisión",x:"skill foco-dorado · reels/reel-01 · youtube/video-01",st:"done",la:"Terminó el video largo 01 (4:09), ya publicado en YouTube."},
+{n:"Publicador",f:"Fases 5 y 6",id:"session_017FF1Wzs792wE2jWde82Er4",d:"Publica en Instagram, YouTube, TikTok y Facebook con Zernio y te avisa por Telegram.",s:"estadísticas y alertas",x:"plan-proyecto.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
+{n:"Miniaturista",f:"Miniaturas",id:"session_017FF1X3sCvsyqXmnNufsTRv",d:"Diseña las miniaturas de YouTube (versiones A y B) con la estructura del canal y el estilo Foco Dorado.",s:"versión A y versión B",x:"miniaturas/ESTRUCTURA.md",st:"wait",la:"Recién creado (4:05 p. m.)."}
+];
+
+/* ---------- escena ilustrada ---------- */
+let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+const L={
+ wide:{W:1200,H:760,horizon:240,light:[600,0],
+  pos:[[600,232,.9],[300,246,.82],[900,246,.82],[160,575,.88],[460,585,.88],[760,585,.88],[1050,575,.88]]},
+ tall:{W:600,H:1250,horizon:190,light:[300,0],
+  pos:[[300,215,.9],[155,505,.86],[445,505,.86],[155,805,.9],[445,805,.9],[155,1085,.86],[445,1085,.86]]}
+};
+/* orden en pos: Jefe, Investigador, GYT, GReels, Productor, Publicador */
+function desk(a,i,x,y,s,uid){
+ const g=i===0, c=g?"#F5D76E":"#9B8CFF", hi=g?"#FFF1B8":"#d8d2ff";
+ const scrA=g?"url(#scrG"+uid+")":"url(#scrV"+uid+")";
+ const lines=[0,1,2,3].map(k=>`<rect class="ln" x="${-58+(k%2)*6}" y="${-118+k*14}" width="${70-k*9}" height="5" rx="2.5" fill="${hi}" opacity=".55" style="animation-delay:${(i*0.7+k*0.4).toFixed(1)}s"/>`).join("");
+ return `<a href="${S}${a.id}" aria-label="Abrir el chat de ${a.n}: ${ST[a.st]}">
+ <g transform="translate(${x} ${y}) scale(${s})">
+  <ellipse class="halo" cx="0" cy="-70" rx="130" ry="90" fill="url(#halo${g?"G":"V"}${uid})" opacity=".8" style="transition:opacity .2s"/>
+  <ellipse cx="0" cy="46" rx="150" ry="20" fill="#000" opacity=".45"/>
+  <!-- monitor -->
+  <rect x="-78" y="-150" width="156" height="96" rx="8" fill="#0B0816" stroke="${c}" stroke-opacity=".5"/>
+  <rect class="scr" x="-72" y="-144" width="144" height="84" rx="5" fill="${scrA}"/>
+  <g>${lines}</g>
+  <rect x="-8" y="-54" width="16" height="18" fill="#0B0816"/>
+  <!-- escritorio -->
+  <path d="M-140 -36 L140 -36 L160 0 L-160 0Z" fill="#120c2c" stroke="${c}" stroke-opacity=".35"/>
+  <path d="M-140 -36 L140 -36" stroke="${hi}" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M-160 0 L160 0 L160 14 L-160 14Z" fill="#07050F"/>
+  <path d="M-150 14 L-150 46 M150 14 L150 46" stroke="#07050F" stroke-width="8"/>
+  <rect x="88" y="-52" width="18" height="16" rx="3" fill="#0B0816" stroke="${c}" stroke-opacity=".4"/>
+  <!-- silla y personaje (de espaldas, mirando su pantalla) -->
+  <path d="M-46 64 Q-48 6 0 2 Q48 6 46 64Z" fill="#07050F"/>
+  <g filter="url(#glow${uid})">
+   <circle cx="0" cy="-30" r="22" fill="#07050F" stroke="${c}" stroke-width="2.5"/>
+   <path d="M-44 40 Q-44 -4 0 -6 Q44 -4 44 40Z" fill="#07050F" stroke="${c}" stroke-width="2.5"/>
+  </g>
+  <path d="M-12 -50 Q0 -56 12 -50" stroke="${hi}" stroke-width="2" fill="none" opacity=".8"/>
+  <!-- placa -->
+  <g transform="translate(0 80)">
+   <rect class="plate" x="-118" y="-4" width="236" height="62" rx="14" fill="rgba(11,8,22,.82)" stroke="${c}" stroke-opacity=".7" stroke-width="1.5"/>
+   <text x="0" y="22" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="22" fill="${g?"#F5D76E":"#fff"}">${a.n}</text>
+   <circle cx="-74" cy="40" r="4.5" fill="${a.st==="work"?"#F5D76E":a.st==="done"?"#8ee6b0":"#c9c0ff"}"/>
+   <text x="-64" y="45" font-family="Inter,sans-serif" font-size="14" fill="#c9c0ff">${ST[a.st]}</text>
+  </g>
+ </g></a>`;
+}
+function scene(k){
+ const l=L[k],{W,H,horizon:h}=l,uid=k; seed=k==="wide"?7:11;
+ const [lx]=l.light;
+ let stars="";for(let n=0;n<(k==="wide"?70:55);n++){const x=rnd()*W,y=rnd()*h*.85,r=rnd()*1.4+.3;stars+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#fff" opacity="${(.25+rnd()*.6).toFixed(2)}"/>`}
+ // ventanales con horizonte
+ const nw=k==="wide"?5:3, ww=W/nw;
+ let win="";for(let n=0;n<nw;n++){win+=`<rect x="${n*ww+10}" y="24" width="${ww-20}" height="${h-44}" rx="6" fill="none" stroke="#9B8CFF" stroke-opacity=".18" stroke-width="3"/>`}
+ let sky="M0 "+(h-20);for(let x=0;x<=W;x+=W/24){const t=h-20-(30+rnd()*70);sky+=` L${x.toFixed(0)} ${t.toFixed(0)} L${(x+W/24).toFixed(0)} ${t.toFixed(0)}`}sky+=` L${W} ${h-20} Z`;
+ // líneas de suelo en perspectiva
+ let fl="";for(let n=-8;n<=8;n++){fl+=`<line x1="${lx}" y1="${h}" x2="${lx+n*W/5}" y2="${H}" stroke="#9B8CFF" stroke-opacity=".07"/>`}
+ for(let n=1;n<7;n++){const y=h+(H-h)*Math.pow(n/7,1.6);fl+=`<line x1="0" y1="${y.toFixed(0)}" x2="${W}" y2="${y.toFixed(0)}" stroke="#9B8CFF" stroke-opacity=".06"/>`}
+ // partículas doradas
+ let pts="";for(let n=0;n<(k==="wide"?26:22);n++){const x=rnd()*W,y=h*.6+rnd()*(H-h*.6),d=(7+rnd()*9).toFixed(1),dl=(-rnd()*12).toFixed(1);pts+=`<circle class="pt" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(1+rnd()*1.8).toFixed(1)}" fill="#F5D76E" style="animation-duration:${d}s;animation-delay:${dl}s"/>`}
+ const jy=l.pos[0][1];
+ const order=[0,1,2,3,4,5,6];
+ const desks=order.map(i=>{const [x,y,s]=l.pos[i];return desk(A[i],i,x,y,s,uid)}).join("");
+ // plantas en primer plano
+ const plant=(x,fl)=>`<g transform="translate(${x} ${H}) scale(${fl} 1)"><path d="M0 0 C-10 -60 -50 -90 -70 -150 C-30 -120 -10 -90 0 -40 C5 -110 30 -160 60 -200 C40 -140 20 -90 10 -20 C30 -70 70 -100 100 -110 C60 -80 30 -40 20 0Z" fill="#07050F" stroke="#9B8CFF" stroke-opacity=".25"/></g>`;
+ return `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" aria-hidden="false">
+ <defs>
+  <linearGradient id="bg${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
+  <linearGradient id="hz${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B0478F" stop-opacity="0"/><stop offset=".7" stop-color="#B0478F" stop-opacity=".35"/><stop offset="1" stop-color="#F59E5B" stop-opacity=".45"/></linearGradient>
+  <linearGradient id="floor${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0f40"/><stop offset="1" stop-color="#0a0718"/></linearGradient>
+  <linearGradient id="beam${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".55"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></linearGradient>
+  <radialGradient id="pool${uid}"><stop offset="0" stop-color="#F5D76E" stop-opacity=".45"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloG${uid}"><stop offset="0" stop-color="#F5D76E" stop-opacity=".35"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+  <radialGradient id="haloV${uid}"><stop offset="0" stop-color="#9B8CFF" stop-opacity=".28"/><stop offset="1" stop-color="#9B8CFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="scrG${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8"/><stop offset="1" stop-color="#c99a2e"/></linearGradient>
+  <linearGradient id="scrV${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5cf0"/><stop offset="1" stop-color="#2a1a7a"/></linearGradient>
+  <radialGradient id="vig${uid}" cx=".5" cy=".45" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
+  <filter id="glow${uid}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft${uid}"><feGaussianBlur stdDeviation="18"/></filter>
+ </defs>
+ <rect width="${W}" height="${H}" fill="url(#bg${uid})"/>
+ <rect y="0" width="${W}" height="${h}" fill="#07050F" opacity=".35"/>
+ ${stars}
+ <rect x="0" y="${h*.45}" width="${W}" height="${h*.55}" fill="url(#hz${uid})"/>
+ <path d="${sky}" fill="#0B0816"/>
+ ${win}
+ <rect y="${h-20}" width="${W}" height="${H-h+20}" fill="url(#floor${uid})"/>
+ <rect y="${h-22}" width="${W}" height="4" fill="#9B8CFF" opacity=".25"/>
+ ${fl}
+ <g class="beam"><path d="M${lx-26} 0 L${lx+26} 0 L${lx+170} ${jy+70} L${lx-170} ${jy+70}Z" fill="url(#beam${uid})"/>
+ <ellipse cx="${lx}" cy="${jy+52}" rx="230" ry="46" fill="url(#pool${uid})"/></g>
+ <ellipse cx="${lx}" cy="6" rx="60" ry="16" fill="#FFF1B8" filter="url(#soft${uid})"/>
+ <path d="M${lx-34} 0 L${lx+34} 0 L${lx+22} 14 L${lx-22} 14Z" fill="#0B0816" stroke="#F5D76E" stroke-opacity=".7"/>
+ ${desks}
+ ${pts}
+ ${plant(-10,1)}${plant(W+10,-1)}
+ <rect width="${W}" height="${H}" fill="url(#vig${uid})" pointer-events="none"/>
+ <text x="${W/2}" y="${H-18}" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="13" letter-spacing="5" fill="#c9c0ff" opacity=".7">MENTE CUÁNTICA · OFICINA</text>
+ </svg>`;
+}
+const box=document.getElementById("scene"),mq=matchMedia("(max-width:700px)");
+const draw=()=>box.innerHTML=scene(mq.matches?"tall":"wide");
+draw();mq.addEventListener("change",draw);
+document.getElementById("snap").textContent=`Estado tomado el ${SNAP}. Es una foto del momento: se actualiza cuando Claude refresca la oficina.`;
+
+/* ---------- tarjetas ---------- */
+const fig=c=>`<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g${c}"><stop offset="0" stop-color="${c==0?'#F5D76E':'#9B8CFF'}" stop-opacity=".5"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient></defs><circle cx="28" cy="28" r="28" fill="url(#g${c})"/><circle cx="28" cy="20" r="8" fill="#07050f" stroke="${c==0?'#F5D76E':'#9B8CFF'}" stroke-width="2"/><path d="M14 50 Q14 32 28 32 Q42 32 42 50Z" fill="#07050f" stroke="${c==0?'#F5D76E':'#9B8CFF'}" stroke-width="2"/></svg>`;
+document.getElementById("agents").innerHTML=A.map((a,i)=>`<article class="card${i==0?' jefe':''}"><div class="top">${fig(i)}<div><h3>${a.n}</h3><div class="fase">${a.f}</div></div></div><span class="pill ${a.st}">${ST[a.st]}</span><p>${a.d}</p><div class="act"><b>Última actividad:</b> ${a.la}<small>Revisado: 20 dic · 12:22 p. m. (Colombia)</small></div><div class="sub"><b>Subagentes:</b> ${a.s}</div><div class="files"><b>Sus archivos:</b> ${a.x}</div><a class="btn" href="${S}${a.id}">Hablar con ${a.n}</a></article>`).join("");
+
+const T=[["ok","Fase 6 Telegram verificada"],["eq","Reel 1 completo <i>· en curso: el equipo lo está terminando y publicando</i>"],["tu","Darle tu opinión del sonido de los 10 s del Reel 1"],["eq","Preparar foto de perfil, biografía y banner de las redes"],["tu","Subir foto y biografía en Instagram, YouTube y TikTok"],["tu","Guardar en el entorno las claves de Zernio, Gemini y Telegram"],["eq","Programar la tarea diaria"],["eq","Verificar las fuentes del guion largo"]];
+document.getElementById("todo").innerHTML=T.map(([w,t])=>`<li class="${w}"><span>${t}</span></li>`).join("");
+}
+</script>
+</body>
+</html>
