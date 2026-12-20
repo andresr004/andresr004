@@ -39,6 +39,7 @@ Imagen en `miniaturas/referencias/lain-manifiesta-en-segundos.jpg` (solo referen
 ## Correcciones de Andrés (2026-12-20)
 - **El texto de la miniatura SIEMPRE es un titular llamativo y contraintuitivo**: algo que contradiga lo que la persona cree y la obligue a mirar (ej.: «TUS OJOS MIENTEN»). Nunca una frase neutra o descriptiva.
 - **La imagen debe ser explícita y fácil de entender.** Las siluetas negras abstractas no se entienden: el objeto clave (ej. el gorila) se dibuja reconocible, con cara y cuerpo, iluminado de lleno. Pocos elementos (2 como máximo además del texto).
+- **El titular sale del corazón del video, no es genérico.** Primero resumir el video y decir por qué es fuerte (la promesa o el descubrimiento); justo eso va en el titular, conectado con lo que la audiencia desea. Mal: «EL 50 % NO LO VE» (no se entiende). Bien: «EL 50 % NO SABE CÓMO MANIFESTAR SU REALIDAD». Por eso el texto puede tener de 4 a 8 palabras si hace falta para que se entienda (esto reemplaza el "máximo 3 palabras"): se pone en 2 o 3 líneas, con la palabra clave en dorado.
 - Antes de dibujar, contarle a Andrés cómo se haría y esperar su visto bueno.
 
 ## Prohibido
