@@ -22,6 +22,20 @@ Las hace el agente **Miniaturista**, siempre en estilo Foco Dorado (`.claude/ski
 - Medir en YouTube Studio: si el **CTR está por debajo del 6 %**, fallan la miniatura o el título. En el ejemplo, pasar de 1,9 % a 9,4 % se logró solo con esto.
 - Antes de diseñar: revisar las miniaturas de los videos más vistos del nicho sobre el mismo tema y proponerle a Andrés cómo se haría, antes de dibujar.
 
+## Cómo ver miniaturas de referencia (sin Gemini)
+- Buscar el video: `curl` a `https://www.youtube.com/results?search_query=...` con User-Agent de navegador y leer `ytInitialData` (trae ID, título, canal y vistas).
+- Descargar la miniatura: `https://i.ytimg.com/vi/ID/maxresdefault.jpg` (host habilitado en el entorno el 2026-12-20) y verla con Read.
+- La página del video y los subtítulos sí piden verificación anti-bot: para transcribir hace falta Gemini o que Andrés pegue la transcripción.
+
+## Referente del video 01: Laín, «Manifiesta en segundos. No estoy bromeando…» (ID 9lmyqQQ5ax8, 64K)
+Imagen en `miniaturas/referencias/lain-manifiesta-en-segundos.jpg` (solo referencia de diagramación, no se copia ni se publica). Cuadrícula 3×3:
+- **Fila de arriba, todo el ancho:** cinta roja con señal de advertencia amarilla y el texto «¡NO ABUSES DE ESTO!» (4 palabras, una línea, blanco-crema, ~15 % del alto). No repite el título.
+- **Centro (medio y abajo):** la persona, de frente, mirando a cámara, con las dos manos abiertas hacia el espectador (gesto de "alto").
+- **Izquierda:** figura meditando con chakras y destello de colores (lo místico).
+- **Derecha:** billetes y rosas (el deseo), con una flecha roja curva que baja desde la cinta y los señala.
+- **Fondo:** cielo estrellado oscuro. Tres elementos + cinta, colores muy saturados.
+- **Fórmula:** advertencia + «ESTO» sin decir qué es + flecha hacia el objeto de deseo.
+
 ## Prohibido
 - Caras reales, fotos, Magnific, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
 
