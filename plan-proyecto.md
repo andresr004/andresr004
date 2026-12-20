@@ -36,3 +36,8 @@ Cuando el flujo funcione, cada fase será un agente con su rol (Investigador, Gu
 ## Oficina (creada 2026-12-20)
 Página: https://claude.ai/artifact/9y4dX1K1ut1qKQZNWxASio
 Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmvma1zWMkmq · Investigador session_017FF1X11ZePDRffw3RbfCra · Guionista YouTube session_017FF1WzFbxfhNFViUP8a81b · Guionista Reels session_017FF1X2dbMCSrKd539QfRAn · Productor-Editor session_017FF1X1v8yk76dczN3UBprx · Publicador session_017FF1Wzs792wE2jWde82Er4
+
+## Reglas de publicación (Andrés, 2026-12-20)
+- Descripción que enganche fuerte en la primera línea (gancho contraintuitivo en "tú") + CTA "Comenta PALABRA".
+- Solo **3 hashtags** relevantes para posicionar (ej.: #manifestación #neurociencia #mentecuántica).
+- YouTube Shorts: título con gancho y #shorts.
