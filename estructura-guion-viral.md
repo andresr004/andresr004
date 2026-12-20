@@ -34,3 +34,11 @@ Fuente: "AI Just Crossed the Terrifying Line – Now What?" (25M de vistas, 29 m
 8. **Conclusión:** qué significa para el espectador, una postura clara y una frase final memorable.
 
 Para Shorts y Reels: usar solo los pasos 1, 4 y 7 (gancho, mecanismo y giro), en 30–60 s, y dejar un bucle abierto que lleve al video largo.
+
+## Regla de Andrés: coherencia y conexión (obligatoria)
+- **Un mensaje central** en una sola frase. Cada bloque, dato e historia existe para sostenerlo; si no lo sostiene, se corta.
+- **Hilo frase a frase:** cada frase nace de la anterior y lleva a la siguiente. Nada de saltos de tema sin un puente ("y eso explica por qué…", "pero aquí viene lo raro…").
+- **Transiciones entre bloques:** el cierre de un bloque abre la pregunta que responde el siguiente.
+- **Conectar con la persona:** hablarle a un "tú" con una situación que vive (ejemplos cotidianos, emociones reales) antes de dar el dato científico.
+- **Cierre que vuelve al inicio:** el final responde la pregunta del gancho y repite el mensaje central con otras palabras.
+- **Revisión final:** leer el guion en voz alta; si una frase suena suelta o no conecta, se reescribe.
