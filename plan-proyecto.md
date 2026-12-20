@@ -1,0 +1,17 @@
+# Plan del proyecto: canal de ciencia + mente con IA
+
+**Concepto:** temas de mente, manifestación y espiritualidad (los que les funcionan a Laín García Calvo y Javi Rodríguez) explicados con ciencia real, al estilo Kurzgesagt. En español.
+
+**Meta:** publicar todos los días un video largo de YouTube y un corto en Reels, TikTok y Shorts, de forma automática.
+
+## Fases
+1. **Investigación:** virales de los referentes → 10 ideas → la más fuerte que no esté usada. Ver `fase1-prueba-ideas.md` e `ideas-usadas.md`.
+2. **Guiones:** guion largo con la plantilla de `estructura-guion-viral.md`, más la versión corta y las fuentes reales.
+3. **Referentes y producción:** escenas, imágenes, animación y voz con IA; todo en una carpeta de Drive por video.
+4. **Edición:** montaje, subtítulos, música, formatos vertical y horizontal (la diseñamos juntos).
+5. **Publicación y medición:** publicación diaria; lo que funcione mejor alimenta la fase 1.
+
+Ninguna fase se programa hasta que Andrés lo diga.
+
+## Meta final: la "oficina"
+Cuando el flujo funcione, cada fase será un agente con su rol (Investigador, Guionista, Productor, Editor, Publicador) más un Jefe que coordina. Andrés tendrá una **oficina visual** donde ver a cada agente, revisar lo que hizo y hablar con él para corregirle o enseñarle. Por eso, todo lo que hace cada fase deja registro en este repositorio: así se puede auditar en la oficina.
