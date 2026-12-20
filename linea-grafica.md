@@ -9,3 +9,5 @@ Elegida por Andrés el 2026-12-20. Boceto: https://claude.ai/artifact/6aLAWtokh4
 - **Concepto:** "lo invisible se ilumina". Minimalista, místico y elegante.
 - **Animación:** las líneas se dibujan solas, con brillos suaves y profundidad por capas. Nada de 3D.
 - **Regla:** inspirado en Kurzgesagt en claridad y ritmo, pero sin copiar su estilo plano a color.
+
+**Regla:** prohibido usar Magnific o gastar sus créditos.
