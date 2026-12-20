@@ -13,6 +13,10 @@
 4. **Edición:** montaje, subtítulos, música, formatos vertical y horizontal (la diseñamos juntos).
 5. **Publicación y medición:** publicación diaria; lo que funcione mejor alimenta la fase 1.
 
+6. **Notificaciones y rendición de cuentas:** cada vez que se publica, Andrés recibe un aviso con los links. Además recibe un informe diario o semanal: qué se publicó, vistas, comentarios y qué idea sigue. Canales posibles: notificación push al celular (de la tarea programada), correo con Gmail, o WhatsApp con Zernio (requiere conectar un número de WhatsApp Business).
+
+**Cómo corre:** una tarea programada diaria en la nube abre una sesión nueva que ejecuta las fases 1 a 6 en orden. La publicación se hace con Zernio, que puede publicar al momento o dejar programado a una hora. Todo queda registrado en este repositorio.
+
 Ninguna fase se programa hasta que Andrés lo diga.
 
 ## Meta final: la "oficina"
