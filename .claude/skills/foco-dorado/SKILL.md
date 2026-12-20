@@ -51,3 +51,10 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
 - Usar Magnific o gastar sus créditos.
 - Diagramas planos como escena principal, emojis, 3D, fotos reales o caras reales.
 - Más de una luz fuerte que compita en la misma escena.
+
+## Video largo de YouTube: flujo técnico (video-01, 2026-12-20)
+- Proyecto: `youtube/video-01/`. Las escenas se generan con Python (`gen/lib.py` piezas, `gen/scenes.py` escenas, `gen/build.py` arma `index.html` con subtítulos; `gen/mix.py` mezcla música y efectos). Reutiliza las piezas, pero inventa escenas nuevas en cada video.
+- Voz: un bloque de Kokoro por sección del guion (em_alex, es, velocidad 0.95), unidos con 1,4 s de pausa y normalizados a -16 LUFS. Tiempos de palabra con faster-whisper (pasar audio como numpy, la versión de `av` instalada falla con archivos) y corregir nombres propios mal transcritos.
+- Música: una pista de Mixkit por ánimo de sección (cruces de 1,5 s), normalizada a -22 LUFS (6 dB bajo la voz). Efectos Mixkit por evento, en `sfx/`.
+- Fondos y suelos más anchos que el cuadro (x -400) para que los paneos de cámara no dejen bordes negros.
+- Un guion de ~700 palabras da ~4 min de voz, no 10–12: para un video más largo, el guion debe tener ~1.600 palabras.
