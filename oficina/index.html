@@ -75,6 +75,18 @@ small{color:var(--mute)}
 .step:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);color:#F5D76E;font-weight:700;font-size:18px}
 .step .num{position:absolute;top:-10px;left:-8px;width:26px;height:26px;border-radius:50%;background:#F5D76E;color:#140d33;font:700 14px/26px "Space Grotesk",sans-serif;text-align:center}
 .step .ic{font-size:24px}.step b{font-family:"Space Grotesk",sans-serif;font-size:16px}.step small{color:#b9b0e6;font-size:13px;line-height:1.35}
+dialog{width:min(560px,94vw);max-height:86vh;background:#140d33;color:#f3f0ff;border:1px solid rgba(245,215,110,.5);border-radius:18px;padding:16px;display:none;flex-direction:column;gap:10px}
+dialog[open]{display:flex}dialog::backdrop{background:rgba(3,2,10,.7)}
+.chead{display:flex;justify-content:space-between;align-items:center;margin:0}.chead h3{font-size:22px;color:#F5D76E}
+.x{background:none;border:0;color:#fff;font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
+.note{margin:0;font-size:13px;color:#b9b0e6}
+#msgs{overflow:auto;display:flex;flex-direction:column;gap:8px;min-height:160px;max-height:52vh}
+.m{padding:10px 12px;border-radius:12px;white-space:pre-wrap;font-size:15px;line-height:1.45}
+.m.u{align-self:flex-end;background:#F5D76E;color:#140d33}.m.a{align-self:flex-start;background:#1f1650;border:1px solid rgba(155,140,255,.35)}
+.cform{display:flex;gap:8px}.cform input{flex:1;font-size:16px;min-height:44px;border-radius:12px;border:1px solid rgba(155,140,255,.5);background:#0a0718;color:#fff;padding:0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.two .btn{margin:0;border:0;font:600 15px Inter,sans-serif;cursor:pointer}
+.btn.ghost{background:transparent;color:#F5D76E;border:1px solid #F5D76E}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
 </head>
 <body>
@@ -90,10 +102,15 @@ small{color:var(--mute)}
 <div class="grid" id="agents"></div>
 <section><h2>Pendientes</h2><ul class="todo" id="todo"></ul><small>Dorado: te toca a ti · Violeta: lo hace el equipo · ✔ Hecho</small></section>
 </div></main>
+<dialog id="chat" aria-labelledby="chatT"><form method="dialog" class="chead"><h3 id="chatT"></h3><button class="x" aria-label="Cerrar">✕</button></form>
+<p class="note">Solo para preguntar cómo va. Para que haga algo, usa «Darle una tarea».</p>
+<div id="msgs" aria-live="polite"></div>
+<form id="cform" class="cform"><label for="q" class="sr">Tu pregunta</label><input id="q" autocomplete="off" placeholder="¿Cómo vas con tu trabajo?"><button class="btn" type="submit">Enviar</button></form></dialog>
 <script>
 {
 const S="https://claude.ai/code/";
 const SNAP="20 de diciembre de 2026, 4:06 p. m. (hora de Colombia)";
+const LOG=["Coordinó la oficina; aún no arranca la tarea diaria (falta programarla).","Hizo la fase 1 de prueba: virales de Laín, Javi y Kurzgesagt con el filtro del último año; eligió la idea «tu cerebro sí puede manifestar».","Escribió el guion largo 01 (unas 700 palabras, con 7 fuentes). Pendiente: guiones de unas 1.600 palabras para videos de 10 min.","Escribió los 3 Reels del guion 01 con el método de Andrés; el Reel 1 «El gorila invisible» ya está publicado.","Hizo el Reel 1 (40 s) y el video largo 01 (4:09), ambos publicados. Nuevas reglas: música 12 dB bajo la voz y transiciones de música progresivas.","Publicó el Reel 1 en Instagram, YouTube, TikTok y Facebook, y el video largo 01 en YouTube; avisó por Telegram.","Hizo las miniaturas A «NO LO VES» (recomendada) y B «TU CEREBRO LO OCULTA» del video largo 01; esperan que Andrés elija."];
 const ST={wait:"Esperando instrucciones",work:"Trabajando",done:"Terminó"};
 const A=[
 {n:"Jefe",f:"Coordina todo",id:"session_017FF1WznJvTWmvma1zWMkmq",d:"Decide el plan del día, revisa que cada agente cumpla las reglas y te rinde cuentas.",s:"los 6 agentes del equipo",x:"plan-proyecto.md",st:"wait",la:"Sin actividad aún. Chat creado a las 12:12 p. m."},
@@ -118,7 +135,7 @@ function desk(a,i,x,y,s,uid){
  const g=i===0, c=g?"#F5D76E":"#9B8CFF", hi=g?"#FFF1B8":"#d8d2ff";
  const scrA=g?"url(#scrG"+uid+")":"url(#scrV"+uid+")";
  const lines=[0,1,2,3].map(k=>`<rect class="ln" x="${-58+(k%2)*6}" y="${-118+k*14}" width="${70-k*9}" height="5" rx="2.5" fill="${hi}" opacity=".55" style="animation-delay:${(i*0.7+k*0.4).toFixed(1)}s"/>`).join("");
- return `<a href="${S}${a.id}" aria-label="Abrir el chat de ${a.n}: ${ST[a.st]}">
+ return `<a href="#" data-ask="${i}" aria-label="Preguntarle a ${a.n} cómo va: ${ST[a.st]}">
  <g transform="translate(${x} ${y}) scale(${s})">
   <ellipse class="halo" cx="0" cy="-70" rx="130" ry="90" fill="url(#halo${g?"G":"V"}${uid})" opacity=".8" style="transition:opacity .2s"/>
   <ellipse cx="0" cy="46" rx="150" ry="20" fill="#000" opacity=".45"/>
@@ -209,10 +226,26 @@ document.getElementById("snap").textContent=`Estado tomado el ${SNAP}. Es una fo
 
 /* ---------- tarjetas ---------- */
 const fig=c=>`<svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><defs><radialGradient id="g${c}"><stop offset="0" stop-color="${c==0?'#F5D76E':'#9B8CFF'}" stop-opacity=".5"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient></defs><circle cx="28" cy="28" r="28" fill="url(#g${c})"/><circle cx="28" cy="20" r="8" fill="#07050f" stroke="${c==0?'#F5D76E':'#9B8CFF'}" stroke-width="2"/><path d="M14 50 Q14 32 28 32 Q42 32 42 50Z" fill="#07050f" stroke="${c==0?'#F5D76E':'#9B8CFF'}" stroke-width="2"/></svg>`;
-document.getElementById("agents").innerHTML=A.map((a,i)=>`<article class="card${i==0?' jefe':''}"><div class="top">${fig(i)}<div><h3>${a.n}</h3><div class="fase">${a.f}</div></div></div><span class="pill ${a.st}">${ST[a.st]}</span><p>${a.d}</p><div class="act"><b>Última actividad:</b> ${a.la}<small>Revisado: 20 dic · 12:22 p. m. (Colombia)</small></div><div class="sub"><b>Subagentes:</b> ${a.s}</div><div class="files"><b>Sus archivos:</b> ${a.x}</div><a class="btn" href="${S}${a.id}">Hablar con ${a.n}</a></article>`).join("");
+document.getElementById("agents").innerHTML=A.map((a,i)=>`<article class="card${i==0?' jefe':''}"><div class="top">${fig(i)}<div><h3>${a.n}</h3><div class="fase">${a.f}</div></div></div><span class="pill ${a.st}">${ST[a.st]}</span><p>${a.d}</p><div class="act"><b>Última actividad:</b> ${a.la}<small>Revisado: 20 dic · 4:06 p. m. (Colombia)</small></div><div class="sub"><b>Subagentes:</b> ${a.s}</div><div class="files"><b>Sus archivos:</b> ${a.x}</div><div class="two"><button class="btn ask" type="button" data-ask="${i}">Preguntar cómo va</button><a class="btn ghost" href="${S}${a.id}">Darle una tarea</a></div></article>`).join("");
 
 const T=[["ok","Fase 6 Telegram verificada"],["eq","Reel 1 completo <i>· en curso: el equipo lo está terminando y publicando</i>"],["tu","Darle tu opinión del sonido de los 10 s del Reel 1"],["eq","Preparar foto de perfil, biografía y banner de las redes"],["tu","Subir foto y biografía en Instagram, YouTube y TikTok"],["tu","Guardar en el entorno las claves de Zernio, Gemini y Telegram"],["eq","Programar la tarea diaria"],["eq","Verificar las fuentes del guion largo"]];
 document.getElementById("todo").innerHTML=T.map(([w,t])=>`<li class="${w}"><span>${t}</span></li>`).join("");
+/* chat de consulta por agente */
+const dlg=document.getElementById("chat"),msgs=document.getElementById("msgs"),q=document.getElementById("q");
+const hist={};let cur=0,samp=null,busy=false;
+(window.claude?.use?window.claude.use("sample"):Promise.resolve(null)).then(x=>{samp=x});
+const add=(r,t)=>{const d=document.createElement("div");d.className="m "+r;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=1e9;return d};
+function open(i){cur=+i;const a=A[cur];document.getElementById("chatT").textContent=a.n;msgs.textContent="";(hist[cur]||[]).forEach(m=>add(m.role=="user"?"u":"a",m.content));if(!(hist[cur]||[]).length)add("a","Hola, Andrés. Soy "+a.n+". Pregúntame cómo voy con mi trabajo.");dlg.showModal();q.focus()}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-ask]");if(t){e.preventDefault();open(t.dataset.ask)}});
+document.getElementById("cform").addEventListener("submit",async e=>{e.preventDefault();const t=q.value.trim();if(!t||busy)return;q.value="";const a=A[cur];hist[cur]=hist[cur]||[];hist[cur].push({role:"user",content:t});add("u",t);
+ if(!samp){add("a","El chat no está disponible en esta vista. Abre la oficina en claude.ai para usarlo, o usa «Darle una tarea».");return}
+ busy=true;const out=add("a","Pensando…");
+ const sys="Eres "+a.n+", un agente del equipo del canal de IA Mente Cuántica de Andrés ("+a.f+"). Tu rol: "+a.d+" Subagentes: "+a.s+". Tus archivos: "+a.x+". Estado ("+SNAP+"): "+ST[a.st]+". Lo que has hecho: "+LOG[cur]+" Reglas del proyecto: estilo visual Foco Dorado (siluetas con luz dorada, todo animado, sonido real de Mixkit, música baja y con transiciones suaves), nunca Magnific, solo 3 hashtags, datos con fuentes. En ESTE chat solo informas cómo vas, explicas tu trabajo y respondes dudas: NO puedes crear, editar, publicar ni ejecutar nada. Si Andrés pide que hagas algo, dile que use el botón «Darle una tarea». Si no sabes algo, dilo con honestidad, no inventes avances. Responde en español, corto y directo, en 1 a 4 frases.";
+ const conv=[{role:"user",content:sys+"\n\n(Inicio de la conversación)"},{role:"assistant",content:"Entendido."},...hist[cur]];
+ try{const r=await samp(conv,{cache:false,onText:({text})=>{out.textContent=text}});out.textContent=r.text;hist[cur].push({role:"assistant",content:r.text})}
+ catch(err){out.textContent=err&&err.code=="rate_limited"?"Demasiadas preguntas seguidas. Espera un momento.":"No pude responder ahora. Intenta de nuevo."}
+ busy=false});
+
 }
 </script>
 </body>
