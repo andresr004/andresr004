@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".5" stop-color="#1B0E45"/><stop offset=".8" stop-color="#3A1670"/><stop offset="1" stop-color="#B0478F"/></linearGradient>
+<radialGradient id="sun" cx="540" cy="470" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF1B8"/><stop offset=".18" stop-color="#F5D76E"/><stop offset=".45" stop-color="#F59E5B" stop-opacity=".5"/><stop offset="1" stop-color="#3A1670" stop-opacity="0"/></radialGradient>
+<linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7D6"/><stop offset="1" stop-color="#F5C35B"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1080" height="1080" fill="url(#sky)"/>
+<circle cx="540" cy="470" r="420" fill="url(#sun)"/>
+<g fill="#F5D76E" opacity=".35" filter="url(#glow)"><path d="M540 480 L330 120 L370 110Z M540 480 L750 120 L710 110Z M540 480 L540 60 L565 60Z M540 480 L150 400 L150 440Z M540 480 L930 400 L930 440Z"/></g>
+<path d="M455 640 V420 A85 85 0 0 1 625 420 V640Z" fill="url(#door)" filter="url(#glow)"/>
+<path d="M0 700 C160 640 330 690 540 655 C750 620 920 680 1080 650 V1080 H0Z" fill="#07050F"/>
+<path d="M0 700 C160 640 330 690 540 655 C750 620 920 680 1080 650" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
+<g transform="translate(540 940)">
+<path d="M-62 0 L-52 -300 Q0 -345 52 -300 L62 0Z" fill="#05030C"/>
+<circle cx="0" cy="-385" r="66" fill="#05030C"/>
+<g fill="none" stroke="#F5D76E" stroke-linecap="round" filter="url(#glow)"><path d="M-62 -400 A66 66 0 0 1 62 -400" stroke-width="6"/><path d="M-52 -300 Q0 -345 52 -300" stroke-width="5"/></g>
+</g>
+<g fill="#FFF1B8" filter="url(#glow)"><circle cx="420" cy="380" r="5"/><circle cx="680" cy="330" r="4"/><circle cx="610" cy="250" r="3"/><circle cx="460" cy="260" r="3"/></g>
+</svg>
