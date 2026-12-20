@@ -21,3 +21,12 @@ Ninguna fase se programa hasta que Andrés lo diga.
 
 ## Meta final: la "oficina"
 Cuando el flujo funcione, cada fase será un agente con su rol (Investigador, Guionista, Productor, Editor, Publicador) más un Jefe que coordina. Andrés tendrá una **oficina visual** donde ver a cada agente, revisar lo que hizo y hablar con él para corregirle o enseñarle. Por eso, todo lo que hace cada fase deja registro en este repositorio: así se puede auditar en la oficina.
+
+## Pendientes (al 2026-12-20)
+- [ ] Andrés: elegir referentes visuales para definir el estilo propio (fase 3).
+- [ ] Andrés: reconectar WhatsApp Business en Zernio (Connections) y luego probar el aviso (fase 6).
+- [ ] Andrés: crear y conectar las cuentas nuevas de Instagram, TikTok y YouTube en Zernio (fase 5).
+- [ ] Andrés: guardar la clave de Gemini en Network secrets del entorno, para que la tarea diaria pueda usarla.
+- [ ] Verificar las fuentes del guion 01 antes de publicar.
+- [ ] Diseñar juntos la edición (fase 4) y hacer la primera prueba de producción con el Reel 1.
+- [ ] Al final: programar la tarea diaria y construir la oficina.
