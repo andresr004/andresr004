@@ -6,7 +6,9 @@
 
 ## Fases
 1. **Investigación:** virales de los referentes → 10 ideas → la más fuerte que no esté usada. Ver `fase1-prueba-ideas.md` e `ideas-usadas.md`.
-2. **Guiones:** guion largo con la plantilla de `estructura-guion-viral.md`, más la versión corta y las fuentes reales.
+2. **Guiones:** dos especialistas.
+   - **Guionista de YouTube:** guion largo con la plantilla de `estructura-guion-viral.md` y fuentes reales.
+   - **Guionista de Reels:** del guion largo saca **3 guiones cortos**, cada uno con un gancho, un ángulo y un estudio distintos. Cada Reel se publica en Instagram, TikTok y YouTube Shorts.
 3. **Referentes y producción:** escenas, imágenes, animación y voz con IA; todo en una carpeta de Drive por video.
 4. **Edición:** montaje, subtítulos, música, formatos vertical y horizontal (la diseñamos juntos).
 5. **Publicación y medición:** publicación diaria; lo que funcione mejor alimenta la fase 1.
