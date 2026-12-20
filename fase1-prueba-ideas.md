@@ -66,3 +66,35 @@ Los mismos temas que atraen a su audiencia (mente, manifestación, energía, cre
 ## Riesgos a cuidar
 - Temas de salud y mente: siempre educativos, citando fuentes y sin prometer curas ni dar consejos médicos o financieros.
 - No usar el nombre ni la marca de Laín: solo nos inspiramos en sus temas.
+
+## Filtro aplicado (último año): cuántas veces superó cada video el promedio de su canal
+Medida: vistas del video ÷ mediana del canal en el último año (se excluyen videos de menos de 14 días).
+
+**Laín** (872 videos, mediana 4.900 vistas): sus picos superan 50–73 veces lo normal.
+- 73x · "Es aterrador cómo nadie nunca te dijo esto" (357K)
+- 70x · "La oración metafísica con la que todo se cumple sin excepción" (344K; la ha republicado varias veces y siempre funciona)
+- 68x · "Cómo ordenarle a tu cuerpo que sane" (334K)
+- 65x · "No te preocupes más por todo, confía en Dios" (317K)
+- 62x · "Cuando dejas de buscar, todo llega (budismo)" (304K)
+- 62x · "Coloca esto en tu zapato y libérate de deudas" (304K)
+- 52x · "La mayoría de las personas no tiene idea de lo que está a punto de suceder" (256K)
+
+**Javi** (194 videos, mediana 7.300 vistas):
+- 46x · "Esta técnica de David Hawkins cambiará tu vida" (339K)
+- 24x · "He leído *Dejar Ir* +100 veces" (172K)
+- 19x · "Cuando Dios está a punto de darte riqueza…" (137K)
+- 19x · "Dios te enviará este vídeo cuando más lo necesites" (136K)
+- 14x · "Verás esto justo antes del mejor capítulo de tu vida" (103K)
+- 13x · "El mapa de los niveles de conciencia de Hawkins" (98K)
+
+**Kurzgesagt** (mediana ~8,4M vistas):
+- 3,0x · "AI Just Crossed the Terrifying Line" (25M)
+- 2,5x · "This Woman Cured Her Cancer…" (21M)
+- 1,5x · "Humanity's First Civilization" (13M)
+
+**Patrones que se repiten en los virales de verdad:**
+1. **Soltar o dejar ir** ("cuando dejas de buscar, todo llega", *Dejar Ir*, "no te preocupes más").
+2. **Dios, fe y oración** como tema de consuelo.
+3. **Mente que sana el cuerpo** ("ordenarle a tu cuerpo que sane", "curó su cáncer"). Es el que mejor conecta con la ciencia (placebo, psiconeuroinmunología), pero es un tema sensible: siempre educativo, nunca promesas de cura.
+4. **Autores y mapas de conciencia** (Hawkins).
+5. **Ganchos de secreto o urgencia:** "nadie te dijo esto", "lo que está a punto de suceder", "aterrador".
