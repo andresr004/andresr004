@@ -14,8 +14,16 @@ Las hace el agente **Miniaturista**, siempre en estilo Foco Dorado (`.claude/ski
 5. **Contraste máximo**: fondo oscuro violeta, el sujeto y el texto como lo más brillante. Nada de detalles pequeños ni más de 3 elementos.
 6. **Marca constante**: un pequeño "MC" o el mismo encuadre de luz en todas, para que el canal se reconozca en la página.
 
+## Lecciones del video de referencia (Argo, «Cómo monetizar un canal faceless en 7 días»), enviado por Andrés el 2026-12-20
+- **Prueba de 1 segundo:** en el celular la miniatura es del tamaño de un sello y se decide en 1 s. Tapa el título: si no se entiende de qué va el video, la miniatura falla. Sin el título no debe ser solo "un dibujo bonito".
+- **Una sola cosa en la imagen: lo que PASA en el video** (la escena clave), no un símbolo genérico.
+- **Máximo 3 palabras**, que digan lo que el título no dice (esta regla reemplaza el "2 a 4" de arriba).
+- Miniatura primero, título después. El título copia la **estructura** (no las palabras) de los videos con más visitas del nicho.
+- Medir en YouTube Studio: si el **CTR está por debajo del 6 %**, fallan la miniatura o el título. En el ejemplo, pasar de 1,9 % a 9,4 % se logró solo con esto.
+- Antes de diseñar: revisar las miniaturas de los videos más vistos del nicho sobre el mismo tema y proponerle a Andrés cómo se haría, antes de dibujar.
+
 ## Prohibido
-- Caras reales, fotos, Magnific, más de 4 palabras, texto que repita el título, colores fuera de la paleta.
+- Caras reales, fotos, Magnific, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
 
 ## Entrega
 - Dos versiones (A y B) por video, para probar cuál funciona mejor, en `youtube/video-XX/miniatura-a.png` y `miniatura-b.png`.
