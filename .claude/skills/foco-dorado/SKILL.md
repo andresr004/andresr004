@@ -38,6 +38,7 @@ Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-e
 - **Nunca silencio absoluto:** un colchón de ambiente o un zumbido grave suave todo el tiempo.
 - **Cada movimiento visual lleva su sonido**, sutil y por debajo de la voz: *whoosh* en transiciones y zooms, *pop* o *click* cuando aparece un texto u objeto, *riser* (tono que sube) antes de una revelación, impacto suave cuando se enciende la luz o cae un dato clave.
 - **Música:** electrónica ambiental y cinematográfica, misteriosa, siempre un paso por debajo de la voz. Cambia de ánimo por sección: más ligera al explicar, tensa en el conflicto, épica en el clímax.
+- **De dónde sale el sonido:** música electrónica y efectos REALES de Mixkit (mixkit.co, gratis, uso comercial sin atribución). Andrés rechazó los efectos sintéticos hechos por código: suenan artificiales. Nunca Magnific. Cómo se mezcla: `reels/reel-01/` (música a ~0,28 de volumen, efectos entre 0,15 y 0,45, voz al frente).
 - **Mezcla:** la voz manda. La música y los efectos bajan cuando entra la voz y solo suben en los momentos dramáticos.
 
 ## Formatos
@@ -46,6 +47,7 @@ Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-e
 - **Miniaturas:** una sola silueta con borde de luz, un foco dorado y 2–4 palabras en grande.
 
 ## Prohibido
+- Efectos de sonido sintéticos generados por código.
 - Usar Magnific o gastar sus créditos.
 - Diagramas planos como escena principal, emojis, 3D, fotos reales o caras reales.
 - Más de una luz fuerte que compita en la misma escena.
