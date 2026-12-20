@@ -1,6 +1,6 @@
 # Método de Reels de Andrés (obligatorio para el Guionista de Reels)
 
-1. **Duración:** máximo 1 minuto.
+1. **Duración:** de 60 a 70 segundos (≈150-175 palabras habladas).
 2. **Siempre "tú":** nunca "ustedes" ni "ellos". La persona tiene que sentirse identificada.
 3. **Gancho contraintuitivo:** va en contra de lo que la persona cree y le habla directo a su problema.
    - Ejemplos: "Por esta razón no logras lo que piensas." / "Por esto no estás logrando manifestar como te enseñaron."
