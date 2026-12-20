@@ -56,9 +56,19 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
 - Diagramas planos como escena principal, emojis, 3D, fotos reales o caras reales.
 - Más de una luz fuerte que compita en la misma escena.
 
+## Cómo editar un video (flujo aprobado por Andrés, 2026-12-20)
+1. **Primero el wireframe, nunca el video.** No se renderiza nada hasta que Andrés apruebe. Arma el wireframe en Claude Design (Artifact de tipo Design, sin design system: estilo Foco Dorado) con dos pizarras:
+   - **Capa de cine:** una escena de muestra con los efectos numerados y explicados, más subtítulos, música y efectos de sonido.
+   - **Storyboard:** una tarjeta por escena con minuto, título, el boceto de la escena, las palabras de la voz que hacen aparecer cada objeto y una línea de qué pasa.
+2. **Bocetos dibujados de verdad**, no fotos del borrador ni íconos pegados encima. Se generan con `youtube/video-01/gen/frames2.py` (piezas detalladas: cerebro, ojo, mansión, calle con coches, periódico, piano, dados, bombilla, puerta, reloj, billete, montaña, roca, plan, estadio), se renderizan a PNG con Playwright y se suben como assets del wireframe.
+3. **Lo que dice la voz se ve**, con detalle y en su escenario (ver reglas de Animación). Andrés rechazó: ícono amarillo encima de la escena, "casita medio hecha" por mansión y coches sueltos sin calle.
+4. **Capa de cine en todo el video** (como en `reels/reel-01`, bloque "CAPA CINE"): brillo dorado que respira, polvo dorado flotando, destello cálido + flash + golpe de cámara (zoom 110 % → 100 %) en cada cambio de escena, viñeta y grano de película. El flash no debe lavar la imagen: si el corte ya es oscuro (iris negro), baja el flash.
+5. **Sonido:** música a −34 LUFS con ducking bajo la voz, 1 o 2 pistas con crossfade de 3–5 s en una pausa; efectos reales de Mixkit en cada movimiento.
+6. Con el wireframe aprobado: escenas animadas en HyperFrames que reproduzcan los bocetos, `check --json` sin errores, render, revisión de fotogramas por escena y entrega.
+
 ## Video largo de YouTube: flujo técnico (video-01, 2026-12-20)
 - Proyecto: `youtube/video-01/`. Las escenas se generan con Python (`gen/lib.py` piezas, `gen/scenes.py` escenas, `gen/build.py` arma `index.html` con subtítulos; `gen/mix.py` mezcla música y efectos). Reutiliza las piezas, pero inventa escenas nuevas en cada video.
 - Voz: un bloque de Kokoro por sección del guion (em_alex, es, velocidad 0.95), unidos con 1,4 s de pausa y normalizados a -16 LUFS. Tiempos de palabra con faster-whisper (pasar audio como numpy, la versión de `av` instalada falla con archivos) y corregir nombres propios mal transcritos.
-- Música: una pista de Mixkit por ánimo de sección (cruces de 1,5 s), normalizada a -22 LUFS (6 dB bajo la voz). Efectos Mixkit por evento, en `sfx/`.
+- Música: ver la sección de Sonido (−34 LUFS, ducking, 1–2 pistas). El video-01 salió a −22 LUFS con 5 pistas y cruces de 1,5 s: Andrés lo corrigió por fuerte y brusco. Efectos Mixkit por evento, en `sfx/`.
 - Fondos y suelos más anchos que el cuadro (x -400) para que los paneos de cámara no dejen bordes negros.
 - Un guion de ~700 palabras da ~4 min de voz, no 10–12: para un video más largo, el guion debe tener ~1.600 palabras.
