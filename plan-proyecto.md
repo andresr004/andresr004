@@ -27,7 +27,8 @@ Cuando el flujo funcione, cada fase será un agente con su rol (Investigador, Gu
 - [ ] Andrés: reconectar WhatsApp Business en Zernio (Connections) y luego probar el aviso (fase 6).
 - [x] Cuentas del canal "Mente Cuántica" conectadas en Zernio (cuenta 2): Instagram @mente.cuanticaoficial y YouTube. 
 - Zernio cuenta 2 = Instagram y YouTube. Zernio cuenta 3 = TikTok @mente.cuantica1 y Facebook Mente.cuantica (conectadas y verificadas).
-- [ ] Andrés: guardar la API key de esa cuenta de Zernio en Network secrets (sitio zernio.com) para la tarea diaria.
+- [x] API key de Zernio cuenta 3 (Facebook + TikTok) guardada en Network secrets (zernio.com). Falta la de la cuenta 2 (Instagram + YouTube): el entorno solo admite una clave por sitio.
+- [x] Marca: foto de perfil y portadas en `marca/`. Facebook actualizado por Zernio (foto, portada, bio). Instagram, TikTok y YouTube: Andrés los cambia a mano (Zernio no lo permite).
 - [ ] Andrés: guardar la clave de Gemini en Network secrets del entorno, para que la tarea diaria pueda usarla.
 - [ ] Verificar las fuentes del guion 01 antes de publicar.
 - [ ] Diseñar juntos la edición (fase 4) y hacer la primera prueba de producción con el Reel 1.
