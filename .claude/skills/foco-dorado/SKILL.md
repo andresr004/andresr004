@@ -5,7 +5,7 @@ description: Estilo visual y de edición "Foco Dorado" del canal Mente Cuántica
 
 # Foco Dorado: estilo de edición de Mente Cuántica
 
-Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-el-foco.svg` (el favorito) y `referencias/puerta-de-luz.svg`. Ábrelos antes de diseñar.
+Aprobado por Andrés el 2026-12-20. **Video de referencia aprobado** (Reels y YouTube se hacen así de aquí en adelante): `reels/reel-01/` (index.html, voz Kokoro em_alex, música y efectos de Mixkit; ver `reels/reel-01/sfx/NOTAS.md`). Ejemplos aprobados: `referencias/gorila-en-el-foco.svg` (el favorito) y `referencias/puerta-de-luz.svg`. Ábrelos antes de diseñar.
 
 ## La idea
 "Lo invisible se ilumina." Todo está en sombra menos lo importante, que recibe **una luz dorada fuerte**. El espectador siente que se le revela algo que no veía.
