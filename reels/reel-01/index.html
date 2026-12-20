@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;src:url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2")}
+:root{--gold:#F5D76E;--violet:#9B8CFF;--ink:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Space Grotesk",sans-serif}
+.scene{position:absolute;inset:0}
+.scene svg{position:absolute;inset:0;width:1080px;height:1920px}
+.layer{transform-origin:540px 1100px}
+.brand{position:absolute;top:270px;text-shadow:0 0 12px #000,0 0 24px #000;width:100%;text-align:center;font-weight:500;font-size:30px;letter-spacing:9px;color:#C9BFFF}
+.cap{position:absolute;left:90px;right:90px;top:1300px;text-align:center;font-weight:700;font-size:76px;text-shadow:0 4px 24px rgba(0,0,0,.85);line-height:1.12;color:var(--ink)}
+.cap .k{color:var(--gold);text-shadow:0 0 24px rgba(245,215,110,.7)}
+.tag{position:absolute;top:380px;width:100%;text-align:center;font-weight:700;font-size:44px;letter-spacing:6px;color:var(--gold);text-shadow:0 0 20px rgba(245,215,110,.6)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+
+<!-- ESCENA 1: puerta de luz -->
+<div id="s1" class="scene clip" data-start="0" data-duration="4.5" data-track-index="0" data-track-kind="graphics">
+<svg viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040F"/><stop offset=".45" stop-color="#1A0F4A"/><stop offset=".75" stop-color="#4B1F86"/><stop offset="1" stop-color="#B0478F"/></linearGradient>
+<radialGradient id="sun1" cx="540" cy="1000" r="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFF4C2"/><stop offset=".14" stop-color="#F5D76E"/><stop offset=".4" stop-color="#F5A25B" stop-opacity=".6"/><stop offset="1" stop-color="#4B1F86" stop-opacity="0"/></radialGradient>
+<linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A2F9E"/><stop offset="1" stop-color="#2A1460"/></linearGradient>
+<linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B1458"/><stop offset="1" stop-color="#0C0720"/></linearGradient>
+<linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7D6"/><stop offset="1" stop-color="#F5C35B"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bg40" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky1)"/>
+<g id="s1stars" fill="#fff" opacity=".7"><circle cx="90" cy="260" r="2"/><circle cx="820" cy="240" r="2.5"/><circle cx="980" cy="420" r="1.5"/><circle cx="300" cy="190" r="1.5"/><circle cx="640" cy="360" r="1.5"/><circle cx="180" cy="560" r="2"/></g>
+<g id="s1light"><circle cx="540" cy="1000" r="560" fill="url(#sun1)"/>
+<rect x="445" y="740" width="190" height="300" rx="95" fill="#F5D76E" filter="url(#bg40)"/></g>
+<g id="s1far" class="layer"><path d="M0 1080 C120 1000 200 1060 300 990 C380 930 450 1010 540 960 C640 900 720 1000 820 950 C920 900 1000 980 1080 940 V1920 H0Z" fill="url(#hill1)" opacity=".9"/></g>
+<g id="s1door"><path d="M460 1070 V860 A80 80 0 0 1 620 860 V1070Z" fill="url(#door)"/><path d="M460 1070 V860 A80 80 0 0 1 620 860 V1070" fill="none" stroke="#fff" stroke-width="4" filter="url(#glow)"/></g>
+<g id="s1mid" class="layer"><path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130 V2300 H0Z" fill="url(#hill2)"/>
+<path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130" fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".7" filter="url(#glow)"/></g>
+<g id="s1near" class="layer"><path d="M0 1480 C200 1420 380 1470 540 1440 C700 1410 880 1460 1080 1430 V2300 H0Z" fill="#07050F"/>
+<path d="M70 1470 l20 -120 l18 120z M110 1460 l26 -170 l24 170z M930 1460 l22 -150 l22 150z M980 1470 l18 -110 l18 110z" fill="#07050F"/>
+<g transform="translate(540 1445)"><path d="M-22 0 L-18 -110 Q0 -128 18 -110 L22 0Z M-30 -105 Q-40 -150 -2 -170 Q30 -165 28 -120Z" fill="#05030C"/><circle cx="0" cy="-190" r="24" fill="#05030C"/>
+<path d="M-24 -190 A24 24 0 0 1 24 -190" fill="none" stroke="#F5D76E" stroke-width="3" filter="url(#glow)"/></g></g>
+<g id="s1dust" fill="#F5D76E" filter="url(#glow)"><circle cx="470" cy="880" r="4"/><circle cx="620" cy="840" r="3"/><circle cx="700" cy="930" r="2.5"/><circle cx="380" cy="960" r="3"/><circle cx="580" cy="760" r="2"/></g>
+</svg>
+<div class="brand">MENTE CUÁNTICA</div>
+<div id="c1a" class="cap">Por esta razón<br>no ves las <span class="k">oportunidades</span></div>
+<div id="c1b" class="cap">que tienes<br><span class="k">justo delante.</span></div>
+</div>
+
+<!-- ESCENA 2: el foco -->
+<div id="s2" class="scene clip" data-start="4.5" data-duration="5.5" data-track-index="0" data-track-kind="graphics">
+<svg viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
+<linearGradient id="spot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".75"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".05"/></linearGradient>
+<radialGradient id="floor" cx="540" cy="1250" r="380" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5D76E" stop-opacity=".55"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+<filter id="glow2"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg2)"/>
+<g id="s2spot"><path d="M470 0 L610 0 L880 1260 L200 1260Z" fill="url(#spot)" opacity=".8"/><ellipse cx="540" cy="1250" rx="380" ry="76" fill="url(#floor)"/></g>
+<path d="M0 1250 H1080" stroke="#9B8CFF" stroke-width="3" opacity=".5" filter="url(#glow2)"/>
+<g id="s2players" fill="#07050F">
+<g id="p1" transform="translate(330 1240)"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
+<g id="p2" transform="translate(750 1240)"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
+<g id="p3" transform="translate(540 1240)"><circle cx="0" cy="-250" r="36"/><path d="M-42 0 L-36 -208 Q0 -230 36 -208 L42 0Z"/><path d="M-36 -250 A36 36 0 0 1 36 -250" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
+</g>
+<circle id="ball" cx="330" cy="1060" r="22" fill="#F5D76E" filter="url(#glow2)"/>
+<g id="s2crowd" fill="#0B0816">
+<circle cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
+<circle cx="300" cy="1450" r="62"/><path d="M210 1920 V1540 Q300 1490 390 1540 V1920Z"/>
+<circle cx="780" cy="1440" r="66"/><path d="M690 1920 V1530 Q780 1480 870 1530 V1920Z"/>
+<circle cx="1000" cy="1410" r="74"/><path d="M900 1920 V1510 Q1000 1450 1100 1510 V1920Z"/>
+<g fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".75" filter="url(#glow2)"><path d="M10 1420 A70 70 0 0 1 150 1420"/><path d="M238 1450 A62 62 0 0 1 362 1450"/><path d="M714 1440 A66 66 0 0 1 846 1440"/><path d="M926 1410 A74 74 0 0 1 1074 1410"/></g>
+</g>
+</svg>
+<div class="brand">MENTE CUÁNTICA</div>
+<div id="tag" class="tag">1999 · HARVARD</div>
+<div id="c2a" class="cap">En 1999,<br>en <span class="k">Harvard</span>…</div>
+<div id="c2b" class="cap">contaron los <span class="k">pases</span><br>de un balón.</div>
+</div>
+
+<audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="10" data-track-index="2"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+// Escena 1: penumbra -> se enciende la luz
+tl.fromTo("#s1light", {opacity:0}, {opacity:1, duration:1.4, ease:"power2.out"}, 0.3);
+tl.fromTo("#s1door", {opacity:.15}, {opacity:1, duration:1.2, ease:"power2.out"}, 0.4);
+tl.fromTo("#s1far", {scale:1}, {scale:1.04, duration:4.5, ease:"none"}, 0);
+tl.fromTo("#s1mid", {scale:1}, {scale:1.07, duration:4.5, ease:"none"}, 0);
+tl.fromTo("#s1near", {scale:1, y:0}, {scale:1.12, y:30, duration:4.5, ease:"none"}, 0);
+tl.fromTo("#s1dust", {y:20, opacity:0}, {y:-60, opacity:1, duration:3.9, ease:"sine.inOut"}, 0.5);
+tl.fromTo("#c1a", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 0.1);
+tl.to("#c1a", {opacity:0, duration:.2}, 2.5);
+tl.fromTo("#c1b", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 2.6);
+tl.to("#c1b", {opacity:0, duration:.2}, 4.25);
+// Escena 2: se enciende el foco y el balón pasa
+tl.fromTo("#s2spot", {opacity:0}, {opacity:1, duration:.9, ease:"power2.out"}, 4.6);
+tl.fromTo("#s2players", {opacity:0}, {opacity:1, duration:.6}, 4.8);
+tl.fromTo("#s2crowd", {y:60}, {y:0, duration:5.5, ease:"power1.out"}, 4.5);
+tl.fromTo("#tag", {opacity:0, scale:1.15}, {opacity:1, scale:1, duration:.8, ease:"power3.out"}, 4.9);
+tl.fromTo("#ball", {attr:{cx:330, cy:1060}}, {attr:{cx:540, cy:1000}, duration:.7, ease:"sine.inOut"}, 6.4);
+tl.to("#ball", {attr:{cx:750, cy:1060}, duration:.7, ease:"sine.inOut"}, 7.2);
+tl.to("#ball", {attr:{cx:540, cy:1000}, duration:.7, ease:"sine.inOut"}, 8.0);
+tl.to("#ball", {attr:{cx:330, cy:1060}, duration:.7, ease:"sine.inOut"}, 8.8);
+tl.fromTo("#c2a", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 4.6);
+tl.to("#c2a", {opacity:0, duration:.2}, 6.25);
+tl.fromTo("#c2b", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 6.35);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
