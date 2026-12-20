@@ -50,4 +50,4 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 ## Tarea diaria programada (2026-12-20)
 - "Mente Cuántica · producción diaria" (trig_01LVuPKJWXJ95gsegGoGFgCh): todos los días a las 7:41 a. m. (Colombia) despierta el chat principal (session_017FF1WyuPXmbZRQTgkEY5Y5), que ya tiene las claves, y hace las fases 1 a 6.
 - Programación: Reels (Instagram, TikTok y YouTube Shorts) a las 10:00, 14:00 y 17:00; video largo de YouTube a las 16:00.
-- Riesgo: si ese chat se resume y pierde las claves, la tarea avisa y se detiene. Solución definitiva pendiente: guardar las claves en el entorno.
+- Claves: se leen del documento privado de Google Drive "Mente Cuántica · Claves (privado, no compartir)" (fileId 1Rdf-aVGexNGx-NMtAdd32zAeeNaiv8HF2y509Urte8s), autorizado por Andrés. Al leerlo, Drive devuelve los guiones bajos como "\_": hay que quitar esas barras antes de usar las claves. Nunca copiar las claves a este repositorio.
