@@ -34,6 +34,12 @@ Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-e
 - Subtítulos grandes palabra por palabra, con la palabra clave en dorado y brillo.
 - Cortes cada 3–5 s en los Reels. Música ambiental misteriosa por debajo de la voz.
 
+## Sonido (analizado del referente con Gemini)
+- **Nunca silencio absoluto:** un colchón de ambiente o un zumbido grave suave todo el tiempo.
+- **Cada movimiento visual lleva su sonido**, sutil y por debajo de la voz: *whoosh* en transiciones y zooms, *pop* o *click* cuando aparece un texto u objeto, *riser* (tono que sube) antes de una revelación, impacto suave cuando se enciende la luz o cae un dato clave.
+- **Música:** electrónica ambiental y cinematográfica, misteriosa, siempre un paso por debajo de la voz. Cambia de ánimo por sección: más ligera al explicar, tensa en el conflicto, épica en el clímax.
+- **Mezcla:** la voz manda. La música y los efectos bajan cuando entra la voz y solo suben en los momentos dramáticos.
+
 ## Formatos
 - **Reels, TikTok y Shorts:** 1080×1920, máximo 60 s, con la estructura de `metodo-reels-andres.md` (gancho contraintuitivo en "tú", historia, moraleja, CTA).
 - **YouTube largo:** 1920×1080, con la estructura de `estructura-guion-viral.md`.
