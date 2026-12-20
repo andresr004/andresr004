@@ -13,16 +13,15 @@
 <!-- busto en silueta -->
 <g>
 <path d="M210 1080 C215 870 330 760 455 735 L500 700 L580 700 L625 735 C750 760 865 870 870 1080Z" fill="#07050F"/>
-<rect x="488" y="600" width="104" height="130" rx="40" fill="#07050F"/>
-<circle cx="540" cy="460" r="165" fill="#07050F"/>
+<circle cx="540" cy="545" r="165" fill="#07050F"/>
 <g fill="none" stroke="#F5D76E" stroke-linecap="round" filter="url(#glow)">
-<path d="M392 395 A165 165 0 0 1 688 395" stroke-width="7"/>
+<path d="M392 480 A165 165 0 0 1 688 480" stroke-width="7"/>
 <path d="M455 735 C330 760 215 870 210 1000" stroke-width="5" opacity=".85"/>
 <path d="M625 735 C750 760 865 870 870 1000" stroke-width="5" opacity=".85"/>
 </g>
-<path d="M378 520 A165 165 0 0 0 420 580" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
-<path d="M702 520 A165 165 0 0 1 660 580" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
+<path d="M378 605 A165 165 0 0 0 420 665" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
+<path d="M702 605 A165 165 0 0 1 660 665" fill="none" stroke="#9B8CFF" stroke-width="4" opacity=".7" filter="url(#glow)"/>
 </g>
 <g fill="#FFF1B8" filter="url(#glow)"><circle cx="350" cy="250" r="5"/><circle cx="720" cy="230" r="4"/><circle cx="640" cy="160" r="3"/><circle cx="420" cy="140" r="3"/><circle cx="800" cy="330" r="3"/><circle cx="270" cy="380" r="3.5"/></g>
-<g fill="#FFF1B8" filter="url(#glow)"><ellipse cx="482" cy="470" rx="17" ry="20"/><ellipse cx="598" cy="470" rx="17" ry="20"/></g>
+<g fill="#FFF1B8" filter="url(#glow)"><ellipse cx="482" cy="495" rx="17" ry="20"/><ellipse cx="598" cy="495" rx="17" ry="20"/></g>
 </svg>
