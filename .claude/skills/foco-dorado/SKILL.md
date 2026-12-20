@@ -7,6 +7,9 @@ description: Estilo visual y de edición "Foco Dorado" del canal Mente Cuántica
 
 Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este skill, no por un video.** `reels/reel-01/` es solo un ejemplo de nivel de calidad y del flujo técnico (voz Kokoro em_alex, sonido de Mixkit, ver `sfx/NOTAS.md`). **Nunca lo copies como plantilla:** cada video inventa escenas, composiciones, personajes y movimientos nuevos dentro de estas reglas, para que no se vean repetidos. Bocetos aprobados como dirección (no como plantilla): `referencias/gorila-en-el-foco.svg` y `referencias/puerta-de-luz.svg`.
 
+## Cómo pedírselo a un editor humano
+"Motion graphics 2D estilo explainer: ilustración vectorial flat (plana) con siluetas a contraluz, luz de contorno (rim light), brillo (glow) y parallax por capas, al estilo de Kurzgesagt pero en paleta violeta noche y dorado."
+
 ## La idea
 "Lo invisible se ilumina." Todo está en sombra menos lo importante, que recibe **una luz dorada fuerte**. El espectador siente que se le revela algo que no veía.
 
@@ -22,7 +25,7 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
    - Texto: blanco `#FFFFFF`, y en dorado la palabra clave.
    - Acento cálido opcional en el horizonte: `#B0478F` → `#F59E5B`.
 5. **Brillo (glow) suave** en bordes y luces. Nunca colores planos sin degradado en el fondo.
-6. **Tipografía:** Space Grotesk. Título en bold de 70–80 px (en 1080×1920), centrado, 2 líneas como máximo, con la palabra clave en dorado. Marca "MENTE CUÁNTICA" arriba, pequeña, espaciada y en violeta claro.
+6. **Tipografía:** Space Grotesk. Título en bold de 70–80 px (en 1080×1920), centrado, 2 líneas como máximo, con la palabra clave en dorado. **Sin el texto "MENTE CUÁNTICA" ni ninguna marca escrita dentro de los videos** (Andrés pidió quitarlo, 2026-12-20).
 7. **Inspiración, no copia:** se toma de Kurzgesagt la riqueza de luz, profundidad y degradados, pero no sus personajes, su paleta multicolor ni sus composiciones. Nada de 3D.
 
 ## Animación (para HyperFrames)
