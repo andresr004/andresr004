@@ -1,0 +1,819 @@
+{
+ "fuente": "mixkit.co (Mixkit Free License: uso comercial sin atribución)",
+ "musica": [
+  {
+   "nombre": "Valley Sunset",
+   "genero": "Ambient",
+   "artista": "Alejandro Magaña (A. M.)",
+   "duracion": "PT2M14S",
+   "url": "https://assets.mixkit.co/music/127/127.mp3",
+   "id": "127",
+   "animo": "misteriosa",
+   "segundos": 133,
+   "inicio_recomendado": 6,
+   "nivel_db": -20.6
+  },
+  {
+   "nombre": "Fright Night",
+   "genero": "Film Score",
+   "artista": "Michael Ramir C.",
+   "duracion": "PT1M41S",
+   "url": "https://assets.mixkit.co/music/871/871.mp3",
+   "id": "871",
+   "animo": "misteriosa",
+   "segundos": 101,
+   "inicio_recomendado": 24,
+   "nivel_db": -19.0
+  },
+  {
+   "nombre": "Fallen (Asper)",
+   "genero": "Atmospheres",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT4M55S",
+   "url": "https://assets.mixkit.co/music/565/565.mp3",
+   "id": "565",
+   "animo": "misteriosa",
+   "segundos": 294,
+   "inicio_recomendado": 27,
+   "nivel_db": -18.5
+  },
+  {
+   "nombre": "Feedback Dreams",
+   "genero": "Ambient",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT2M29S",
+   "url": "https://assets.mixkit.co/music/588/588.mp3",
+   "id": "588",
+   "animo": "misteriosa",
+   "segundos": 149,
+   "inicio_recomendado": 51,
+   "nivel_db": -21.1
+  },
+  {
+   "nombre": "Tapis",
+   "genero": "Film Score",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT2M43S",
+   "url": "https://assets.mixkit.co/music/615/615.mp3",
+   "id": "615",
+   "animo": "misteriosa",
+   "segundos": 163,
+   "inicio_recomendado": 0,
+   "nivel_db": -20.7
+  },
+  {
+   "nombre": "Forest Mist Whispers",
+   "genero": "Ambient",
+   "artista": "Alejandro Magaña (A. M.)",
+   "duracion": "PT2M31S",
+   "url": "https://assets.mixkit.co/music/148/148.mp3",
+   "id": "148",
+   "animo": "ambiental",
+   "segundos": 150,
+   "inicio_recomendado": 61,
+   "nivel_db": -16.1
+  },
+  {
+   "nombre": "Vastness",
+   "genero": "Ambient",
+   "artista": "Andrew Ev",
+   "duracion": "PT3M50S",
+   "url": "https://assets.mixkit.co/music/184/184.mp3",
+   "id": "184",
+   "animo": "ambiental",
+   "segundos": 229,
+   "inicio_recomendado": 61,
+   "nivel_db": -13.7
+  },
+  {
+   "nombre": "Relax Beat",
+   "genero": "Ambient",
+   "artista": "Arulo",
+   "duracion": "PT1M48S",
+   "url": "https://assets.mixkit.co/music/292/292.mp3",
+   "id": "292",
+   "animo": "ambiental",
+   "segundos": 108,
+   "inicio_recomendado": 0,
+   "nivel_db": -35.2
+  },
+  {
+   "nombre": "Cyberpunk City",
+   "genero": "Ambient",
+   "artista": "Alejandro Magaña (A. M.)",
+   "duracion": "PT1M40S",
+   "url": "https://assets.mixkit.co/music/140/140.mp3",
+   "id": "140",
+   "animo": "ambiental",
+   "segundos": 99,
+   "inicio_recomendado": 3,
+   "nivel_db": -14.2
+  },
+  {
+   "nombre": "Relaxation 05",
+   "genero": "Ambient",
+   "artista": "Lily J",
+   "duracion": "PT1M58S",
+   "url": "https://assets.mixkit.co/music/749/749.mp3",
+   "id": "749",
+   "animo": "ambiental",
+   "segundos": 117,
+   "inicio_recomendado": 38,
+   "nivel_db": -15.5
+  },
+  {
+   "nombre": "Tech House vibes",
+   "genero": "Electronica",
+   "artista": "Alejandro Magaña (A. M.)",
+   "duracion": "PT1M42S",
+   "url": "https://assets.mixkit.co/music/130/130.mp3",
+   "id": "130",
+   "animo": "electronica",
+   "segundos": 102,
+   "inicio_recomendado": 10,
+   "nivel_db": -10.1
+  },
+  {
+   "nombre": "Hazy After Hours",
+   "genero": "Electronica",
+   "artista": "Alejandro Magaña (A. M.)",
+   "duracion": "PT2M7S",
+   "url": "https://assets.mixkit.co/music/132/132.mp3",
+   "id": "132",
+   "animo": "electronica",
+   "segundos": 127,
+   "inicio_recomendado": 19,
+   "nivel_db": -8.9
+  },
+  {
+   "nombre": "It's Love",
+   "genero": "Corporate Music",
+   "artista": "Michael Ramir C.",
+   "duracion": "PT1M37S",
+   "url": "https://assets.mixkit.co/music/834/834.mp3",
+   "id": "834",
+   "animo": "electronica",
+   "segundos": 96,
+   "inicio_recomendado": 22,
+   "nivel_db": -13.6
+  },
+  {
+   "nombre": "Your Breath",
+   "genero": "Corporate Music",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT3M56S",
+   "url": "https://assets.mixkit.co/music/634/634.mp3",
+   "id": "634",
+   "animo": "electronica",
+   "segundos": 236,
+   "inicio_recomendado": 94,
+   "nivel_db": -10.9
+  },
+  {
+   "nombre": "Forest Walk",
+   "genero": "Electronica",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT2M54S",
+   "url": "https://assets.mixkit.co/music/607/607.mp3",
+   "id": "607",
+   "animo": "electronica",
+   "segundos": 174,
+   "inicio_recomendado": 42,
+   "nivel_db": -12.3
+  },
+  {
+   "nombre": "Silent Descent",
+   "genero": "Film Score",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT2M40S",
+   "url": "https://assets.mixkit.co/music/614/614.mp3",
+   "id": "614",
+   "animo": "cinematica",
+   "segundos": 160,
+   "inicio_recomendado": 55,
+   "nivel_db": -16.2
+  },
+  {
+   "nombre": "Epical Drums 01",
+   "genero": "Sound Elements",
+   "artista": "Grigoriy Nuzhny",
+   "duracion": "PT1M46S",
+   "url": "https://assets.mixkit.co/music/676/676.mp3",
+   "id": "676",
+   "animo": "cinematica",
+   "segundos": 105,
+   "inicio_recomendado": 18,
+   "nivel_db": -19.7
+  },
+  {
+   "nombre": "Echoes",
+   "genero": "Atmospheres",
+   "artista": "Andrew Ev",
+   "duracion": "PT3M46S",
+   "url": "https://assets.mixkit.co/music/188/188.mp3",
+   "id": "188",
+   "animo": "cinematica",
+   "segundos": 226,
+   "inicio_recomendado": 53,
+   "nivel_db": -19.0
+  },
+  {
+   "nombre": "Tinsel and Mistletoe",
+   "genero": "Corporate Music",
+   "artista": "Ahjay Stelino",
+   "duracion": "PT1M35S",
+   "url": "https://assets.mixkit.co/music/93/93.mp3",
+   "id": "93",
+   "animo": "cinematica",
+   "segundos": 94,
+   "inicio_recomendado": 16,
+   "nivel_db": -12.1
+  },
+  {
+   "nombre": "Piano Horror",
+   "genero": "Drone Music",
+   "artista": "Francisco Alvear",
+   "duracion": "PT1M53S",
+   "url": "https://assets.mixkit.co/music/671/671.mp3",
+   "id": "671",
+   "animo": "cinematica",
+   "segundos": 113,
+   "inicio_recomendado": 30,
+   "nivel_db": -20.7
+  },
+  {
+   "nombre": "Epical Drums 05",
+   "genero": "Orchestral Hybrid",
+   "artista": "Grigoriy Nuzhny",
+   "duracion": "PT1M42S",
+   "url": "https://assets.mixkit.co/music/680/680.mp3",
+   "id": "680",
+   "animo": "suspenso",
+   "segundos": 102,
+   "inicio_recomendado": 13,
+   "nivel_db": -21.2
+  },
+  {
+   "nombre": "Epical Drums 02",
+   "genero": "Percussion Trailer",
+   "artista": "Grigoriy Nuzhny",
+   "duracion": "PT2M3S",
+   "url": "https://assets.mixkit.co/music/677/677.mp3",
+   "id": "677",
+   "animo": "suspenso",
+   "segundos": 123,
+   "inicio_recomendado": 10,
+   "nivel_db": -19.2
+  },
+  {
+   "nombre": "Epical Drums 04",
+   "genero": "Orchestral Hybrid",
+   "artista": "Grigoriy Nuzhny",
+   "duracion": "PT2M1S",
+   "url": "https://assets.mixkit.co/music/679/679.mp3",
+   "id": "679",
+   "animo": "suspenso",
+   "segundos": 120,
+   "inicio_recomendado": 11,
+   "nivel_db": -19.6
+  },
+  {
+   "nombre": "Delirium",
+   "genero": "Drone Music",
+   "artista": "Eugenio Mininni",
+   "duracion": "PT4M50S",
+   "url": "https://assets.mixkit.co/music/605/605.mp3",
+   "id": "605",
+   "animo": "suspenso",
+   "segundos": 289,
+   "inicio_recomendado": 199,
+   "nivel_db": -9.2
+  },
+  {
+   "nombre": "Sci-Fi Score",
+   "genero": "Electronic",
+   "artista": "Arulo",
+   "duracion": "PT1M37S",
+   "url": "https://assets.mixkit.co/music/464/464.mp3",
+   "id": "464",
+   "animo": "suspenso",
+   "segundos": 97,
+   "inicio_recomendado": 20,
+   "nivel_db": -15.9
+  }
+ ],
+ "efectos": [
+  {
+   "tipo": "whoosh",
+   "id": "1489",
+   "nombre": null,
+   "archivo": "sonido/efectos/whoosh-1489.mp3",
+   "segundos": 2.35,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1489/1489-preview.mp3"
+  },
+  {
+   "tipo": "whoosh",
+   "id": "1492",
+   "nombre": null,
+   "archivo": "sonido/efectos/whoosh-1492.mp3",
+   "segundos": 1.38,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3"
+  },
+  {
+   "tipo": "whoosh",
+   "id": "1491",
+   "nombre": null,
+   "archivo": "sonido/efectos/whoosh-1491.mp3",
+   "segundos": 1.15,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3"
+  },
+  {
+   "tipo": "whoosh",
+   "id": "1714",
+   "nombre": null,
+   "archivo": "sonido/efectos/whoosh-1714.mp3",
+   "segundos": 4.78,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1714/1714-preview.mp3"
+  },
+  {
+   "tipo": "pop",
+   "id": "2358",
+   "nombre": null,
+   "archivo": "sonido/efectos/pop-2358.mp3",
+   "segundos": 0.52,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2358/2358-preview.mp3"
+  },
+  {
+   "tipo": "pop",
+   "id": "2354",
+   "nombre": null,
+   "archivo": "sonido/efectos/pop-2354.mp3",
+   "segundos": 1.1,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3"
+  },
+  {
+   "tipo": "pop",
+   "id": "2364",
+   "nombre": null,
+   "archivo": "sonido/efectos/pop-2364.mp3",
+   "segundos": 1.2,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2364/2364-preview.mp3"
+  },
+  {
+   "tipo": "pop",
+   "id": "3005",
+   "nombre": null,
+   "archivo": "sonido/efectos/pop-3005.mp3",
+   "segundos": 0.21,
+   "url": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3"
+  },
+  {
+   "tipo": "brillo",
+   "id": "2350",
+   "nombre": null,
+   "archivo": "sonido/efectos/brillo-2350.mp3",
+   "segundos": 3.53,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2350/2350-preview.mp3"
+  },
+  {
+   "tipo": "brillo",
+   "id": "871",
+   "nombre": null,
+   "archivo": "sonido/efectos/brillo-871.mp3",
+   "segundos": 1.33,
+   "url": "https://assets.mixkit.co/active_storage/sfx/871/871-preview.mp3"
+  },
+  {
+   "tipo": "brillo",
+   "id": "2589",
+   "nombre": null,
+   "archivo": "sonido/efectos/brillo-2589.mp3",
+   "segundos": 7.44,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2589/2589-preview.mp3"
+  },
+  {
+   "tipo": "brillo",
+   "id": "2344",
+   "nombre": null,
+   "archivo": "sonido/efectos/brillo-2344.mp3",
+   "segundos": 3.06,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2344/2344-preview.mp3"
+  },
+  {
+   "tipo": "impacto",
+   "id": "1143",
+   "nombre": null,
+   "archivo": "sonido/efectos/impacto-1143.mp3",
+   "segundos": 4.1,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1143/1143-preview.mp3"
+  },
+  {
+   "tipo": "impacto",
+   "id": "788",
+   "nombre": null,
+   "archivo": "sonido/efectos/impacto-788.mp3",
+   "segundos": 7.97,
+   "url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3"
+  },
+  {
+   "tipo": "impacto",
+   "id": "2908",
+   "nombre": null,
+   "archivo": "sonido/efectos/impacto-2908.mp3",
+   "segundos": 4.91,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2908/2908-preview.mp3"
+  },
+  {
+   "tipo": "impacto",
+   "id": "2182",
+   "nombre": null,
+   "archivo": "sonido/efectos/impacto-2182.mp3",
+   "segundos": 0.44,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2182/2182-preview.mp3"
+  },
+  {
+   "tipo": "pasos",
+   "id": "542",
+   "nombre": null,
+   "archivo": "sonido/efectos/pasos-542.mp3",
+   "segundos": 5.28,
+   "url": "https://assets.mixkit.co/active_storage/sfx/542/542-preview.mp3"
+  },
+  {
+   "tipo": "pasos",
+   "id": "532",
+   "nombre": null,
+   "archivo": "sonido/efectos/pasos-532.mp3",
+   "segundos": 23.14,
+   "url": "https://assets.mixkit.co/active_storage/sfx/532/532-preview.mp3"
+  },
+  {
+   "tipo": "pasos",
+   "id": "1232",
+   "nombre": null,
+   "archivo": "sonido/efectos/pasos-1232.mp3",
+   "segundos": 14.68,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1232/1232-preview.mp3"
+  },
+  {
+   "tipo": "pasos",
+   "id": "543",
+   "nombre": null,
+   "archivo": "sonido/efectos/pasos-543.mp3",
+   "segundos": 8.18,
+   "url": "https://assets.mixkit.co/active_storage/sfx/543/543-preview.mp3"
+  },
+  {
+   "tipo": "click",
+   "id": "1133",
+   "nombre": null,
+   "archivo": "sonido/efectos/click-1133.mp3",
+   "segundos": 0.39,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1133/1133-preview.mp3"
+  },
+  {
+   "tipo": "click",
+   "id": "275",
+   "nombre": null,
+   "archivo": "sonido/efectos/click-275.mp3",
+   "segundos": 0.5,
+   "url": "https://assets.mixkit.co/active_storage/sfx/275/275-preview.mp3"
+  },
+  {
+   "tipo": "click",
+   "id": "1109",
+   "nombre": null,
+   "archivo": "sonido/efectos/click-1109.mp3",
+   "segundos": 1.15,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3"
+  },
+  {
+   "tipo": "click",
+   "id": "900",
+   "nombre": null,
+   "archivo": "sonido/efectos/click-900.mp3",
+   "segundos": 0.73,
+   "url": "https://assets.mixkit.co/active_storage/sfx/900/900-preview.mp3"
+  },
+  {
+   "tipo": "transicion",
+   "id": "166",
+   "nombre": null,
+   "archivo": "sonido/efectos/transicion-166.mp3",
+   "segundos": 0.81,
+   "url": "https://assets.mixkit.co/active_storage/sfx/166/166-preview.mp3"
+  },
+  {
+   "tipo": "transicion",
+   "id": "1490",
+   "nombre": null,
+   "archivo": "sonido/efectos/transicion-1490.mp3",
+   "segundos": 1.8,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3"
+  },
+  {
+   "tipo": "transicion",
+   "id": "1486",
+   "nombre": null,
+   "archivo": "sonido/efectos/transicion-1486.mp3",
+   "segundos": 6.79,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3"
+  },
+  {
+   "tipo": "transicion",
+   "id": "2290",
+   "nombre": null,
+   "archivo": "sonido/efectos/transicion-2290.mp3",
+   "segundos": 7.16,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2290/2290-preview.mp3"
+  },
+  {
+   "tipo": "campana",
+   "id": "933",
+   "nombre": null,
+   "archivo": "sonido/efectos/campana-933.mp3",
+   "segundos": 3.4,
+   "url": "https://assets.mixkit.co/active_storage/sfx/933/933-preview.mp3"
+  },
+  {
+   "tipo": "campana",
+   "id": "937",
+   "nombre": null,
+   "archivo": "sonido/efectos/campana-937.mp3",
+   "segundos": 3.06,
+   "url": "https://assets.mixkit.co/active_storage/sfx/937/937-preview.mp3"
+  },
+  {
+   "tipo": "campana",
+   "id": "600",
+   "nombre": null,
+   "archivo": "sonido/efectos/campana-600.mp3",
+   "segundos": 2.43,
+   "url": "https://assets.mixkit.co/active_storage/sfx/600/600-preview.mp3"
+  },
+  {
+   "tipo": "campana",
+   "id": "3109",
+   "nombre": null,
+   "archivo": "sonido/efectos/campana-3109.mp3",
+   "segundos": 1.72,
+   "url": "https://assets.mixkit.co/active_storage/sfx/3109/3109-preview.mp3"
+  },
+  {
+   "tipo": "reloj",
+   "id": "1059",
+   "nombre": null,
+   "archivo": "sonido/efectos/reloj-1059.mp3",
+   "segundos": 11.73,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1059/1059-preview.mp3"
+  },
+  {
+   "tipo": "reloj",
+   "id": "1045",
+   "nombre": null,
+   "archivo": "sonido/efectos/reloj-1045.mp3",
+   "segundos": 16.88,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1045/1045-preview.mp3"
+  },
+  {
+   "tipo": "reloj",
+   "id": "1060",
+   "nombre": null,
+   "archivo": "sonido/efectos/reloj-1060.mp3",
+   "segundos": 23.04,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1060/1060-preview.mp3"
+  },
+  {
+   "tipo": "reloj",
+   "id": "1061",
+   "nombre": null,
+   "archivo": "sonido/efectos/reloj-1061.mp3",
+   "segundos": 0.89,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1061/1061-preview.mp3"
+  },
+  {
+   "tipo": "papel",
+   "id": "1530",
+   "nombre": null,
+   "archivo": "sonido/efectos/papel-1530.mp3",
+   "segundos": 1.12,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1530/1530-preview.mp3"
+  },
+  {
+   "tipo": "papel",
+   "id": "1104",
+   "nombre": null,
+   "archivo": "sonido/efectos/papel-1104.mp3",
+   "segundos": 0.5,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3"
+  },
+  {
+   "tipo": "papel",
+   "id": "2379",
+   "nombre": null,
+   "archivo": "sonido/efectos/papel-2379.mp3",
+   "segundos": 6.53,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2379/2379-preview.mp3"
+  },
+  {
+   "tipo": "papel",
+   "id": "2380",
+   "nombre": null,
+   "archivo": "sonido/efectos/papel-2380.mp3",
+   "segundos": 0.94,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2380/2380-preview.mp3"
+  },
+  {
+   "tipo": "viento",
+   "id": "2608",
+   "nombre": null,
+   "archivo": "sonido/efectos/viento-2608.mp3",
+   "segundos": 1.31,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2608/2608-preview.mp3"
+  },
+  {
+   "tipo": "viento",
+   "id": "1474",
+   "nombre": null,
+   "archivo": "sonido/efectos/viento-1474.mp3",
+   "segundos": 3.24,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1474/1474-preview.mp3"
+  },
+  {
+   "tipo": "viento",
+   "id": "1461",
+   "nombre": null,
+   "archivo": "sonido/efectos/viento-1461.mp3",
+   "segundos": 1.44,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1461/1461-preview.mp3"
+  },
+  {
+   "tipo": "viento",
+   "id": "1471",
+   "nombre": null,
+   "archivo": "sonido/efectos/viento-1471.mp3",
+   "segundos": 1.49,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1471/1471-preview.mp3"
+  },
+  {
+   "tipo": "latido",
+   "id": "488",
+   "nombre": null,
+   "archivo": "sonido/efectos/latido-488.mp3",
+   "segundos": 8.15,
+   "url": "https://assets.mixkit.co/active_storage/sfx/488/488-preview.mp3"
+  },
+  {
+   "tipo": "latido",
+   "id": "565",
+   "nombre": null,
+   "archivo": "sonido/efectos/latido-565.mp3",
+   "segundos": 4.18,
+   "url": "https://assets.mixkit.co/active_storage/sfx/565/565-preview.mp3"
+  },
+  {
+   "tipo": "latido",
+   "id": "490",
+   "nombre": null,
+   "archivo": "sonido/efectos/latido-490.mp3",
+   "segundos": 1.15,
+   "url": "https://assets.mixkit.co/active_storage/sfx/490/490-preview.mp3"
+  },
+  {
+   "tipo": "latido",
+   "id": "497",
+   "nombre": null,
+   "archivo": "sonido/efectos/latido-497.mp3",
+   "segundos": 5.9,
+   "url": "https://assets.mixkit.co/active_storage/sfx/497/497-preview.mp3"
+  },
+  {
+   "tipo": "notificacion",
+   "id": "2870",
+   "nombre": null,
+   "archivo": "sonido/efectos/notificacion-2870.mp3",
+   "segundos": 2.01,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2870/2870-preview.mp3"
+  },
+  {
+   "tipo": "notificacion",
+   "id": "2574",
+   "nombre": null,
+   "archivo": "sonido/efectos/notificacion-2574.mp3",
+   "segundos": 2.38,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2574/2574-preview.mp3"
+  },
+  {
+   "tipo": "notificacion",
+   "id": "2357",
+   "nombre": null,
+   "archivo": "sonido/efectos/notificacion-2357.mp3",
+   "segundos": 0.42,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2357/2357-preview.mp3"
+  },
+  {
+   "tipo": "notificacion",
+   "id": "951",
+   "nombre": null,
+   "archivo": "sonido/efectos/notificacion-951.mp3",
+   "segundos": 2.85,
+   "url": "https://assets.mixkit.co/active_storage/sfx/951/951-preview.mp3"
+  },
+  {
+   "tipo": "subida",
+   "id": "790",
+   "nombre": null,
+   "archivo": "sonido/efectos/subida-790.mp3",
+   "segundos": 2.61,
+   "url": "https://assets.mixkit.co/active_storage/sfx/790/790-preview.mp3"
+  },
+  {
+   "tipo": "subida",
+   "id": "1144",
+   "nombre": null,
+   "archivo": "sonido/efectos/subida-1144.mp3",
+   "segundos": 6.58,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1144/1144-preview.mp3"
+  },
+  {
+   "tipo": "subida",
+   "id": "2719",
+   "nombre": null,
+   "archivo": "sonido/efectos/subida-2719.mp3",
+   "segundos": 13.48,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2719/2719-preview.mp3"
+  },
+  {
+   "tipo": "subida",
+   "id": "645",
+   "nombre": null,
+   "archivo": "sonido/efectos/subida-645.mp3",
+   "segundos": 9.38,
+   "url": "https://assets.mixkit.co/active_storage/sfx/645/645-preview.mp3"
+  },
+  {
+   "tipo": "agua",
+   "id": "1311",
+   "nombre": null,
+   "archivo": "sonido/efectos/agua-1311.mp3",
+   "segundos": 1.52,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1311/1311-preview.mp3"
+  },
+  {
+   "tipo": "agua",
+   "id": "2826",
+   "nombre": null,
+   "archivo": "sonido/efectos/agua-2826.mp3",
+   "segundos": 8.05,
+   "url": "https://assets.mixkit.co/active_storage/sfx/2826/2826-preview.mp3"
+  },
+  {
+   "tipo": "agua",
+   "id": "1317",
+   "nombre": null,
+   "archivo": "sonido/efectos/agua-1317.mp3",
+   "segundos": 0.47,
+   "url": "https://assets.mixkit.co/active_storage/sfx/1317/1317-preview.mp3"
+  },
+  {
+   "tipo": "agua",
+   "id": "3179",
+   "nombre": null,
+   "archivo": "sonido/efectos/agua-3179.mp3",
+   "segundos": 2.04,
+   "url": "https://assets.mixkit.co/active_storage/sfx/3179/3179-preview.mp3"
+  },
+  {
+   "tipo": "aplausos",
+   "id": "518",
+   "nombre": null,
+   "archivo": "sonido/efectos/aplausos-518.mp3",
+   "segundos": 10.63,
+   "url": "https://assets.mixkit.co/active_storage/sfx/518/518-preview.mp3"
+  },
+  {
+   "tipo": "aplausos",
+   "id": "478",
+   "nombre": null,
+   "archivo": "sonido/efectos/aplausos-478.mp3",
+   "segundos": 24.53,
+   "url": "https://assets.mixkit.co/active_storage/sfx/478/478-preview.mp3"
+  },
+  {
+   "tipo": "aplausos",
+   "id": "422",
+   "nombre": null,
+   "archivo": "sonido/efectos/aplausos-422.mp3",
+   "segundos": 5.8,
+   "url": "https://assets.mixkit.co/active_storage/sfx/422/422-preview.mp3"
+  },
+  {
+   "tipo": "aplausos",
+   "id": "476",
+   "nombre": null,
+   "archivo": "sonido/efectos/aplausos-476.mp3",
+   "segundos": 8.65,
+   "url": "https://assets.mixkit.co/active_storage/sfx/476/476-preview.mp3"
+  }
+ ]
+}
