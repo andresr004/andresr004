@@ -36,6 +36,11 @@ Imagen en `miniaturas/referencias/lain-manifiesta-en-segundos.jpg` (solo referen
 - **Fondo:** cielo estrellado oscuro. Tres elementos + cinta, colores muy saturados.
 - **Fórmula:** advertencia + «ESTO» sin decir qué es + flecha hacia el objeto de deseo.
 
+## Correcciones de Andrés (2026-12-20)
+- **El texto de la miniatura SIEMPRE es un titular llamativo y contraintuitivo**: algo que contradiga lo que la persona cree y la obligue a mirar (ej.: «TUS OJOS MIENTEN»). Nunca una frase neutra o descriptiva.
+- **La imagen debe ser explícita y fácil de entender.** Las siluetas negras abstractas no se entienden: el objeto clave (ej. el gorila) se dibuja reconocible, con cara y cuerpo, iluminado de lleno. Pocos elementos (2 como máximo además del texto).
+- Antes de dibujar, contarle a Andrés cómo se haría y esperar su visto bueno.
+
 ## Prohibido
 - Caras reales, fotos, Magnific, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
 
