@@ -1,0 +1,46 @@
+<svg width="540" height="960" role="img" aria-label="Puerta de luz" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#05040F"/><stop offset=".35" stop-color="#1A0F4A"/><stop offset=".62" stop-color="#4B1F86"/><stop offset=".8" stop-color="#B0478F"/><stop offset="1" stop-color="#F59E5B"/></linearGradient>
+<radialGradient id="sun" cx="540" cy="1040" r="520" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#FFF4C2"/><stop offset=".12" stop-color="#F5D76E"/><stop offset=".35" stop-color="#F5A25B" stop-opacity=".7"/><stop offset=".7" stop-color="#B0478F" stop-opacity=".2"/><stop offset="1" stop-color="#4B1F86" stop-opacity="0"/></radialGradient>
+<linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6A2F9E"/><stop offset="1" stop-color="#3A1A6B"/></linearGradient>
+<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B1B6E"/><stop offset="1" stop-color="#1C0F3F"/></linearGradient>
+<linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0E36"/><stop offset="1" stop-color="#0A0618"/></linearGradient>
+<linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5D76E" stop-opacity="0"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".35"/></linearGradient>
+<linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF7D6"/><stop offset="1" stop-color="#F5C35B"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bigglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky)"/>
+<g fill="#fff"><circle cx="90" cy="160" r="2" opacity=".8"/><circle cx="300" cy="90" r="1.5" opacity=".6"/><circle cx="820" cy="140" r="2.5" opacity=".9"/><circle cx="980" cy="320" r="1.5" opacity=".6"/><circle cx="640" cy="260" r="1.5" opacity=".7"/><circle cx="180" cy="420" r="2" opacity=".5"/><circle cx="900" cy="520" r="1.5" opacity=".5"/><circle cx="420" cy="380" r="1.2" opacity=".6"/></g>
+<path d="M140 300 a80 80 0 1 0 110 -90 a60 60 0 1 1 -110 90z" fill="#F5D76E" filter="url(#glow)" opacity=".95"/>
+<circle cx="540" cy="1040" r="520" fill="url(#sun)"/>
+<g opacity=".9"><path d="M540 1040 L120 1920 L300 1920Z" fill="url(#ray)"/><path d="M540 1040 L780 1920 L960 1920Z" fill="url(#ray)"/><path d="M540 1040 L470 1920 L610 1920Z" fill="url(#ray)" opacity=".6"/></g>
+<path d="M0 1080 C120 1000 200 1060 300 990 C380 930 450 1010 540 960 C640 900 720 1000 820 950 C920 900 1000 980 1080 940 V1920 H0Z" fill="url(#m1)" opacity=".85"/>
+<g transform="translate(540 1000)">
+<rect x="-95" y="-230" width="190" height="300" rx="95" fill="#F5D76E" filter="url(#bigglow)" opacity=".8"/>
+<path d="M-80 70 V-140 A80 80 0 0 1 80 -140 V70Z" fill="url(#door)"/>
+<path d="M-80 70 V-140 A80 80 0 0 1 80 -140 V70" fill="none" stroke="#FFFFFF" stroke-width="4" filter="url(#glow)"/>
+</g>
+<path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130 V1920 H0Z" fill="url(#m2)"/>
+<path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130" fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".7" filter="url(#glow)"/>
+<g fill="#0A0618">
+<path d="M0 1500 C160 1420 300 1470 420 1440 L460 1430 C520 1450 620 1420 700 1460 C820 1520 960 1450 1080 1480 V1920 H0Z" fill="url(#m3)"/>
+<path d="M70 1480 l20 -120 l18 120z M110 1470 l26 -170 l24 170z M930 1470 l22 -150 l22 150z M980 1480 l18 -110 l18 110z"/>
+</g>
+<g transform="translate(540 1455)">
+<ellipse cx="0" cy="8" rx="70" ry="10" fill="#000" opacity=".5"/>
+<path d="M-22 0 L-18 -110 Q0 -128 18 -110 L22 0 Z M-30 -105 Q-40 -150 -2 -170 Q30 -165 28 -120 Z" fill="#05030C"/>
+<circle cx="0" cy="-190" r="24" fill="#05030C"/>
+<path d="M-24 -190 A24 24 0 0 1 24 -190" fill="none" stroke="#F5D76E" stroke-width="3" filter="url(#glow)" opacity=".9"/>
+<path d="M-30 -150 Q-34 -110 -22 -60 M30 -150 Q34 -110 22 -60" stroke="#9B8CFF" stroke-width="2.5" fill="none" filter="url(#glow)" opacity=".8"/>
+</g>
+<g fill="#F5D76E" filter="url(#glow)"><circle cx="470" cy="880" r="4"/><circle cx="620" cy="840" r="3"/><circle cx="700" cy="930" r="2.5"/><circle cx="380" cy="960" r="3"/><circle cx="580" cy="760" r="2"/><circle cx="660" cy="1050" r="2.5"/></g>
+<g font-family="Space Grotesk" text-anchor="middle">
+<text x="540" y="200" font-weight="500" font-size="30" letter-spacing="9" fill="#C9BFFF" opacity=".85">MENTE CUÁNTICA</text>
+<text x="540" y="1680" font-weight="700" font-size="70" fill="#FFFFFF">La oportunidad estaba</text>
+<text x="540" y="1768" font-weight="700" font-size="70" fill="#FFFFFF">frente a ti. <tspan fill="#F5D76E" filter="url(#glow)">No la viste.</tspan></text>
+</g>
+</svg>

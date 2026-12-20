@@ -1,0 +1,43 @@
+---
+name: foco-dorado
+description: Estilo visual y de edición "Foco Dorado" del canal Mente Cuántica. Úsalo SIEMPRE que diseñes escenas, bocetos, miniaturas, Reels o videos largos del canal, o cuando Andrés pida "el estilo del canal", "como el del gorila" o "Foco Dorado".
+---
+
+# Foco Dorado: estilo de edición de Mente Cuántica
+
+Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-el-foco.svg` (el favorito) y `referencias/puerta-de-luz.svg`. Ábrelos antes de diseñar.
+
+## La idea
+"Lo invisible se ilumina." Todo está en sombra menos lo importante, que recibe **una luz dorada fuerte**. El espectador siente que se le revela algo que no veía.
+
+## Reglas visuales (obligatorias)
+1. **Siluetas, no diagramas.** Personajes y objetos en silueta oscura, con un **borde de luz** (dorado en el protagonista, violeta en los secundarios). Nada de esquemas, flechas o infografías planas como escena principal. El "cerebro galaxia" fue rechazado por eso.
+2. **Una sola fuente de luz fuerte** por escena: un reflector, una puerta, un sol bajo o una ventana. Con halo, rayos y suelo iluminado.
+3. **Capas de profundidad (mínimo 3):** primer plano oscuro en silueta (público, árboles, rocas), plano medio con el protagonista en la luz y fondo con degradado y estrellas o niebla.
+4. **Paleta:**
+   - Fondo: degradado de `#05040E` a `#1B0E45` y `#3A1670` (violeta noche).
+   - Luz y protagonista: dorado `#F5D76E`, con su punto más brillante en `#FFF1B8`.
+   - Bordes secundarios: violeta `#9B8CFF`.
+   - Siluetas: `#07050F` / `#0B0816`.
+   - Texto: blanco `#FFFFFF`, y en dorado la palabra clave.
+   - Acento cálido opcional en el horizonte: `#B0478F` → `#F59E5B`.
+5. **Brillo (glow) suave** en bordes y luces. Nunca colores planos sin degradado en el fondo.
+6. **Tipografía:** Space Grotesk. Título en bold de 70–80 px (en 1080×1920), centrado, 2 líneas como máximo, con la palabra clave en dorado. Marca "MENTE CUÁNTICA" arriba, pequeña, espaciada y en violeta claro.
+7. **Inspiración, no copia:** se toma de Kurzgesagt la riqueza de luz, profundidad y degradados, pero no sus personajes, su paleta multicolor ni sus composiciones. Nada de 3D.
+
+## Animación (para HyperFrames)
+- La escena arranca en penumbra y **la luz se enciende** sobre el protagonista, que es el momento de revelación.
+- Movimiento lento de cámara (zoom o paneo suave) y capas a distintas velocidades (parallax) para dar profundidad.
+- Partículas doradas flotando, los rayos de luz respiran y los bordes se dibujan con un trazo.
+- Subtítulos grandes palabra por palabra, con la palabra clave en dorado y brillo.
+- Cortes cada 3–5 s en los Reels. Música ambiental misteriosa por debajo de la voz.
+
+## Formatos
+- **Reels, TikTok y Shorts:** 1080×1920, máximo 60 s, con la estructura de `metodo-reels-andres.md` (gancho contraintuitivo en "tú", historia, moraleja, CTA).
+- **YouTube largo:** 1920×1080, con la estructura de `estructura-guion-viral.md`.
+- **Miniaturas:** una sola silueta con borde de luz, un foco dorado y 2–4 palabras en grande.
+
+## Prohibido
+- Usar Magnific o gastar sus créditos.
+- Diagramas planos como escena principal, emojis, 3D, fotos reales o caras reales.
+- Más de una luz fuerte que compita en la misma escena.

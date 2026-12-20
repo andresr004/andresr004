@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1080 1920" width="540" height="960" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gorila en el foco">
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bigglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0E36"/><stop offset="1" stop-color="#07050F"/></linearGradient>
+<linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
+<linearGradient id="spot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".75"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".05"/></linearGradient>
+<radialGradient id="floor" cx="540" cy="1250" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5D76E" stop-opacity=".55"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bgC)"/>
+<path d="M470 0 L610 0 L860 1260 L220 1260Z" fill="url(#spot)" opacity=".8"/>
+<ellipse cx="540" cy="1250" rx="330" ry="70" fill="url(#floor)"/>
+<path d="M0 1250 H1080" stroke="#9B8CFF" stroke-width="3" opacity=".5" filter="url(#glow)"/>
+<g transform="translate(540 1240)">
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0 L100 0 C95 -40 90 -80 70 -110 L60 0 L-60 0 L-70 -110 C-90 -80 -95 -40 -100 0Z" fill="#07050F"/>
+<path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0" fill="none" stroke="#F5D76E" stroke-width="5" filter="url(#glow)"/>
+<circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/>
+</g>
+<g fill="#0B0816">
+<circle cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
+<circle cx="300" cy="1450" r="62"/><path d="M210 1920 V1540 Q300 1490 390 1540 V1920Z"/>
+<circle cx="780" cy="1440" r="66"/><path d="M690 1920 V1530 Q780 1480 870 1530 V1920Z"/>
+<circle cx="1000" cy="1410" r="74"/><path d="M900 1920 V1510 Q1000 1450 1100 1510 V1920Z"/>
+</g>
+<g fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".75" filter="url(#glow)"><path d="M10 1420 A70 70 0 0 1 150 1420"/><path d="M238 1450 A62 62 0 0 1 362 1450"/><path d="M714 1440 A66 66 0 0 1 846 1440"/><path d="M926 1410 A74 74 0 0 1 1074 1410"/></g>
+<circle cx="540" cy="760" r="34" fill="#F5D76E" opacity=".9" filter="url(#glow)"/>
+<g font-family="Space Grotesk" text-anchor="middle"><text x="540" y="200" font-weight="500" font-size="30" letter-spacing="9" fill="#C9BFFF">MENTE CUÁNTICA</text>
+<text x="540" y="1710" font-weight="700" font-size="80" fill="#fff">Casi la mitad</text><text x="540" y="1800" font-weight="700" font-size="80" fill="#F5D76E">no lo vio.</text></g>
+</svg>
