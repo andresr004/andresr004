@@ -43,6 +43,10 @@ Imagen en `miniaturas/referencias/lain-manifiesta-en-segundos.jpg` (solo referen
 - **Titular modelo aprobado por Andrés (video 01):** «TU CEREBRO TE ESCONDE LO QUE DESEAS». Funciona porque: (1) es contraintuitivo, pone a tu propio cerebro como culpable; (2) resume el descubrimiento del video (el cerebro filtra lo que no busca); (3) toca el deseo de la audiencia (lo que quieres manifestar); (4) se entiende sin ver el título. Usar esta fórmula en las próximas: **[sujeto cercano: tu cerebro, tu mente] + [verbo inesperado: te esconde, te miente, te sabotea] + [lo que la audiencia desea]**.
 - Antes de dibujar, contarle a Andrés cómo se haría y esperar su visto bueno.
 
+## Referencia de estilo enviada por Andrés (2026-12-20)
+Miniaturas de un canal sobre YouTube con un **personaje recurrente**: un muñeco caricaturesco calvo, azul-grisáceo, con ojos cansados o escépticos, camiseta, siempre en el centro y grande. Alrededor, **objetos explícitos** de lo que trata el video (tablero de pistas, mapa de un camino con fases, dos tarjetas de estadísticas, un portátil con gráfica en caída, hilos de marioneta). Texto arriba en **una cinta o titular enorme** de 2 a 5 palabras, con colores saturados (rojo, blanco, amarillo). Todo se entiende sin leer el título.
+- Andrés no quiere las miniaturas hechas a mano en SVG: **se generan con Google Flow** (flow.google.com, con los créditos de su cuenta). El Miniaturista escribe los prompts y Andrés los genera, o los genera el agente si tiene acceso a su navegador.
+
 ## Prohibido
 - Caras reales, fotos, Magnific, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
 
