@@ -15,7 +15,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 .scene svg{position:absolute;inset:0;width:1080px;height:1920px}
 .layer{transform-origin:540px 1100px}
 .brand{position:absolute;top:270px;text-shadow:0 0 12px #000,0 0 24px #000;width:100%;text-align:center;font-weight:500;font-size:30px;letter-spacing:9px;color:#C9BFFF}
-.cap{position:absolute;left:70px;right:70px;top:1430px;text-align:center;font-weight:700;font-size:76px;text-shadow:0 4px 24px rgba(0,0,0,.85);line-height:1.12;color:var(--ink)}
+.cap{opacity:0;position:absolute;left:70px;right:70px;top:1430px;text-align:center;font-weight:700;font-size:76px;text-shadow:0 4px 24px rgba(0,0,0,.85);line-height:1.12;color:var(--ink)}
 .cap .k{color:var(--gold);text-shadow:0 0 24px rgba(245,215,110,.7)}
 .tag{position:absolute;top:380px;width:100%;text-align:center;font-weight:700;font-size:44px;letter-spacing:6px;color:var(--gold);text-shadow:0 0 20px rgba(245,215,110,.6)}
 </style>
@@ -69,13 +69,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <g transform="translate(750 1240)"><g id="p2"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
 <g transform="translate(540 1240)"><g id="p3"><circle cx="0" cy="-250" r="36"/><path d="M-42 0 L-36 -208 Q0 -230 36 -208 L42 0Z"/><path d="M-36 -250 A36 36 0 0 1 36 -250" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
 </g>
-<g id="gorilaWrap" transform="translate(1250 1240)"><g id="gorila"><g id="gorilaBody">
+<g transform="translate(1250 1240)"><g id="gorilaWrap"><g id="gorila"><g id="gorilaBody">
 <path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0 L100 0 C95 -40 90 -80 70 -110 L60 0 L-60 0 L-70 -110 C-90 -80 -95 -40 -100 0Z" fill="#07050F"/>
 <path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0" fill="none" stroke="#F5D76E" stroke-width="5" filter="url(#glow2)"/>
 <circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/></g>
 <g id="armL"><path d="M-120 -200 Q-150 -150 -120 -110" stroke="#F5D76E" stroke-width="5" fill="none" filter="url(#glow2)"/></g>
 <g id="armR"><path d="M120 -200 Q150 -150 120 -110" stroke="#F5D76E" stroke-width="5" fill="none" filter="url(#glow2)"/></g>
-</g></g>
+</g></g></g>
 <circle id="ball" cx="330" cy="1060" r="22" fill="#F5D76E" filter="url(#glow2)"/>
 <g id="s2crowd" fill="#0B0816">
 <circle class="head" cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
@@ -118,10 +118,10 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <radialGradient id="cta" cx="540" cy="820" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5D76E" stop-opacity=".45"/><stop offset=".5" stop-color="#4B1F86" stop-opacity=".5"/><stop offset="1" stop-color="#05040E" stop-opacity="1"/></radialGradient>
 <filter id="glow5"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <rect width="1080" height="1920" fill="#05040E"/><rect id="ctaGlow" width="1080" height="1920" fill="url(#cta)"/>
-<g id="g5" transform="translate(540 1080)"><g id="g5in">
+<g transform="translate(540 1080)"><g id="g5"><g id="g5in">
 <path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0 L100 0 C95 -40 90 -80 70 -110 L60 0 L-60 0 L-70 -110 C-90 -80 -95 -40 -100 0Z" fill="#07050F"/>
 <path d="M-150 0 C-170 -60 -175 -140 -140 -210 C-120 -260 -80 -300 -40 -310 C-30 -360 30 -360 40 -310 C90 -300 130 -260 150 -200 C175 -130 170 -60 150 0" fill="none" stroke="#F5D76E" stroke-width="5" filter="url(#glow5)"/>
-<circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/></g></g>
+<circle cx="-14" cy="-322" r="4" fill="#F5D76E"/><circle cx="14" cy="-322" r="4" fill="#F5D76E"/></g></g></g>
 </svg>
 <div class="brand">MENTE CUÁNTICA</div>
 <div id="bigword" style="position:absolute;top:1150px;width:100%;text-align:center;font-weight:700;font-size:150px;letter-spacing:6px;color:#F5D76E;text-shadow:0 0 40px rgba(245,215,110,.8)">GORILA</div>
@@ -213,6 +213,7 @@ gsap.utils.toArray("#doors .dr").forEach((el,i)=>{const t=17+i*3.2;tl.fromTo(el,
 tl.fromTo("#ctaGlow",{opacity:0},{opacity:1,duration:1.2},30.2);
 tl.fromTo("#g5",{y:400},{y:0,duration:1.4,ease:"power3.out"},30.3);
 for(let k=0;k<8;k++){tl.to("#g5in",{rotation:(k%2?4:-4),transformOrigin:"0px 0px",duration:.5,yoyo:true,repeat:1,ease:"sine.inOut"},31.7+k*1.0);}
+tl.set("#caps",{opacity:0},36.15);
 tl.fromTo("#bigword",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.6,ease:"back.out(2.2)"},36.2);
 tl.to("#bigword",{scale:1.06,duration:.5,yoyo:true,repeat:5,ease:"sine.inOut"},36.9);
 tl.fromTo("#cmt",{opacity:0,y:30},{opacity:1,y:0,duration:.5},36.9);
@@ -251,8 +252,8 @@ tl.fromTo("#k30",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,
 tl.fromTo("#k31",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},32.76);tl.to("#k31",{opacity:0,duration:.1},33.26);
 tl.fromTo("#k32",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},33.34);tl.to("#k32",{opacity:0,duration:.1},34.76);
 tl.fromTo("#k33",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},34.84);tl.to("#k33",{opacity:0,duration:.1},36.14);
-tl.fromTo("#k34",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},36.22);tl.to("#k34",{opacity:0,duration:.1},37.38);
-tl.fromTo("#k35",{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.22,ease:"back.out(2)"},37.46);tl.to("#k35",{opacity:0,duration:.1},39.92);
+
+
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
