@@ -47,8 +47,14 @@ Imagen en `miniaturas/referencias/lain-manifiesta-en-segundos.jpg` (solo referen
 Miniaturas de un canal sobre YouTube con un **personaje recurrente**: un muñeco caricaturesco calvo, azul-grisáceo, con ojos cansados o escépticos, camiseta, siempre en el centro y grande. Alrededor, **objetos explícitos** de lo que trata el video (tablero de pistas, mapa de un camino con fases, dos tarjetas de estadísticas, un portátil con gráfica en caída, hilos de marioneta). Texto arriba en **una cinta o titular enorme** de 2 a 5 palabras, con colores saturados (rojo, blanco, amarillo). Todo se entiende sin leer el título.
 - Andrés no quiere las miniaturas hechas a mano en SVG: **se generan con Google Flow** (flow.google.com, con los créditos de su cuenta). El Miniaturista escribe los prompts y Andrés los genera, o los genera el agente si tiene acceso a su navegador.
 
+## Cómo se generan ahora (decisión de Andrés, 2026-12-20)
+- **Se generan con Magnific** (plan Premium de Andrés), modelo Nano Banana Pro (`imagen-nano-banana-2`), 16:9, 2 variantes en una llamada (`count: 2`, ~75 créditos cada una). Esto reemplaza la prohibición anterior de usar Magnific para miniaturas.
+- Estilo: caricatura con personaje recurrente (muñeco calvo, cabeza redonda lila, ojos grandes muy expresivos, camiseta), el objeto o escena clave muy explícito, foco dorado y fondo violeta con estrellas, titular en cinta dorada con letras oscuras y la palabra clave en dorado brillante. El modelo escribe bien el texto en español; revisar igual la ortografía.
+- Descargar de `pikaso.cdnpk.net` (host habilitado), pasar a 1280×720 y revisar a 168×94.
+- Prompt base (video 01) guardado en `miniaturas/prompts/video-01.txt`.
+
 ## Prohibido
-- Caras reales, fotos, Magnific, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
+- Caras reales, fotos, más de 3 palabras, texto que repita el título, colores fuera de la paleta.
 
 ## Entrega
 - Dos versiones (A y B) por video, para probar cuál funciona mejor, en `youtube/video-XX/miniatura-a.png` y `miniatura-b.png`.
