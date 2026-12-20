@@ -52,7 +52,7 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
 
 ## Prohibido
 - Efectos de sonido sintéticos generados por código.
-- Usar Magnific o gastar sus créditos.
+- Usar Magnific o gastar sus créditos en videos y escenas (la única excepción son las miniaturas: ver miniaturas/ESTRUCTURA.md).
 - Diagramas planos como escena principal, emojis, 3D, fotos reales o caras reales.
 - Más de una luz fuerte que compita en la misma escena.
 
