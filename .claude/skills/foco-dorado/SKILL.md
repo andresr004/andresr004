@@ -36,6 +36,10 @@ Aprobado por Andrés el 2026-12-20. **El estilo se define por el TEXTO de este s
 - Subtítulos grandes palabra por palabra, con la palabra clave en dorado y brillo.
 - Cortes cada 3–5 s en los Reels. Música ambiental misteriosa por debajo de la voz.
 
+- **Personajes siempre iguales a los del Reel 1** (corrección de Andrés): silueta negra con UN arco de luz sobre la cabeza y nada más. Sin líneas de brazos con destellos ni adornos nuevos. Las escenas cambian; el diseño del personaje no.
+- **Giros y escalas en SVG:** usa `transformOrigin` en porcentajes de la caja del elemento (manecilla de reloj: "50% 100%"; cuerpo que se inclina: "50% 100%"; objeto que gira sobre sí mismo: "50% 50%"). Nunca "0px 0px" ni coordenadas del lienzo: el elemento se sale de su sitio (las manecillas se salían del reloj en el Reel 2).
+- **Revisión obligatoria antes de programar:** extrae un fotograma cada 2 segundos y míralos todos; busca piezas fuera de lugar, textos encimados y objetos que se salen de su contenedor.
+
 ## Sonido (analizado del referente con Gemini)
 - **Nunca silencio absoluto:** un colchón de ambiente o un zumbido grave suave todo el tiempo.
 - **Cada movimiento visual lleva su sonido**, sutil y por debajo de la voz: *whoosh* en transiciones y zooms, *pop* o *click* cuando aparece un texto u objeto, *riser* (tono que sube) antes de una revelación, impacto suave cuando se enciende la luz o cae un dato clave.
