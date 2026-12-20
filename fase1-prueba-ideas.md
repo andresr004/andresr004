@@ -1,0 +1,39 @@
+# Fase 1 – Prueba: Laín García Calvo → ideas estilo Kurzgesagt
+
+## Qué funciona en Laín (último mes, sus videos más vistos)
+| Video | Vistas |
+|---|---|
+| Manifiesta en segundos. No estoy bromeando… | 64K |
+| PORTAL 12:12, haz esto antes de que termine el sábado | 62K |
+| 5 señales de que alguien es un demonio | 55K |
+| ¡Los egregores están arruinando tu vida! | 48K |
+| Tus ángeles responden al instante cuando pides esto | 42K |
+
+Sus testimonios y anuncios de la mentoría se quedan en 3–8K. **Lo que da vistas es lo místico + lo urgente + lo "peligroso".**
+
+**Patrones (analizados con Gemini):**
+- **Gancho:** pregunta provocadora o fecha urgente ("¿Y si te dijera que el amor y el dinero tienen la misma frecuencia?", "hoy es el último portal del año").
+- **Promesa:** resultados inmediatos ("al instante", "en segundos").
+- **Títulos:** "Es peligroso, pero…", "Es extraño, pero…", "Cuidado con…", "Antes de que lo borren…".
+- **Retención:** interacción ("cierra los ojos", "repite 10 veces"), historias personales de antes y después, testimonios.
+- **Emoción:** el dolor por el dinero y la esperanza de abundancia.
+- **Cierre:** venta de la mentoría con urgencia y escasez.
+
+## Nuestro ángulo
+Los mismos temas que atraen a su audiencia (mente, manifestación, energía, creencias), pero **explicados con ciencia real, al estilo Kurzgesagt**. Así ofrecemos la curiosidad de lo místico con la credibilidad de la ciencia, y la política de YouTube nos castiga menos.
+
+## 10 ideas de videos
+1. **"Es extraño, pero tu cerebro sí puede 'manifestar' (y la ciencia sabe cómo)"**: el sistema de activación reticular, el sesgo de atención y por qué empiezas a ver lo que buscas.
+2. **"El experimento que demostró que creer te cambia el cuerpo"**: el efecto placebo, incluida la cirugía falsa de rodilla, la misma historia que usa Laín.
+3. **"Los 'egregores' existen… pero no como crees"**: contagio social, creencias colectivas y cómo un grupo piensa por ti.
+4. **"¿Por qué el 12:12 se siente mágico? Lo que tu cerebro hace con las fechas"**: el efecto del nuevo comienzo (*fresh start effect*) y por qué arrancamos hábitos en fechas especiales.
+5. **"Es peligroso, pero repetir una frase sí reprograma tu cerebro"**: neuroplasticidad, la ciencia real detrás de las afirmaciones y sus límites.
+6. **"¿Qué pasaría si dejaras de quejarte 30 días?"**: el sesgo de negatividad y cómo cambia la química de tu cerebro.
+7. **"Por qué el dinero se siente como amor en tu cerebro"**: el sistema de recompensa y la dopamina; responde al gancho de Laín con ciencia.
+8. **"Tu sistema nervioso decide antes que tú"**: el nervio vago, el estado de alerta frente a la calma y por qué respirar funciona.
+9. **"La señal más clara de que alguien te manipula (según la psicología)"**: la versión científica de "5 señales de que alguien es un demonio".
+10. **"¿Qué pasaría si tu mente creara la realidad?"**: un viaje desde la percepción, el cerebro predictivo y el debate de la física cuántica, incluido lo que la gente malinterpreta.
+
+## Riesgos a cuidar
+- Temas de salud y mente: siempre educativos, citando fuentes y sin prometer curas ni dar consejos médicos o financieros.
+- No usar el nombre ni la marca de Laín: solo nos inspiramos en sus temas.
