@@ -11,3 +11,5 @@ Elegida por Andrés el 2026-12-20. Boceto: https://claude.ai/artifact/6aLAWtokh4
 - **Regla:** inspirado en Kurzgesagt en claridad y ritmo, pero sin copiar su estilo plano a color.
 
 **Regla:** prohibido usar Magnific o gastar sus créditos.
+
+**Preferencias de Andrés sobre los bocetos (2026-12-20):** le gustan mucho *Gorila en el foco* (reflector dorado, silueta con borde de luz, público en sombra en primer plano) y *Puerta de luz* (silueta frente a una luz, capas de montañas). *Cerebro galaxia* no le convence. Dirección: escenas con personajes en silueta, una fuente de luz fuerte y capas de profundidad, más que diagramas.
