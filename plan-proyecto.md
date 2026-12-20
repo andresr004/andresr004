@@ -44,3 +44,4 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 
 ## Publicaciones
 - 2026-12-20 · Reel 1 «El gorila invisible»: Instagram https://www.instagram.com/reel/DhLdGRth2zn/ · YouTube https://www.youtube.com/watch?v=LqQqnaPyU7g · TikTok https://www.tiktok.com/@mente.cuantica1/video/7721441387824073985 · Facebook https://www.facebook.com/watch/?v=1488209639448520
+- 2026-12-20 · Video largo 01 «Tu cerebro SÍ puede manifestar» (4:09): https://www.youtube.com/watch?v=97NCitFjpis
