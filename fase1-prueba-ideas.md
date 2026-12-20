@@ -34,6 +34,11 @@ Los mismos temas que atraen a su audiencia (mente, manifestación, energía, cre
 9. **"La señal más clara de que alguien te manipula (según la psicología)"**: la versión científica de "5 señales de que alguien es un demonio".
 10. **"¿Qué pasaría si tu mente creara la realidad?"**: un viaje desde la percepción, el cerebro predictivo y el debate de la física cuántica, incluido lo que la gente malinterpreta.
 
+## Reglas de la fase 1 (definidas por Andrés)
+- Cada vez se generan **10 ideas** y siempre se escoge **la más fuerte** para el guion.
+- Nada de datos inventados: cada dato con fuente real. Lo espiritual se trata con respeto, diciendo qué está probado y qué no.
+- Prohibidas las promesas milagrosas ("manifestó y al otro día se volvió millonario").
+
 ## Riesgos a cuidar
 - Temas de salud y mente: siempre educativos, citando fuentes y sin prometer curas ni dar consejos médicos o financieros.
 - No usar el nombre ni la marca de Laín: solo nos inspiramos en sus temas.
