@@ -36,18 +36,18 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <filter id="bg40" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
 </defs>
 <rect width="1080" height="1920" fill="url(#sky1)"/>
-<g id="s1stars" fill="#fff" opacity=".7"><circle cx="90" cy="260" r="2"/><circle cx="820" cy="240" r="2.5"/><circle cx="980" cy="420" r="1.5"/><circle cx="300" cy="190" r="1.5"/><circle cx="640" cy="360" r="1.5"/><circle cx="180" cy="560" r="2"/></g>
+<g id="s1stars" fill="#fff"><circle class="st" cx="90" cy="260" r="2.5"/><circle class="st" cx="820" cy="240" r="3"/><circle class="st" cx="980" cy="420" r="2"/><circle class="st" cx="300" cy="190" r="2"/><circle class="st" cx="640" cy="360" r="2"/><circle class="st" cx="180" cy="560" r="2.5"/><circle class="st" cx="420" cy="480" r="1.8"/><circle class="st" cx="760" cy="620" r="1.8"/></g>
 <g id="s1light"><circle cx="540" cy="1000" r="560" fill="url(#sun1)"/>
 <rect x="445" y="740" width="190" height="300" rx="95" fill="#F5D76E" filter="url(#bg40)"/></g>
 <g id="s1far" class="layer"><path d="M0 1080 C120 1000 200 1060 300 990 C380 930 450 1010 540 960 C640 900 720 1000 820 950 C920 900 1000 980 1080 940 V1920 H0Z" fill="url(#hill1)" opacity=".9"/></g>
-<g id="s1door"><path d="M460 1070 V860 A80 80 0 0 1 620 860 V1070Z" fill="url(#door)"/><path d="M460 1070 V860 A80 80 0 0 1 620 860 V1070" fill="none" stroke="#fff" stroke-width="4" filter="url(#glow)"/></g>
+<g id="s1door"><path d="M460 1070 V860 A80 80 0 0 1 620 860 V1070Z" fill="url(#door)"/><path id="doorline" d="M460 1070 V860 A80 80 0 0 1 620 860 V1070" fill="none" stroke="#fff" stroke-width="4" filter="url(#glow)" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"/><g id="rays" opacity=".5" style="transform-origin:540px 900px"><path d="M540 900 L300 600 L340 590Z M540 900 L780 600 L740 590Z M540 900 L540 520 L560 520Z M540 900 L250 900 L250 930Z M540 900 L830 900 L830 930Z" fill="#F5D76E" filter="url(#glow)"/></g></g>
 <g id="s1mid" class="layer"><path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130 V2300 H0Z" fill="url(#hill2)"/>
-<path d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130" fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".7" filter="url(#glow)"/></g>
+<path id="ridge" pathLength="1" stroke-dasharray="1" d="M0 1260 C140 1180 260 1250 380 1170 C460 1120 520 1180 600 1140 C700 1090 800 1190 900 1140 C980 1100 1040 1150 1080 1130" fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".7" filter="url(#glow)"/></g>
 <g id="s1near" class="layer"><path d="M0 1480 C200 1420 380 1470 540 1440 C700 1410 880 1460 1080 1430 V2300 H0Z" fill="#07050F"/>
 <path d="M70 1470 l20 -120 l18 120z M110 1460 l26 -170 l24 170z M930 1460 l22 -150 l22 150z M980 1470 l18 -110 l18 110z" fill="#07050F"/>
-<g transform="translate(540 1445)"><path d="M-22 0 L-18 -110 Q0 -128 18 -110 L22 0Z M-30 -105 Q-40 -150 -2 -170 Q30 -165 28 -120Z" fill="#05030C"/><circle cx="0" cy="-190" r="24" fill="#05030C"/>
-<path d="M-24 -190 A24 24 0 0 1 24 -190" fill="none" stroke="#F5D76E" stroke-width="3" filter="url(#glow)"/></g></g>
-<g id="s1dust" fill="#F5D76E" filter="url(#glow)"><circle cx="470" cy="880" r="4"/><circle cx="620" cy="840" r="3"/><circle cx="700" cy="930" r="2.5"/><circle cx="380" cy="960" r="3"/><circle cx="580" cy="760" r="2"/></g>
+<g transform="translate(540 1445)"><g id="walker"><g id="walkerInner"><path d="M-22 0 L-18 -110 Q0 -128 18 -110 L22 0Z M-30 -105 Q-40 -150 -2 -170 Q30 -165 28 -120Z" fill="#05030C"/><circle cx="0" cy="-190" r="24" fill="#05030C"/>
+<path d="M-24 -190 A24 24 0 0 1 24 -190" fill="none" stroke="#F5D76E" stroke-width="3" filter="url(#glow)"/></g></g></g></g>
+<g id="s1dust" fill="#F5D76E" filter="url(#glow)"><circle class="du" cx="470" cy="880" r="5"/><circle class="du" cx="620" cy="840" r="4"/><circle class="du" cx="700" cy="930" r="3.5"/><circle class="du" cx="380" cy="960" r="4"/><circle class="du" cx="580" cy="760" r="3"/><circle class="du" cx="520" cy="1000" r="3"/><circle class="du" cx="660" cy="780" r="2.5"/></g>
 </svg>
 <div class="brand">MENTE CUÁNTICA</div>
 <div id="c1a" class="cap">Por esta razón<br>no ves las <span class="k">oportunidades</span></div>
@@ -64,19 +64,19 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 <filter id="glow2"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1080" height="1920" fill="url(#bg2)"/>
-<g id="s2spot"><path d="M470 0 L610 0 L880 1260 L200 1260Z" fill="url(#spot)" opacity=".8"/><ellipse cx="540" cy="1250" rx="380" ry="76" fill="url(#floor)"/></g>
+<g id="s2spot" style="transform-origin:540px 0px"><path d="M470 0 L610 0 L880 1260 L200 1260Z" fill="url(#spot)" opacity=".8"/><ellipse cx="540" cy="1250" rx="380" ry="76" fill="url(#floor)"/></g>
 <path d="M0 1250 H1080" stroke="#9B8CFF" stroke-width="3" opacity=".5" filter="url(#glow2)"/>
 <g id="s2players" fill="#07050F">
-<g id="p1" transform="translate(330 1240)"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
-<g id="p2" transform="translate(750 1240)"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
-<g id="p3" transform="translate(540 1240)"><circle cx="0" cy="-250" r="36"/><path d="M-42 0 L-36 -208 Q0 -230 36 -208 L42 0Z"/><path d="M-36 -250 A36 36 0 0 1 36 -250" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g>
+<g transform="translate(330 1240)"><g id="p1"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
+<g transform="translate(750 1240)"><g id="p2"><circle cx="0" cy="-230" r="34"/><path d="M-40 0 L-34 -190 Q0 -212 34 -190 L40 0Z"/><path d="M-34 -230 A34 34 0 0 1 34 -230" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
+<g transform="translate(540 1240)"><g id="p3"><circle cx="0" cy="-250" r="36"/><path d="M-42 0 L-36 -208 Q0 -230 36 -208 L42 0Z"/><path d="M-36 -250 A36 36 0 0 1 36 -250" fill="none" stroke="#9B8CFF" stroke-width="3" filter="url(#glow2)"/></g></g>
 </g>
 <circle id="ball" cx="330" cy="1060" r="22" fill="#F5D76E" filter="url(#glow2)"/>
 <g id="s2crowd" fill="#0B0816">
-<circle cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
-<circle cx="300" cy="1450" r="62"/><path d="M210 1920 V1540 Q300 1490 390 1540 V1920Z"/>
-<circle cx="780" cy="1440" r="66"/><path d="M690 1920 V1530 Q780 1480 870 1530 V1920Z"/>
-<circle cx="1000" cy="1410" r="74"/><path d="M900 1920 V1510 Q1000 1450 1100 1510 V1920Z"/>
+<circle class="head" cx="80" cy="1420" r="70"/><path d="M-20 1920 V1520 Q80 1460 180 1520 V1920Z"/>
+<circle class="head" cx="300" cy="1450" r="62"/><path d="M210 1920 V1540 Q300 1490 390 1540 V1920Z"/>
+<circle class="head" cx="780" cy="1440" r="66"/><path d="M690 1920 V1530 Q780 1480 870 1530 V1920Z"/>
+<circle class="head" cx="1000" cy="1410" r="74"/><path d="M900 1920 V1510 Q1000 1450 1100 1510 V1920Z"/>
 <g fill="none" stroke="#9B8CFF" stroke-width="3" opacity=".75" filter="url(#glow2)"><path d="M10 1420 A70 70 0 0 1 150 1420"/><path d="M238 1450 A62 62 0 0 1 362 1450"/><path d="M714 1440 A66 66 0 0 1 846 1440"/><path d="M926 1410 A74 74 0 0 1 1074 1410"/></g>
 </g>
 </svg>
@@ -90,29 +90,41 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
 </div>
 <script>
 const tl = gsap.timeline({ paused: true });
-// Escena 1: penumbra -> se enciende la luz
-tl.fromTo("#s1light", {opacity:0}, {opacity:1, duration:1.4, ease:"power2.out"}, 0.3);
-tl.fromTo("#s1door", {opacity:.15}, {opacity:1, duration:1.2, ease:"power2.out"}, 0.4);
-tl.fromTo("#s1far", {scale:1}, {scale:1.04, duration:4.5, ease:"none"}, 0);
-tl.fromTo("#s1mid", {scale:1}, {scale:1.07, duration:4.5, ease:"none"}, 0);
-tl.fromTo("#s1near", {scale:1, y:0}, {scale:1.12, y:30, duration:4.5, ease:"none"}, 0);
-tl.fromTo("#s1dust", {y:20, opacity:0}, {y:-60, opacity:1, duration:3.9, ease:"sine.inOut"}, 0.5);
-tl.fromTo("#c1a", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 0.1);
-tl.to("#c1a", {opacity:0, duration:.2}, 2.5);
-tl.fromTo("#c1b", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 2.6);
-tl.to("#c1b", {opacity:0, duration:.2}, 4.25);
-// Escena 2: se enciende el foco y el balón pasa
-tl.fromTo("#s2spot", {opacity:0}, {opacity:1, duration:.9, ease:"power2.out"}, 4.6);
-tl.fromTo("#s2players", {opacity:0}, {opacity:1, duration:.6}, 4.8);
-tl.fromTo("#s2crowd", {y:60}, {y:0, duration:5.5, ease:"power1.out"}, 4.5);
-tl.fromTo("#tag", {opacity:0, scale:1.15}, {opacity:1, scale:1, duration:.8, ease:"power3.out"}, 4.9);
-tl.fromTo("#ball", {attr:{cx:330, cy:1060}}, {attr:{cx:540, cy:1000}, duration:.7, ease:"sine.inOut"}, 6.4);
-tl.to("#ball", {attr:{cx:750, cy:1060}, duration:.7, ease:"sine.inOut"}, 7.2);
-tl.to("#ball", {attr:{cx:540, cy:1000}, duration:.7, ease:"sine.inOut"}, 8.0);
-tl.to("#ball", {attr:{cx:330, cy:1060}, duration:.7, ease:"sine.inOut"}, 8.8);
-tl.fromTo("#c2a", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 4.6);
-tl.to("#c2a", {opacity:0, duration:.2}, 6.25);
-tl.fromTo("#c2b", {opacity:0, y:30}, {opacity:1, y:0, duration:.35, ease:"power3.out"}, 6.35);
+// ESCENA 1 — todo se mueve
+tl.fromTo("#s1light", {opacity:0, scale:.6, transformOrigin:"540px 1000px"}, {opacity:1, scale:1, duration:1.6, ease:"power2.out"}, 0.3);
+tl.fromTo("#s1door", {opacity:.1}, {opacity:1, duration:1.0, ease:"power2.out"}, 0.5);
+tl.fromTo("#doorline", {attr:{"stroke-dashoffset":1}}, {attr:{"stroke-dashoffset":0}, duration:1.2, ease:"power2.inOut"}, 0.4);
+tl.fromTo("#rays", {opacity:0, rotation:-8}, {opacity:.55, rotation:8, duration:4.2, ease:"sine.inOut"}, 0.6);
+tl.fromTo("#ridge", {attr:{"stroke-dashoffset":1}}, {attr:{"stroke-dashoffset":0}, duration:1.6, ease:"power2.out"}, 0.2);
+gsap.utils.toArray("#s1stars .st").forEach((el,i)=>{ tl.fromTo(el,{opacity:.15},{opacity:1,duration:.45,ease:"sine.inOut",yoyo:true,repeat:4},0.1+i*0.17); });
+gsap.utils.toArray("#s1dust .du").forEach((el,i)=>{ tl.fromTo(el,{y:40,x:0,opacity:0},{y:-140-i*18,x:(i%2?30:-30),opacity:1,duration:3.6,ease:"sine.inOut"},0.4+i*0.08); });
+tl.fromTo("#s1far", {scale:1}, {scale:1.05, duration:4.5, ease:"none"}, 0);
+tl.fromTo("#s1mid", {scale:1}, {scale:1.08, duration:4.5, ease:"none"}, 0);
+tl.fromTo("#s1near", {scale:1, y:0}, {scale:1.14, y:40, duration:4.5, ease:"none"}, 0);
+// la persona camina hacia la luz y se detiene
+tl.fromTo("#walker", {x:-260}, {x:0, duration:2.6, ease:"power2.out"}, 0.2);
+for(let k=0;k<6;k++){ tl.to("#walkerInner",{y:-10,duration:.2,ease:"sine.out",yoyo:true,repeat:1},0.2+k*0.42); }
+tl.to("#walkerInner",{rotation:-4,transformOrigin:"0px -190px",duration:.5,ease:"sine.inOut",yoyo:true,repeat:1},3.0);
+// subtítulos con rebote
+tl.fromTo("#c1a", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 0.1);
+tl.to("#c1a", {opacity:0, y:-20, duration:.2}, 2.5);
+tl.fromTo("#c1b", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 2.6);
+tl.to("#c1b", {opacity:0, y:-20, duration:.2}, 4.25);
+// ESCENA 2 — el reflector barre y se fija
+tl.fromTo("#s2spot", {opacity:0, rotation:24}, {opacity:1, rotation:0, duration:1.2, ease:"power3.out"}, 4.55);
+tl.to("#s2spot", {rotation:-2, duration:2.2, ease:"sine.inOut", yoyo:true, repeat:1}, 5.8);
+tl.fromTo("#s2players", {opacity:0, y:30}, {opacity:1, y:0, duration:.6, ease:"power2.out"}, 4.8);
+tl.fromTo("#tag", {opacity:0, scale:1.25}, {opacity:1, scale:1, duration:.7, ease:"back.out(2)"}, 4.9);
+// el público se mueve
+gsap.utils.toArray("#s2crowd .head").forEach((el,i)=>{ tl.to(el,{attr:{cy:"-=14"},duration:.35,ease:"sine.inOut",yoyo:true,repeat:5},4.7+i*0.21); });
+tl.fromTo("#s2crowd", {y:80}, {y:0, duration:5.5, ease:"power1.out"}, 4.5);
+// el balón vuela en arco y los jugadores saltan al recibir
+const pass=(t,x1,x2,catcher)=>{ tl.to("#ball",{attr:{cx:x2},duration:.7,ease:"none"},t); tl.to("#ball",{attr:{cy:880},duration:.35,ease:"power2.out"},t); tl.to("#ball",{attr:{cy:1050},duration:.35,ease:"power2.in"},t+.35); tl.to(catcher,{y:-26,duration:.15,ease:"power2.out",yoyo:true,repeat:1},t+.62); };
+tl.set("#ball",{attr:{cx:330,cy:1050}},4.5);
+pass(6.3,330,540,"#p3"); pass(7.1,540,750,"#p2"); pass(7.9,750,540,"#p3"); pass(8.7,540,330,"#p1");
+tl.fromTo("#c2a", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 4.6);
+tl.to("#c2a", {opacity:0, y:-20, duration:.2}, 6.25);
+tl.fromTo("#c2b", {opacity:0, y:40, scale:.94}, {opacity:1, y:0, scale:1, duration:.4, ease:"back.out(2)"}, 6.35);
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>

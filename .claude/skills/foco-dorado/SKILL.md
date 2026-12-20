@@ -26,6 +26,8 @@ Aprobado por Andrés el 2026-12-20. Ejemplos aprobados: `referencias/gorila-en-e
 7. **Inspiración, no copia:** se toma de Kurzgesagt la riqueza de luz, profundidad y degradados, pero no sus personajes, su paleta multicolor ni sus composiciones. Nada de 3D.
 
 ## Animación (para HyperFrames)
+- **Todo se mueve, nada es una imagen plana** (pedido de Andrés): los personajes caminan, saltan, giran la cabeza; las líneas y gráficas se dibujan y crecen; las luces se encienden, barren y titilan; las partículas flotan; el público se mueve. Si el guion dice que algo pasa (camina, sube, cae), se anima esa acción.
+- En SVG, anima siempre un `<g>` interior, nunca el que tiene `transform="translate(...)"`, o el elemento salta de lugar.
 - La escena arranca en penumbra y **la luz se enciende** sobre el protagonista, que es el momento de revelación.
 - Movimiento lento de cámara (zoom o paneo suave) y capas a distintas velocidades (parallax) para dar profundidad.
 - Partículas doradas flotando, los rayos de luz respiran y los bordes se dibujan con un trazo.
