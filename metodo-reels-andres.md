@@ -14,4 +14,6 @@
    - Se repite la misma palabra clave de principio a fin (ej.: "oportunidades"), no sinónimos que confundan.
    - Que conecte: lenguaje sencillo, como si se lo contaras a un amigo, y que la persona se vea en la historia.
 
+8. **La PALABRA del CTA siempre lleva su bot:** al programar el video se activa la respuesta automática para esa palabra en las 4 redes (ver "Bot de comentarios" en plan-proyecto.md). Usa una palabra corta, única y que no se haya usado antes (regístrala en ideas-usadas.md).
+
 Nota para la fase 5: "comenta PALABRA y te lo envío" requiere responder esos comentarios o mensajes de forma automática. Se puede hacer con la bandeja de entrada de Zernio.
