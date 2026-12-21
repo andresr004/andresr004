@@ -66,3 +66,4 @@ Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del C
   - YouTube (cuenta 2, accountId 6b27fd5806c4221db9d099ab) y TikTok (cuenta 3, accountId 6b28038a42662f5e76915930): no permiten mensaje privado, así que solo `commentReply` (respuesta pública; en YouTube con el link, en TikTok remitiendo al canal de YouTube porque los links no se pueden pulsar), sin `dmMessage` ni `buttons`.
   - Antes de dar un video por programado, comprueba con `GET /v1/comment-automations?profileId=...` que su palabra está activa en las 4 redes. Activas hoy: GORILA y SUERTE en las 4.
 - 2026-12-21 · Reel 1 «El oso blanco» (62 s): programado 10:00 en las 4 redes (posts 6b29248f80546f595ad93861 y 6b2924968b9a61e4a39b641e). Palabra: OSO.
+- 2026-12-21 · Reel 2 «El premio más grande» (58 s): programado 14:00 en las 4 redes (posts 6b2926669c023e08ebf089b2 y 6b29266ce4b8f17a98966911). Palabra: PRESIÓN.
