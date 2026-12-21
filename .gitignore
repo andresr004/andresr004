@@ -4,3 +4,7 @@ node_modules/
 reels/*/work-*/
 youtube/*/work-*/
 youtube/*/renders/
+
+# temporales de render
+*.hf-transaction-*/
+render.log
