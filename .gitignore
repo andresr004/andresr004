@@ -8,3 +8,4 @@ youtube/*/renders/
 # temporales de render
 *.hf-transaction-*/
 render.log
+youtube/2026-12-21/video.mp4
