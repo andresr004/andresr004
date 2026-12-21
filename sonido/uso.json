@@ -1,1 +1,60 @@
-{"musica": ["607", "607", "607"], "efectos": {}, "videos": [{"video": "reel-01", "musica": "607", "nombre": "(pista inicial)"}, {"video": "video-01", "musica": "607", "nombre": "(pista inicial, entre otras)"}, {"video": "reel-02", "musica": "607", "nombre": "(pista inicial)"}]}
+{
+ "musica": [
+  "607",
+  "607",
+  "607",
+  "127",
+  "680",
+  "148"
+ ],
+ "efectos": {
+  "agua": 3,
+  "aplausos": 3,
+  "brillo": 3,
+  "campana": 3,
+  "click": 3,
+  "impacto": 3,
+  "latido": 3,
+  "notificacion": 3,
+  "papel": 3,
+  "pasos": 3,
+  "pop": 3,
+  "reloj": 3,
+  "subida": 3,
+  "transicion": 3,
+  "viento": 3,
+  "whoosh": 3
+ },
+ "videos": [
+  {
+   "video": "reel-01",
+   "musica": "607",
+   "nombre": "(pista inicial)"
+  },
+  {
+   "video": "video-01",
+   "musica": "607",
+   "nombre": "(pista inicial, entre otras)"
+  },
+  {
+   "video": "reel-02",
+   "musica": "607",
+   "nombre": "(pista inicial)"
+  },
+  {
+   "video": "2026-12-21-reel-1",
+   "musica": "127",
+   "nombre": "Valley Sunset"
+  },
+  {
+   "video": "2026-12-21-reel-2",
+   "musica": "680",
+   "nombre": "Epical Drums 05"
+  },
+  {
+   "video": "2026-12-21-reel-3",
+   "musica": "148",
+   "nombre": "Forest Mist Whispers"
+  }
+ ]
+}
