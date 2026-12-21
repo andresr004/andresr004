@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;src:url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Space Grotesk",sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}.scene svg{position:absolute;inset:0;width:1080px;height:1920px}
+.cap{opacity:0;position:absolute;left:70px;right:70px;top:1400px;text-align:center;font-weight:700;font-size:74px;line-height:1.12;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+.cap .k{color:#F5D76E;text-shadow:0 0 24px rgba(245,215,110,.7)}
+.tag{position:absolute;top:235px;width:100%;text-align:center;font-weight:700;font-size:40px;letter-spacing:5px;color:#F5D76E;text-shadow:0 0 20px rgba(245,215,110,.6)}
+.lab{position:absolute;text-align:center;font-weight:700;letter-spacing:3px;text-shadow:0 0 18px rgba(0,0,0,.9)}
+.big{position:absolute;top:1130px;width:100%;text-align:center;font-weight:700;font-size:160px;letter-spacing:8px;color:#F5D76E;text-shadow:0 0 40px rgba(245,215,110,.8)}
+.cmt{position:absolute;top:1360px;width:100%;text-align:center;font-weight:500;font-size:44px;color:#fff}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 52%,rgba(3,2,10,.62) 100%)}
+#fl{position:absolute;inset:0;opacity:0;background:radial-gradient(circle at 50% 45%,rgba(255,241,184,.9),rgba(245,215,110,.25) 55%,rgba(245,215,110,0) 80%)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__D__" data-width="1080" data-height="1920">
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="bgN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
+<linearGradient id="spotG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".75"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".05"/></linearGradient>
+<linearGradient id="beamG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".85"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".04"/></linearGradient>
+<linearGradient id="warmG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B0478F" stop-opacity="0"/><stop offset=".6" stop-color="#B0478F" stop-opacity=".55"/><stop offset="1" stop-color="#F59E5B" stop-opacity=".8"/></linearGradient>
+<radialGradient id="haloG"><stop offset="0" stop-color="#F5D76E" stop-opacity=".5"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs></svg>
+__SCENES__
+<div id="cine" data-layout-allow-occlusion class="scene clip" data-start="0" data-duration="__D__" data-track-index="1" data-track-kind="graphics" style="pointer-events:none">
+<svg viewBox="0 0 1080 1920">__DUST__</svg><div id="fl" data-layout-allow-occlusion></div><div id="vig" data-layout-allow-occlusion></div></div>
+<div id="caps" class="scene clip" data-start="0" data-duration="__D__" data-track-index="2" data-track-kind="captions" style="pointer-events:none">
+__CAPS__</div>
+<audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="__VD__" data-track-index="3"></audio>
+<audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="__D__" data-track-index="4"></audio>
+<audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="__D__" data-track-index="5"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+const A=(s)=>gsap.utils.toArray(s);
+const cap=(id,a,b)=>{tl.fromTo(id,{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.2,ease:"back.out(2)"},a);tl.to(id,{opacity:0,duration:.06},b);};
+const walk=(id,t,n)=>{for(let k=0;k<n;k++)tl.to(id,{y:"-=9",duration:.19,yoyo:true,repeat:1,ease:"sine.out"},t+k*.4);};
+const tw=(sel,t,n)=>A(sel).forEach((el,i)=>tl.fromTo(el,{opacity:.15},{opacity:1,duration:.45,yoyo:true,repeat:n,ease:"sine.inOut"},t+i*.17));
+const bwalk=(id,t,n,d=.42)=>{A("."+id+"L").forEach((el,i)=>tl.fromTo(el,{rotation:i%2?-13:13,transformOrigin:"50% 0%"},{rotation:i%2?13:-13,duration:d,yoyo:true,repeat:n,ease:"sine.inOut"},t));};
+const lean=(id,t,deg,d=.3)=>{tl.to(id,{rotation:deg,transformOrigin:"50% 100%",duration:d,ease:"power2.out"},t);tl.to(id,{rotation:0,duration:d*1.4,ease:"sine.inOut"},t+d+.08);};
+const CUTS=__CUTS__,DURS=__DURS__;
+// CAPA CINE: golpe de cámara + destello en cada corte, zoom lento, polvo dorado
+CUTS.forEach((t,i)=>{const s="#s"+(i+1)+" svg";
+ tl.fromTo(s,{scale:1.1,transformOrigin:"50% 50%"},{scale:1,duration:.55,ease:"power3.out"},t);
+ if(i!==2)tl.to(s,{scale:1.045,duration:DURS[i]-.6,ease:"none"},t+.56);
+ if(i>0){tl.fromTo("#fl",{opacity:0},{opacity:.3,duration:.08},t-.02);tl.to("#fl",{opacity:0,duration:.4,ease:"power2.out"},t+.07);}});
+A(".du").forEach((el,i)=>{tl.fromTo(el,{y:0,x:0},{y:-260-(i%5)*60,x:(i%2?40:-40),duration:__D__,ease:"none"},0);tl.fromTo(el,{opacity:0},{opacity:.55,duration:1.6+(i%4)*.5,yoyo:true,repeat:Math.floor(__D__/(1.6+(i%4)*.5))-1,ease:"sine.inOut"},0);});
+
+__JS__
+// subtítulos
+__CAPJS__
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>

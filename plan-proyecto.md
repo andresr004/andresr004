@@ -74,3 +74,4 @@ Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del C
 - (21-dic) A los subagentes: "la música empieza en el segundo N de la canción" se malinterpreta como silencio inicial. Decir: "usa la parte de la canción desde su segundo N y que suene desde el primer segundo del video".
 - (21-dic) La cadena loudnorm -32/-34 + ducking deja la música casi inaudible (-48 dB): añadir +4 a +8 dB al final para quedar 15–19 dB bajo la voz.
 - (21-dic) Para cambiar solo el audio no hace falta volver a renderizar: `ffmpeg -i reel.mp4 -i voz -i musica -i sfx ... -c:v copy`.
+- 2026-12-21 · Reel 3 «Intenta no dormirte» (60 s): programado 17:00 en las 4 redes (posts 6b29298024d9dbfa9876c88f y 6b29298458abbcac1c5d34a8). Palabra: SOLTAR.
