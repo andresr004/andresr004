@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:500;src:url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2")}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#05040E}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Space Grotesk",sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}.scene svg{position:absolute;inset:0;width:1080px;height:1920px}
+.cap{opacity:0;position:absolute;left:70px;right:70px;top:1400px;text-align:center;font-weight:700;font-size:74px;line-height:1.12;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+.cap .k{color:#F5D76E;text-shadow:0 0 24px rgba(245,215,110,.7)}
+.tag{position:absolute;top:235px;width:100%;text-align:center;font-weight:700;font-size:40px;letter-spacing:5px;color:#F5D76E;text-shadow:0 0 20px rgba(245,215,110,.6)}
+.lab{position:absolute;text-align:center;font-weight:700;letter-spacing:3px;text-shadow:0 0 18px rgba(0,0,0,.9)}
+.big{position:absolute;top:1130px;width:100%;text-align:center;font-weight:700;font-size:170px;letter-spacing:10px;color:#F5D76E;text-shadow:0 0 40px rgba(245,215,110,.8)}
+.cmt{position:absolute;top:1350px;width:100%;text-align:center;font-weight:500;font-size:44px;color:#fff}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 52%,rgba(3,2,10,.62) 100%)}
+#fl{position:absolute;inset:0;opacity:0;background:radial-gradient(circle at 50% 45%,rgba(255,241,184,.9),rgba(245,215,110,.25) 55%,rgba(245,215,110,0) 80%)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__D__" data-width="1080" data-height="1920">
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="bgN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05040E"/><stop offset=".55" stop-color="#1B0E45"/><stop offset="1" stop-color="#3A1670"/></linearGradient>
+<linearGradient id="spotG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".75"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".05"/></linearGradient>
+<linearGradient id="beamG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF1B8" stop-opacity=".85"/><stop offset="1" stop-color="#F5D76E" stop-opacity=".04"/></linearGradient>
+<linearGradient id="warmG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B0478F" stop-opacity="0"/><stop offset=".6" stop-color="#B0478F" stop-opacity=".55"/><stop offset="1" stop-color="#F59E5B" stop-opacity=".8"/></linearGradient>
+<radialGradient id="haloG"><stop offset="0" stop-color="#F5D76E" stop-opacity=".5"/><stop offset="1" stop-color="#F5D76E" stop-opacity="0"/></radialGradient>
+<filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs></svg>
+__SCENES__
+<div id="cine" data-layout-allow-occlusion class="scene clip" data-start="0" data-duration="__D__" data-track-index="1" data-track-kind="graphics" style="pointer-events:none">
+<svg viewBox="0 0 1080 1920">__DUST__</svg><div id="fl" data-layout-allow-occlusion></div><div id="vig" data-layout-allow-occlusion></div></div>
+<div id="caps" class="scene clip" data-start="0" data-duration="__D__" data-track-index="2" data-track-kind="captions" style="pointer-events:none">
+__CAPS__</div>
+<audio id="voz" class="clip" src="assets/voz.wav" data-start="0" data-duration="62.04" data-track-index="3"></audio>
+<audio id="musica" class="clip" src="assets/musica.wav" data-start="0" data-duration="__D__" data-track-index="4"></audio>
+<audio id="sfx" class="clip" src="assets/sfx.wav" data-start="0" data-duration="__D__" data-track-index="5"></audio>
+</div>
+<script>
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+const A=(s)=>gsap.utils.toArray(s);
+const cap=(id,a,b)=>{tl.fromTo(id,{opacity:0,y:30,scale:.94},{opacity:1,y:0,scale:1,duration:.2,ease:"back.out(2)"},a);tl.to(id,{opacity:0,duration:.06},b);};
+const walk=(id,t,n)=>{for(let k=0;k<n;k++)tl.to(id,{y:"-=9",duration:.19,yoyo:true,repeat:1,ease:"sine.out"},t+k*.4);};
+const tw=(sel,t,n)=>A(sel).forEach((el,i)=>tl.fromTo(el,{opacity:.15},{opacity:1,duration:.45,yoyo:true,repeat:n,ease:"sine.inOut"},t+i*.17));
+const bwalk=(id,t,n,d=.42)=>{A("."+id+"L").forEach((el,i)=>tl.fromTo(el,{rotation:i%2?-13:13,transformOrigin:"50% 0%"},{rotation:i%2?13:-13,duration:d,yoyo:true,repeat:n,ease:"sine.inOut"},t));};
+const lean=(id,t,deg,d=.3)=>{tl.to(id,{rotation:deg,transformOrigin:"50% 100%",duration:d,ease:"power2.out"},t);tl.to(id,{rotation:0,duration:d*1.4,ease:"sine.inOut"},t+d+.08);};
+const CUTS=__CUTS__,DURS=__DURS__;
+// CAPA CINE: golpe de cámara + destello en cada corte, zoom lento, polvo dorado
+CUTS.forEach((t,i)=>{const s="#s"+(i+1)+" svg";
+ tl.fromTo(s,{scale:1.1,transformOrigin:"50% 50%"},{scale:1,duration:.55,ease:"power3.out"},t);
+ if(i!==2)tl.to(s,{scale:1.045,duration:DURS[i]-.6,ease:"none"},t+.56);
+ if(i>0){tl.fromTo("#fl",{opacity:0},{opacity:.3,duration:.08},t-.02);tl.to("#fl",{opacity:0,duration:.4,ease:"power2.out"},t+.07);}});
+A(".du").forEach((el,i)=>{tl.fromTo(el,{y:0,x:0},{y:-260-(i%5)*60,x:(i%2?40:-40),duration:__D__,ease:"none"},0);tl.fromTo(el,{opacity:0},{opacity:.55,duration:1.6+(i%4)*.5,yoyo:true,repeat:Math.floor(__D__/(1.6+(i%4)*.5))-1,ease:"sine.inOut"},0);});
+
+// S1 (0-5.4): el pensamiento que vuelve cada vez más grande
+tw(".st1",0.1,5);
+tl.fromTo("#s1ridge",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.3},0.1);
+tl.fromTo("#s1hill",{x:-30},{x:30,duration:5.4,ease:"none"},0);
+tl.fromTo("#s1fg",{x:40},{x:-40,duration:5.4,ease:"none"},0);
+tl.fromTo("#s1orb",{opacity:0,scale:.3,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.7,ease:"back.out(1.8)"},0.3);
+tl.fromTo(".s1b",{opacity:0},{opacity:.85,duration:.3,stagger:.12},0.2);
+tl.fromTo("#s1scr",{rotation:0,transformOrigin:"50% 50%"},{rotation:720,duration:5.3,ease:"none"},0.1);
+tl.to("#s1orb",{scale:1.1,duration:.45,yoyo:true,repeat:1,ease:"sine.inOut"},1.3);
+lean("#s1p",2.4,9,.25);
+tl.to("#s1orb",{x:350,y:-190,scale:.5,duration:.5,ease:"power3.out"},2.5);tl.to(".s1b",{opacity:0,duration:.2},2.5);
+tl.to("#s1orb",{x:0,y:0,scale:1.3,duration:.5,ease:"back.out(2)"},3.45);tl.to(".s1b",{opacity:.85,duration:.2},3.7);
+lean("#s1p",4.0,-9,.25);
+tl.to("#s1orb",{x:-340,y:-160,scale:.6,duration:.45,ease:"power3.out"},4.08);tl.to(".s1b",{opacity:0,duration:.2},4.08);
+tl.to("#s1orb",{x:0,y:-40,scale:1.75,duration:.45,ease:"back.out(2.2)"},4.68);
+tl.to("#s1p",{scaleY:.94,transformOrigin:"50% 100%",duration:.2,yoyo:true,repeat:1},4.75);
+
+// S2 (5.4-11.9): 1987, Wegner entra, se enciende la lámpara, sienta al grupo
+tw(".st2",5.5,6);
+tl.fromTo("#s2beam",{opacity:0},{opacity:1,duration:.8,ease:"power2.out"},5.6);
+tl.to("#s2beam",{opacity:.82,duration:.9,yoyo:true,repeat:5,ease:"sine.inOut"},6.5);
+tl.fromTo("#s2tag",{opacity:0,scale:1.2},{opacity:1,scale:1,duration:.5,ease:"back.out(2)"},5.6);
+tl.to("#s2tag",{opacity:0,duration:.4},11.4);
+tl.fromTo("#s2w",{x:0},{x:232,duration:2.3,ease:"power1.out"},5.9);walk("#s2w",5.9,6);
+["#s2p0","#s2p1","#s2p2"].forEach((id,i)=>{tl.fromTo(id,{opacity:0,y:-60},{opacity:1,y:0,duration:.4,ease:"bounce.out"},8.45+i*.4);tl.to(id,{rotation:i%2?-4:4,transformOrigin:"50% 100%",duration:.8,yoyo:true,repeat:1,ease:"sine.inOut"},10.0+i*.15);});
+lean("#s2w",10.8,8,.35);
+["#s2r1","#s2r2","#s2r3"].forEach((id,i)=>tl.fromTo(id,{attr:{r:30},opacity:.9},{attr:{r:230},opacity:0,duration:.7,ease:"sine.out"},10.7+i*.22));
+tl.fromTo("#s2fg",{y:70},{y:0,duration:6.5,ease:"power1.out"},5.4);
+tl.fromTo("#s2win",{x:20},{x:-20,duration:6.5,ease:"none"},5.4);
+
+// S3 (11.9-23.1): cinco minutos, no pienses en un oso blanco; la campana
+const bearOn=(t)=>{tl.fromTo("#s3bear",{opacity:0,scale:.3,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.35,ease:"back.out(2.4)"},t);tl.fromTo("#s3halo",{opacity:0},{opacity:1,duration:.3},t);tl.fromTo(".s3b",{opacity:0},{opacity:.85,duration:.15,stagger:.06},t-.1);tl.to("#s3p",{y:-10,duration:.12,yoyo:true,repeat:1},t+.05);};
+const bearOff=(t)=>{tl.to(["#s3bear","#s3halo",".s3b"],{opacity:0,duration:.25},t);};
+const ring=(t,k)=>{tl.to("#s3bell",{y:-26,duration:.12,ease:"power2.out"},t-.14);
+ tl.fromTo("#s3bell",{rotation:-24,transformOrigin:"50% 0%"},{rotation:24,duration:.09,yoyo:true,repeat:4,ease:"sine.inOut",immediateRender:false},t-.02);
+ tl.to("#s3bell",{rotation:0,y:0,duration:.14},t+.44);
+ const el=A(".s3r")[k];tl.fromTo(el,{attr:{r:40},opacity:.9},{attr:{r:300},opacity:0,duration:.8,ease:"sine.out"},t);};
+tl.set(["#s3bear","#s3halo",".s3b"],{opacity:0},11.9);tl.set("#s3bell",{rotation:0,y:0,transformOrigin:"50% 0%"},0);
+tl.fromTo("#s3hand",{rotation:0,transformOrigin:"50% 100%"},{rotation:360,duration:11,ease:"none"},12.0);
+tl.fromTo("#s3arc",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:11,ease:"none"},12.0);
+tl.fromTo("#s3lab",{opacity:0,y:20},{opacity:1,y:0,duration:.35,ease:"back.out(2)"},12.3);tl.to("#s3lab",{opacity:0,duration:.25},18.7);
+tl.fromTo("#s3noc",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:.45,ease:"power2.out"},13.15);
+tl.fromTo("#s3nol",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:.25,ease:"power2.out"},13.55);
+bearOn(14.0);
+tl.to("#s3no",{scale:1.5,opacity:0,transformOrigin:"50% 50%",duration:.5,ease:"power2.out"},14.25);
+bwalk("s3bear",14.0,3);
+bearOff(15.1);bearOn(15.75);bwalk("s3bear",15.75,3);
+bearOff(17.2);
+ring(18.1,0);
+tl.to("#s3 svg",{scale:1.38,transformOrigin:"70% 60%",duration:.6,ease:"power3.inOut"},18.9);
+[20.3,21.2,22.0,22.7].forEach((t,i)=>{bearOn(t-.33);ring(t,i+1);if(i<3)bearOff(t+.28);});
+tl.to("#s3 svg",{scale:1.46,duration:3.4,ease:"none"},19.6);
+
+// S4 (23.1-31.4): al permitirlo, los osos se multiplican
+tw(".st4",23.2,8);
+tl.set(["#s4halo","#s4q","#s4t"],{opacity:0},23.1);
+for(let k=0;k<7;k++)tl.set("#s4b"+k,{opacity:0},23.1);
+tl.fromTo("#s4no",{scale:.9,transformOrigin:"50% 50%"},{scale:1,duration:.7,yoyo:true,repeat:3,ease:"sine.inOut"},23.2);
+tl.to("#s4p",{rotation:3,transformOrigin:"50% 100%",duration:.9,yoyo:true,repeat:1,ease:"sine.inOut"},23.4);
+tl.to("#s4no",{rotation:90,scale:1.7,opacity:0,duration:.7,ease:"power2.in"},26.3);
+tl.to("#s4halo",{opacity:1,duration:.5},27.45);
+tl.fromTo("#s4b0",{opacity:0,scale:.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.5,ease:"back.out(2.2)"},27.45);
+tl.to("#s4p",{y:-22,duration:.15,yoyo:true,repeat:1},27.55);
+for(let k=1;k<7;k++){tl.fromTo("#s4b"+k,{opacity:0,scale:.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.4,ease:"back.out(2.4)"},27.8+k*.3);}
+for(let k=0;k<7;k++){tl.to("#s4b"+k,{y:(k%2?-16:16),duration:.8,yoyo:true,repeat:3,ease:"sine.inOut"},28.0+k*.3);bwalk("s4b"+k,27.6+k*.3,7);}
+tl.to("#s4halo",{scale:1.12,transformOrigin:"50% 50%",duration:.85,yoyo:true,repeat:3,ease:"sine.inOut"},27.9);
+tl.to("#s4q",{opacity:.95,duration:.4},29.1);tl.fromTo("#s4t",{opacity:0,scale:.3,transformOrigin:"50% 50%"},{opacity:.7,scale:1,duration:.4,ease:"back.out(2)"},29.4);
+tl.to("#s4p",{rotation:-4,transformOrigin:"50% 100%",duration:.6,yoyo:true,repeat:3,ease:"sine.inOut"},29.0);
+tl.fromTo("#s4fg",{x:-30},{x:30,duration:8.3,ease:"none"},23.1);
+
+// S5 (31.4-39.9): la parte de la mente que vigila mantiene vivo al oso
+tw(".st5",31.5,8);
+tl.fromTo("#s5dome",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:2.2,ease:"power1.inOut"},31.5);
+tl.set("#s5bear",{opacity:.16},31.4);tl.set("#s5halo",{opacity:0},31.4);
+tl.fromTo("#s5beam",{opacity:0,rotation:-22,transformOrigin:"0% 50%"},{opacity:1,duration:.5},31.7);
+tl.to("#s5beam",{rotation:12,duration:1.3,ease:"sine.inOut"},32.1);
+tl.to("#s5beam",{rotation:-12,duration:1.0,ease:"sine.inOut"},33.4);
+tl.to("#s5beam",{rotation:49.8,duration:1.15,ease:"power2.inOut"},34.45);
+tl.to("#s5w",{rotation:5,transformOrigin:"50% 100%",duration:.6,yoyo:true,repeat:11,ease:"sine.inOut"},32.0);
+tl.to("#s5bear",{opacity:1,duration:.35},35.5);tl.to("#s5halo",{opacity:1,duration:.35},35.5);bwalk("s5bear",35.5,3);
+tl.to("#s5beam",{rotation:14,duration:.6,ease:"sine.inOut"},37.1);
+tl.to("#s5bear",{opacity:.2,duration:.4},37.15);tl.to("#s5halo",{opacity:0,duration:.4},37.15);
+tl.to("#s5beam",{rotation:49.8,duration:.5,ease:"power2.inOut"},37.9);
+tl.to("#s5bear",{opacity:1,duration:.3},38.3);tl.to("#s5halo",{opacity:1,duration:.3},38.3);bwalk("s5bear",38.3,3);
+tl.to("#s5bear",{scale:1.22,transformOrigin:"50% 100%",duration:.35,ease:"back.out(3)"},39.25);
+tl.to("#s5halo",{scale:1.3,transformOrigin:"50% 50%",duration:.35},39.25);
+tl.fromTo("#s5fg",{x:30},{x:-30,duration:8.5,ease:"none"},31.4);
+
+// S6 (39.9-48.1): tú, tus tres pensamientos, y la lucha que los agranda
+tw(".st6",40.0,8);
+tl.fromTo("#s6hill",{x:-25},{x:25,duration:8.2,ease:"none"},39.9);
+tl.set("#s6orb",{opacity:0},39.9);
+tl.fromTo("#s6p",{x:-150},{x:0,duration:1.6,ease:"power1.out"},39.95);walk("#s6p",39.95,4);
+["#s6t1","#s6t2","#s6t3"].forEach((id,i)=>{const t=[42.45,43.35,43.98][i];tl.fromTo(id,{opacity:0,scale:.2,transformOrigin:"50% 50%"},{opacity:1,scale:1,duration:.4,ease:"back.out(2.4)"},t);tl.to(id,{y:-14,duration:.7,yoyo:true,repeat:1,ease:"sine.inOut"},t+.4);});
+tl.to("#s6t1",{x:570,y:440,scale:.2,opacity:0,duration:.5,ease:"power2.in"},44.6);
+tl.to("#s6t2",{x:260,y:570,scale:.2,opacity:0,duration:.5,ease:"power2.in"},44.68);
+tl.to("#s6t3",{x:-50,y:440,scale:.2,opacity:0,duration:.5,ease:"power2.in"},44.76);
+tl.fromTo("#s6orb",{opacity:0,scale:.4,transformOrigin:"50% 50%"},{opacity:1,scale:.8,duration:.45,ease:"back.out(2)"},45.05);
+tl.to("#s6p",{x:150,duration:.75,ease:"power1.inOut"},44.8);walk("#s6p",44.8,2);
+[[45.6,1.05],[46.5,1.3],[47.4,1.6]].forEach(([t,s])=>{tl.to("#s6p",{rotation:13,transformOrigin:"50% 100%",duration:.18,ease:"power2.out"},t-.18);tl.to("#s6p",{rotation:0,duration:.35,ease:"sine.inOut"},t+.08);
+ tl.to("#s6orb",{x:26,duration:.1,ease:"power2.out"},t);tl.to("#s6orb",{x:0,scale:s,duration:.5,ease:"elastic.out(1.2,.45)"},t+.1);});
+tl.fromTo("#s6fg",{x:30},{x:-30,duration:8.2,ease:"none"},39.9);
+
+// S7 (48.1-53.7): soltar, el pensamiento pasa como una nube
+tw(".st7",48.2,5);
+tl.fromTo("#s7sun",{y:150,opacity:.3},{y:0,opacity:1,duration:2.2,ease:"power2.out"},48.2);
+tl.to("#s7sun",{scale:1.06,transformOrigin:"50% 50%",duration:1.1,yoyo:true,repeat:2,ease:"sine.inOut"},50.4);
+tl.fromTo("#s7rim",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.6,ease:"power1.out"},48.4);
+tl.fromTo("#s7c1",{x:60},{x:1080,duration:5.6,ease:"none"},48.1);
+tl.fromTo("#s7c2",{x:0},{x:900,duration:5.6,ease:"none"},48.1);
+tl.fromTo("#s7c3",{x:0},{x:-900,duration:5.6,ease:"none"},48.1);
+tl.to("#s7c1",{y:-10,duration:1.4,yoyo:true,repeat:3,ease:"sine.inOut"},48.1);
+bwalk("s7cb",48.1,12);
+tl.fromTo("#s7p",{scaleY:1,transformOrigin:"50% 100%"},{scaleY:1.035,duration:1.3,yoyo:true,repeat:3,ease:"sine.inOut"},48.2);
+tl.fromTo("#s7far",{x:-25},{x:25,duration:5.6,ease:"none"},48.1);
+tl.fromTo("#s7tree",{x:50},{x:-20,duration:5.6,ease:"none"},48.1);
+
+// S8 (53.7-62.5): CTA
+tw(".st8",53.8,8);
+tl.fromTo("#s8halo",{opacity:0},{opacity:1,duration:1.0},53.8);
+tl.to("#s8halo",{scale:1.1,transformOrigin:"50% 50%",duration:1.2,yoyo:true,repeat:5,ease:"sine.inOut"},54.9);
+tl.fromTo("#s8line",{attr:{"stroke-dashoffset":1}},{attr:{"stroke-dashoffset":0},duration:1.2,ease:"power2.out"},53.9);
+tl.fromTo("#s8bear",{opacity:0,x:-22},{opacity:1,duration:.7},53.95);
+tl.to("#s8bear",{x:0,duration:5.6,ease:"none"},53.95);bwalk("s8bear",53.95,12,.44);
+tl.to("#s8bear",{y:-4,duration:.44,yoyo:true,repeat:12,ease:"sine.inOut"},53.95);
+tl.to("#s8p",{rotation:5,transformOrigin:"50% 100%",duration:.9,yoyo:true,repeat:5,ease:"sine.inOut"},54.2);
+tl.set("#caps",{opacity:0},59.78);
+tl.fromTo("#s8big",{opacity:0,scale:.6},{opacity:1,scale:1,duration:.55,ease:"back.out(2.2)"},59.8);
+tl.to("#s8big",{scale:1.06,duration:.5,yoyo:true,repeat:3,ease:"sine.inOut"},60.4);
+tl.to("#s8bear",{y:-22,duration:.22,yoyo:true,repeat:1,ease:"power2.out"},59.82);
+tl.fromTo("#s8cmt",{opacity:0,y:30},{opacity:1,y:0,duration:.5},60.35);
+// subtítulos
+__CAPJS__
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
