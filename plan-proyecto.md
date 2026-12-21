@@ -48,8 +48,8 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 - 2026-12-20 · Video largo 01 «Tu cerebro SÍ puede manifestar» (4:09): https://www.youtube.com/watch?v=97NCitFjpis
 
 ## Tarea diaria programada (2026-12-20)
-- "Mente Cuántica · producción diaria" (trig_01LVuPKJWXJ95gsegGoGFgCh): todos los días a las 7:41 a. m. (Colombia) despierta el chat principal (session_017FF1WyuPXmbZRQTgkEY5Y5), que ya tiene las claves, y hace las fases 1 a 6.
-- Programación: Reels en las 4 redes (Instagram, YouTube Shorts, TikTok y Facebook) a las 10:00, 14:00 y 17:00; video largo de YouTube a las 16:00.
+- "Mente Cuántica · producción diaria" (trig_01LVuPKJWXJ95gsegGoGFgCh): todos los días a las 6:11 a. m. (Colombia) despierta el chat principal (session_017FF1WyuPXmbZRQTgkEY5Y5), que ya tiene las claves, y hace las fases 1 a 6.
+- Programación: Reels en las 4 redes (Instagram, YouTube Shorts, TikTok y Facebook) a las 10:00, 14:00 y 17:00; video largo de YouTube a las 10:00 (cambio de Andrés del 21-dic: así el bot puede enviarlo a quien comente los Reels).
 - Claves: se leen del documento privado de Google Drive "Mente Cuántica · Claves (privado, no compartir)" (fileId 1Rdf-aVGexNGx-NMtAdd32zAeeNaiv8HF2y509Urte8s), autorizado por Andrés. Al leerlo, Drive devuelve los guiones bajos como "\_": hay que quitar esas barras antes de usar las claves. Nunca copiar las claves a este repositorio.
 - 2026-12-20 · Reel 2 «Las 43 fotos» (58 s): programado para las 19:00 en Instagram, YouTube Shorts y TikTok (versión corregida; sin texto de marca; posts de Zernio 6b28649e8ac42628ec69dc98 y 6b2864a2e0447c1fd20125fb).
 - 2026-12-20 · Reel 2 «Las 43 fotos» PUBLICADO a las 19:00: Instagram https://www.instagram.com/reel/DhMJV2dBgi_/ · YouTube https://www.youtube.com/watch?v=ZDx4omEIcHc · TikTok https://www.tiktok.com/@mente.cuantica1/video/7721540725023804679
@@ -67,3 +67,10 @@ Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del C
   - Antes de dar un video por programado, comprueba con `GET /v1/comment-automations?profileId=...` que su palabra está activa en las 4 redes. Activas hoy: GORILA y SUERTE en las 4.
 - 2026-12-21 · Reel 1 «El oso blanco» (62 s): programado 10:00 en las 4 redes (posts 6b29248f80546f595ad93861 y 6b2924968b9a61e4a39b641e). Palabra: OSO.
 - 2026-12-21 · Reel 2 «El premio más grande» (58 s): programado 14:00 en las 4 redes (posts 6b2926669c023e08ebf089b2 y 6b29266ce4b8f17a98966911). Palabra: PRESIÓN.
+
+## Lecciones de la producción diaria
+- (21-dic) El video largo va PRIMERO y se publica a las 10:00; por eso la tarea arranca a las 6:11.
+- (21-dic) El Productor-Editor no renderiza sin la aprobación de Andrés del wireframe (él se lo pidió en ese chat). Pedirle la aprobación por Telegram con el link apenas esté el wireframe.
+- (21-dic) A los subagentes: "la música empieza en el segundo N de la canción" se malinterpreta como silencio inicial. Decir: "usa la parte de la canción desde su segundo N y que suene desde el primer segundo del video".
+- (21-dic) La cadena loudnorm -32/-34 + ducking deja la música casi inaudible (-48 dB): añadir +4 a +8 dB al final para quedar 15–19 dB bajo la voz.
+- (21-dic) Para cambiar solo el audio no hace falta volver a renderizar: `ffmpeg -i reel.mp4 -i voz -i musica -i sfx ... -c:v copy`.
