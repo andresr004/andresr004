@@ -69,6 +69,7 @@ Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del C
 - 2026-12-21 · Reel 2 «El premio más grande» (58 s): programado 14:00 en las 4 redes (posts 6b2926669c023e08ebf089b2 y 6b29266ce4b8f17a98966911). Palabra: PRESIÓN.
 
 ## Lecciones de la producción diaria
+- MINIATURA OBLIGATORIA (error del 21-dic: el largo salió sin miniatura). El campo `thumbnail` en mediaItems NO la aplica. Tras publicar: subir la miniatura (presign) y llamar `POST /v1/posts/_/update-metadata` con platform youtube, videoId, accountId y thumbnailUrl. Luego descargar https://i.ytimg.com/vi/VIDEO_ID/maxresdefault.jpg y compararla con la nuestra. No avisar a Andrés hasta verla aplicada.
 - (21-dic) El video largo va PRIMERO y se publica a las 10:00; por eso la tarea arranca a las 6:11.
 - (21-dic) El Productor-Editor no renderiza sin la aprobación de Andrés del wireframe (él se lo pidió en ese chat). Pedirle la aprobación por Telegram con el link apenas esté el wireframe.
 - (21-dic) A los subagentes: "la música empieza en el segundo N de la canción" se malinterpreta como silencio inicial. Decir: "usa la parte de la canción desde su segundo N y que suene desde el primer segundo del video".
