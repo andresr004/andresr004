@@ -229,11 +229,12 @@ F.append(stadium(25) + cone(960, -40, 140, 900, 700, 1000, op=.6) + floor_glow(9
          + g(1300, 1080, 3.2, f'<path d="M-70 0 C-70 -60 -40 -84 0 -84 C40 -84 70 -60 70 0Z" fill="{INK}" stroke="{GOLD}" stroke-width="1.5"/><circle cx="0" cy="-118" r="34" fill="{INK}" stroke="{GOLD}" stroke-width="1.5"/><path d="M10 -108 Q22 -100 30 -110" fill="none" stroke="{GOLD2}" stroke-width="2.5"/>')
          + cap("*ves lo que buscas"))
 
-OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
-font = os.path.abspath(os.path.join(os.path.dirname(__file__), "../assets/fonts"))
-defs = DEFS[DEFS.index("<defs>"):DEFS.index("</defs>") + 7]
-for i, body in enumerate(F, 1):
-    open(f"{OUT}/f{i:02d}.html", "w").write(
-        f'<html><head><style>@font-face{{font-family:"Space Grotesk";font-weight:700;src:url("file://{font}/space-grotesk-latin-700-normal.woff2")}}body{{margin:0}}</style></head>'
-        f'<body><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">{defs}{body}</svg></body></html>')
-print(len(F))
+if __name__ == "__main__":
+    OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
+    font = os.path.abspath(os.path.join(os.path.dirname(__file__), "../assets/fonts"))
+    defs = DEFS[DEFS.index("<defs>"):DEFS.index("</defs>") + 7]
+    for i, body in enumerate(F, 1):
+        open(f"{OUT}/f{i:02d}.html", "w").write(
+            f'<html><head><style>@font-face{{font-family:"Space Grotesk";font-weight:700;src:url("file://{font}/space-grotesk-latin-700-normal.woff2")}}body{{margin:0}}</style></head>'
+            f'<body><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">{defs}{body}</svg></body></html>')
+    print(len(F))
