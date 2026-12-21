@@ -75,3 +75,4 @@ Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del C
 - (21-dic) La cadena loudnorm -32/-34 + ducking deja la música casi inaudible (-48 dB): añadir +4 a +8 dB al final para quedar 15–19 dB bajo la voz.
 - (21-dic) Para cambiar solo el audio no hace falta volver a renderizar: `ffmpeg -i reel.mp4 -i voz -i musica -i sfx ... -c:v copy`.
 - 2026-12-21 · Reel 3 «Intenta no dormirte» (60 s): programado 17:00 en las 4 redes (posts 6b29298024d9dbfa9876c88f y 6b29298458abbcac1c5d34a8). Palabra: SOLTAR.
+- 2026-12-21 · Video largo «Cuanto más lo persigues, más se aleja (la ciencia de soltar)» (8:24): publicado ~10:00 en YouTube, https://www.youtube.com/watch?v=QusV2wqw-wQ (post 6b293c8441602cff6ef59cec). Bots OSO/PRESIÓN/SOLTAR (IG, FB, YT) apuntan a este enlace.
