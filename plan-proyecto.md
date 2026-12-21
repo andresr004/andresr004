@@ -36,7 +36,8 @@ Cuando el flujo funcione, cada fase será un agente con su rol (Investigador, Gu
 
 ## Oficina (creada 2026-12-20)
 Página: https://claude.ai/artifact/9y4dX1K1ut1qKQZNWxASio
-Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmvma1zWMkmq · Investigador session_017FF1X11ZePDRffw3RbfCra · Guionista YouTube session_017FF1WzFbxfhNFViUP8a81b · Guionista Reels session_017FF1X2dbMCSrKd539QfRAn · Productor-Editor session_017FF1X1v8yk76dczN3UBprx · Publicador session_017FF1Wzs792wE2jWde82Er4
+Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1X3nCJJZDHmf42botzS · Investigador session_017FF1WzveThVjZWhVGgReFk · Guionista YouTube session_017FF1WzHfUxyk9Mnj11Y1aP · Guionista Reels session_017FF1X2Hj1iwv6ZG9WnG4Ym · Productor-Editor session_017FF1X3qUFUcHjsmGeGGNpd · Publicador session_017FF1X1AdMNhYnt2LpRH69b · Miniaturista session_017FF1WzY1SPufxjok7K7Dv5
+Todos recreados el 2026-12-21 a pedido de Andrés para usar el mismo modelo nuevo que el chat principal (los chats anteriores siguen existiendo, pero ya no se usan). Los subagentes de la producción heredan el modelo del chat principal: no fijarles otro.
 
 ## Reglas de publicación (Andrés, 2026-12-20)
 - Descripción que enganche fuerte en la primera línea (gancho contraintuitivo en "tú") + CTA "Comenta PALABRA".
@@ -59,7 +60,7 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del CTA recibe un mensaje privado con el video completo, y además una respuesta pública.
 - Activas: GORILA y SUERTE, en Instagram (cuenta 2, perfil 6b27fc8a114b5a9c9351b579) y Facebook (cuenta 3, perfil 6b27ffa3806a90656bd740a4). Son de toda la cuenta (cualquier publicación).
 - Cómo crear una nueva (una por palabra y por red): `POST https://zernio.com/api/v1/comment-automations` con `profileId`, `accountId`, `name`, `trigger: "comment"`, `keywords: ["PALABRA"]`, `matchMode: "word"`, `typoTolerance: true`, `dmMessage` (saludo con `{{first_name}}` y una frase del tema), `dmMessageVariations` (1 o 2), `buttons: [{type:"url", title:"Ver video completo", url:<link>}]`, `commentReply` ("¡Listo! Te lo acabo de enviar por mensaje 📩") con `commentReplyVariations`, `repeatPolicy: {mode:"once"}`, `isActive: true`.
-- El link: si el video largo del día aún no se publica, usa el del canal (https://www.youtube.com/@mentecuantica-i6u) y actualiza el botón con el link directo cuando salga a las 16:00 (`PATCH /v1/comment-automations/{id}`).
+- El link: si el video largo del día aún no se publica, usa el del canal (https://www.youtube.com/@mentecuantica-i6u) y actualiza el botón con el link directo cuando salga a las 10:00 (`PATCH /v1/comment-automations/{id}`).
 - Solo responde comentarios hechos después de activarla. Para comentarios anteriores: `POST /v1/inbox/comments/{postId}/{commentId}/private-reply`.
 - **REGLA FIJA de Andrés (2026-12-21): cada palabra clave de un guion se activa SIEMPRE, sin que él lo pida, en TODAS las redes posibles**, en el mismo momento en que se programa el video:
   - Instagram y Facebook: mensaje privado + respuesta pública (como arriba).
