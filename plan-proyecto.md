@@ -54,3 +54,11 @@ Agentes (sesiones en la nube, cada uno con su rol): Jefe session_017FF1WznJvTWmv
 - 2026-12-20 · Reel 2 «Las 43 fotos» (58 s): programado para las 19:00 en Instagram, YouTube Shorts y TikTok (versión corregida; sin texto de marca; posts de Zernio 6b28649e8ac42628ec69dc98 y 6b2864a2e0447c1fd20125fb).
 - 2026-12-20 · Reel 2 «Las 43 fotos» PUBLICADO a las 19:00: Instagram https://www.instagram.com/reel/DhMJV2dBgi_/ · YouTube https://www.youtube.com/watch?v=ZDx4omEIcHc · TikTok https://www.tiktok.com/@mente.cuantica1/video/7721540725023804679
 - 2026-12-20 · Reel 2 «Las 43 fotos» en Facebook: https://www.facebook.com/watch/?v=1654525076151595
+
+## Bot de comentarios (como ManyChat), activo desde 2026-12-21
+Con las automatizaciones de comentario de Zernio: quien comenta la PALABRA del CTA recibe un mensaje privado con el video completo, y además una respuesta pública.
+- Activas: GORILA y SUERTE, en Instagram (cuenta 2, perfil 6b27fc8a114b5a9c9351b579) y Facebook (cuenta 3, perfil 6b27ffa3806a90656bd740a4). Son de toda la cuenta (cualquier publicación).
+- Cómo crear una nueva (una por palabra y por red): `POST https://zernio.com/api/v1/comment-automations` con `profileId`, `accountId`, `name`, `trigger: "comment"`, `keywords: ["PALABRA"]`, `matchMode: "word"`, `typoTolerance: true`, `dmMessage` (saludo con `{{first_name}}` y una frase del tema), `dmMessageVariations` (1 o 2), `buttons: [{type:"url", title:"Ver video completo", url:<link>}]`, `commentReply` ("¡Listo! Te lo acabo de enviar por mensaje 📩") con `commentReplyVariations`, `repeatPolicy: {mode:"once"}`, `isActive: true`.
+- El link: si el video largo del día aún no se publica, usa el del canal (https://www.youtube.com/@mentecuantica-i6u) y actualiza el botón con el link directo cuando salga a las 16:00 (`PATCH /v1/comment-automations/{id}`).
+- Solo responde comentarios hechos después de activarla. Para comentarios anteriores: `POST /v1/inbox/comments/{postId}/{commentId}/private-reply`.
+- TikTok y YouTube no permiten mensaje privado desde un comentario: ahí solo cabe una respuesta pública.
